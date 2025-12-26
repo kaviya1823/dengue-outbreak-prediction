@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dengue Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dark">
+
+<header class="hero">
+  <h1>🦟 Dengue Outbreak Prediction System</h1>
+  <p>Early Warning & Multi-Country Forecast</p>
+  <a href="/logout" class="logout">Logout</a>
+</header>
+
+<!-- CONTROLS -->
+<section class="dashboard">
+
+  <div class="panel">
+    <h3>Select Country</h3>
+    <select id="country" onchange="loadRegions()">
+      <option value="India">India</option>
+      <option value="Brazil">Brazil</option>
+      <option value="Thailand">Thailand</option>
+      <option value="Philippines">Philippines</option>
+    </select>
+  </div>
+
+  <div class="panel">
+    <h3>Select Region</h3>
+    <select id="region" onchange="loadData()"></select>
+  </div>
+
+  <div class="panel kpi">
+    <h4>Total Cases</h4>
+    <span id="totalCases">--</span>
+  </div>
+
+  <div class="panel kpi">
+    <h4>Average Weekly</h4>
+    <span id="avgCases">--</span>
+  </div>
+
+  <div class="panel kpi">
+    <h4>Maximum Cases</h4>
+    <span id="maxCases">--</span>
+  </div>
+
+  <div class="panel kpi">
+    <h4>Risk Level</h4>
+    <span id="riskLevel" class="low">Low</span>
+  </div>
+
+</section>
+
+<!-- CHARTS -->
+<section class="charts">
+
+  <div class="card">
+    <h3>Historical Dengue Trend</h3>
+    <canvas id="trendChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Predicted Dengue Spread (Next 6 Weeks)</h3>
+    <button onclick="predict()">Predict Outbreak</button>
+    <canvas id="forecastChart"></canvas>
+  </div>
+
+</section>
+
+<!-- DATA TABLE -->
+<section class="info">
+  <h3>Historical Dengue Data</h3>
+  <table id="dataTable">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Cases</th>
+        <th>Temperature</th>
+        <th>Rainfall</th>
+        <th>Humidity</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

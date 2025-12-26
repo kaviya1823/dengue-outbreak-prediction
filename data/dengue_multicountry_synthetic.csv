@@ -1,0 +1,2818 @@
+date,country,region,cases,temperature,rainfall,humidity
+2018-01-07,India,Tamil Nadu,80,26.3,120.6,77.4
+2018-01-14,India,Tamil Nadu,55,25.2,95.0,64.9
+2018-01-21,India,Tamil Nadu,62,29.2,62.8,75.4
+2018-01-28,India,Tamil Nadu,65,28.1,82.9,72.3
+2018-02-04,India,Tamil Nadu,68,28.7,69.3,75.7
+2018-02-11,India,Tamil Nadu,99,31.4,95.8,72.4
+2018-02-18,India,Tamil Nadu,56,21.9,144.8,78.9
+2018-02-25,India,Tamil Nadu,57,31.4,114.9,73.1
+2018-03-04,India,Tamil Nadu,70,29.7,71.8,68.1
+2018-03-11,India,Tamil Nadu,94,26.6,102.7,74.1
+2018-03-18,India,Tamil Nadu,95,30.1,93.1,70.5
+2018-03-25,India,Tamil Nadu,102,30.4,206.2,76.3
+2018-04-01,India,Tamil Nadu,88,29.4,103.4,67.5
+2018-04-08,India,Tamil Nadu,73,25.5,79.5,74.8
+2018-04-15,India,Tamil Nadu,87,23.3,68.2,79.7
+2018-04-22,India,Tamil Nadu,80,30.1,106.9,78.3
+2018-04-29,India,Tamil Nadu,64,27.5,146.6,73.8
+2018-05-06,India,Tamil Nadu,84,31.6,149.3,67.1
+2018-05-13,India,Tamil Nadu,84,21.9,142.8,70.3
+2018-05-20,India,Tamil Nadu,67,26.2,113.3,68.1
+2018-05-27,India,Tamil Nadu,78,27.8,138.4,84.0
+2018-06-03,India,Tamil Nadu,70,28.9,58.9,67.9
+2018-06-10,India,Tamil Nadu,70,28.4,124.3,78.5
+2018-06-17,India,Tamil Nadu,48,23.6,135.7,74.5
+2018-06-24,India,Tamil Nadu,71,26.8,44.1,73.3
+2018-07-01,India,Tamil Nadu,65,27.0,65.5,73.7
+2018-07-08,India,Tamil Nadu,37,24.0,59.2,75.6
+2018-07-15,India,Tamil Nadu,41,33.8,93.9,70.5
+2018-07-22,India,Tamil Nadu,70,26.6,77.2,64.5
+2018-07-29,India,Tamil Nadu,33,28.0,98.9,79.1
+2018-08-05,India,Tamil Nadu,51,25.7,118.3,74.7
+2018-08-12,India,Tamil Nadu,60,27.8,90.3,82.2
+2018-08-19,India,Tamil Nadu,61,20.5,159.2,85.8
+2018-08-26,India,Tamil Nadu,32,27.4,72.4,78.6
+2018-09-02,India,Tamil Nadu,34,29.1,99.1,81.1
+2018-09-09,India,Tamil Nadu,40,26.7,115.1,84.7
+2018-09-16,India,Tamil Nadu,24,26.8,134.3,78.6
+2018-09-23,India,Tamil Nadu,1,26.4,143.9,77.1
+2018-09-30,India,Tamil Nadu,48,29.4,137.1,70.8
+2018-10-07,India,Tamil Nadu,30,33.6,115.9,71.9
+2018-10-14,India,Tamil Nadu,46,28.0,115.1,75.3
+2018-10-21,India,Tamil Nadu,23,27.6,107.2,79.8
+2018-10-28,India,Tamil Nadu,36,28.3,104.2,79.6
+2018-11-04,India,Tamil Nadu,58,30.0,144.1,65.8
+2018-11-11,India,Tamil Nadu,30,25.0,56.2,60.6
+2018-11-18,India,Tamil Nadu,27,28.0,84.7,72.7
+2018-11-25,India,Tamil Nadu,18,30.6,138.3,77.1
+2018-12-02,India,Tamil Nadu,25,34.8,105.9,77.7
+2018-12-09,India,Tamil Nadu,63,28.0,116.5,74.3
+2018-12-16,India,Tamil Nadu,58,31.9,46.3,79.3
+2018-12-23,India,Tamil Nadu,61,28.0,37.2,82.4
+2018-12-30,India,Tamil Nadu,65,22.7,90.3,76.6
+2019-01-06,India,Tamil Nadu,83,27.6,113.7,85.6
+2019-01-13,India,Tamil Nadu,36,25.2,76.1,74.4
+2019-01-20,India,Tamil Nadu,85,24.0,35.1,69.3
+2019-01-27,India,Tamil Nadu,60,25.4,58.9,79.4
+2019-02-03,India,Tamil Nadu,76,29.3,70.9,66.0
+2019-02-10,India,Tamil Nadu,73,23.3,79.6,71.3
+2019-02-17,India,Tamil Nadu,102,26.3,94.9,67.2
+2019-02-24,India,Tamil Nadu,76,24.4,148.1,75.7
+2019-03-03,India,Tamil Nadu,67,29.1,24.8,79.8
+2019-03-10,India,Tamil Nadu,57,31.6,94.0,73.1
+2019-03-17,India,Tamil Nadu,47,25.7,116.9,68.5
+2019-03-24,India,Tamil Nadu,67,25.4,133.6,83.9
+2019-03-31,India,Tamil Nadu,86,23.4,86.3,75.9
+2019-04-07,India,Tamil Nadu,70,34.4,109.1,83.3
+2019-04-14,India,Tamil Nadu,73,28.3,76.3,71.6
+2019-04-21,India,Tamil Nadu,93,27.2,75.8,72.3
+2019-04-28,India,Tamil Nadu,83,34.3,80.1,73.4
+2019-05-05,India,Tamil Nadu,97,37.6,103.4,79.9
+2019-05-12,India,Tamil Nadu,88,29.0,137.0,78.0
+2019-05-19,India,Tamil Nadu,78,24.9,108.2,77.4
+2019-05-26,India,Tamil Nadu,78,31.4,117.9,69.3
+2019-06-02,India,Tamil Nadu,66,25.4,72.0,72.9
+2019-06-09,India,Tamil Nadu,89,23.4,144.7,69.2
+2019-06-16,India,Tamil Nadu,37,24.6,151.3,74.9
+2019-06-23,India,Tamil Nadu,59,24.9,153.1,77.2
+2019-06-30,India,Tamil Nadu,83,21.3,155.6,84.4
+2019-07-07,India,Tamil Nadu,33,26.2,115.3,77.5
+2019-07-14,India,Tamil Nadu,37,28.5,142.8,78.8
+2019-07-21,India,Tamil Nadu,17,25.4,131.6,78.2
+2019-07-28,India,Tamil Nadu,44,20.6,96.9,72.1
+2019-08-04,India,Tamil Nadu,51,26.8,139.4,75.5
+2019-08-11,India,Tamil Nadu,77,24.0,0.0,80.6
+2019-08-18,India,Tamil Nadu,68,27.0,110.0,76.6
+2019-08-25,India,Tamil Nadu,42,30.7,119.8,75.3
+2019-09-01,India,Tamil Nadu,37,23.7,84.7,79.4
+2019-09-08,India,Tamil Nadu,17,28.1,53.0,77.2
+2019-09-15,India,Tamil Nadu,54,28.9,92.5,66.3
+2019-09-22,India,Tamil Nadu,25,27.5,174.4,82.4
+2019-09-29,India,Tamil Nadu,31,25.6,53.1,67.1
+2019-10-06,India,Tamil Nadu,49,32.3,23.4,79.3
+2019-10-13,India,Tamil Nadu,49,29.7,129.3,69.5
+2019-10-20,India,Tamil Nadu,26,26.4,1.6,75.3
+2019-10-27,India,Tamil Nadu,45,32.1,88.5,75.2
+2019-11-03,India,Tamil Nadu,25,27.2,95.8,79.2
+2019-11-10,India,Tamil Nadu,32,25.9,61.3,82.2
+2019-11-17,India,Tamil Nadu,33,27.6,76.0,73.5
+2019-11-24,India,Tamil Nadu,37,29.4,58.4,68.2
+2019-12-01,India,Tamil Nadu,23,25.6,46.5,73.4
+2019-12-08,India,Tamil Nadu,44,33.2,40.3,71.8
+2019-12-15,India,Tamil Nadu,68,33.1,30.8,75.7
+2019-12-22,India,Tamil Nadu,77,27.1,53.2,74.5
+2019-12-29,India,Tamil Nadu,75,26.2,157.4,76.3
+2020-01-05,India,Tamil Nadu,63,28.7,80.6,83.2
+2020-01-12,India,Tamil Nadu,74,28.5,132.3,79.6
+2020-01-19,India,Tamil Nadu,52,23.9,74.5,71.7
+2020-01-26,India,Tamil Nadu,74,25.4,73.2,76.7
+2020-02-02,India,Tamil Nadu,67,28.0,83.0,81.4
+2020-02-09,India,Tamil Nadu,90,30.8,77.2,77.1
+2020-02-16,India,Tamil Nadu,90,20.2,73.8,78.0
+2020-02-23,India,Tamil Nadu,93,28.6,102.0,83.1
+2020-03-01,India,Tamil Nadu,101,25.4,104.7,76.8
+2020-03-08,India,Tamil Nadu,48,30.6,95.9,76.1
+2020-03-15,India,Tamil Nadu,75,30.9,125.8,81.1
+2020-03-22,India,Tamil Nadu,68,28.4,80.7,69.3
+2020-03-29,India,Tamil Nadu,108,22.5,136.6,64.1
+2020-04-05,India,Tamil Nadu,86,22.7,160.0,70.5
+2020-04-12,India,Tamil Nadu,93,25.7,166.9,75.2
+2020-04-19,India,Tamil Nadu,69,28.2,114.1,78.1
+2020-04-26,India,Tamil Nadu,68,24.2,47.9,75.3
+2020-05-03,India,Tamil Nadu,57,21.6,120.5,68.9
+2020-05-10,India,Tamil Nadu,103,27.9,64.0,75.6
+2020-05-17,India,Tamil Nadu,60,26.9,57.6,75.9
+2020-05-24,India,Tamil Nadu,70,28.1,112.6,74.8
+2020-05-31,India,Tamil Nadu,69,28.6,163.9,73.7
+2020-06-07,India,Tamil Nadu,79,30.6,118.8,73.2
+2020-06-14,India,Tamil Nadu,72,25.4,90.9,71.1
+2020-06-21,India,Tamil Nadu,48,31.6,108.9,75.4
+2020-06-28,India,Tamil Nadu,52,25.9,52.3,64.1
+2020-07-05,India,Tamil Nadu,64,27.1,186.9,82.8
+2020-07-12,India,Tamil Nadu,70,34.3,155.6,65.0
+2020-07-19,India,Tamil Nadu,60,30.1,88.4,67.9
+2020-07-26,India,Tamil Nadu,30,21.8,99.1,71.9
+2020-08-02,India,Tamil Nadu,61,31.6,98.3,75.9
+2020-08-09,India,Tamil Nadu,53,28.0,118.1,79.1
+2020-08-16,India,Tamil Nadu,42,28.9,171.3,81.2
+2020-08-23,India,Tamil Nadu,67,25.3,125.5,76.1
+2020-08-30,India,Tamil Nadu,27,31.0,130.6,75.1
+2020-09-06,India,Tamil Nadu,58,27.4,119.1,66.4
+2020-09-13,India,Tamil Nadu,42,34.2,22.2,68.0
+2020-09-20,India,Tamil Nadu,22,26.3,110.4,74.6
+2020-09-27,India,Tamil Nadu,60,31.9,118.6,72.2
+2020-10-04,India,Tamil Nadu,43,26.5,50.3,75.9
+2020-10-11,India,Tamil Nadu,45,29.6,127.9,77.6
+2020-10-18,India,Tamil Nadu,42,26.3,72.8,78.7
+2020-10-25,India,Tamil Nadu,68,30.5,31.7,72.5
+2020-11-01,India,Tamil Nadu,74,29.7,111.8,78.5
+2020-11-08,India,Tamil Nadu,18,34.0,36.8,68.9
+2020-11-15,India,Tamil Nadu,21,25.8,102.2,76.2
+2020-11-22,India,Tamil Nadu,62,22.4,69.4,79.6
+2020-11-29,India,Tamil Nadu,62,33.1,98.7,79.1
+2020-12-06,India,Tamil Nadu,36,26.5,115.5,78.3
+2020-12-13,India,Tamil Nadu,38,32.9,98.4,75.4
+2020-12-20,India,Tamil Nadu,92,25.7,12.1,75.3
+2020-12-27,India,Tamil Nadu,49,24.9,219.0,82.1
+2021-01-03,India,Tamil Nadu,66,28.1,94.6,83.5
+2021-01-10,India,Tamil Nadu,66,31.5,114.3,74.4
+2021-01-17,India,Tamil Nadu,41,26.8,41.9,79.1
+2021-01-24,India,Tamil Nadu,89,27.2,82.4,78.2
+2021-01-31,India,Tamil Nadu,65,31.6,126.9,71.9
+2021-02-07,India,Tamil Nadu,63,27.0,81.2,73.0
+2021-02-14,India,Tamil Nadu,61,26.6,138.1,69.7
+2021-02-21,India,Tamil Nadu,83,23.2,156.6,71.0
+2021-02-28,India,Tamil Nadu,60,29.4,152.8,73.9
+2021-03-07,India,Tamil Nadu,87,23.3,0.0,75.8
+2021-03-14,India,Tamil Nadu,66,29.4,38.8,80.2
+2021-03-21,India,Tamil Nadu,55,25.3,71.2,75.4
+2021-03-28,India,Tamil Nadu,80,27.9,117.2,80.5
+2021-04-04,India,Tamil Nadu,61,24.0,106.0,69.7
+2021-04-11,India,Tamil Nadu,94,23.9,23.5,72.2
+2021-04-18,India,Tamil Nadu,71,34.8,77.1,80.4
+2021-04-25,India,Tamil Nadu,103,23.0,128.0,76.2
+2021-05-02,India,Tamil Nadu,74,23.4,211.8,83.0
+2021-05-09,India,Tamil Nadu,71,27.1,71.4,75.5
+2021-05-16,India,Tamil Nadu,74,29.5,88.2,82.1
+2021-05-23,India,Tamil Nadu,75,27.2,141.0,66.9
+2021-05-30,India,Tamil Nadu,83,28.1,43.6,66.5
+2021-06-06,India,Tamil Nadu,73,30.9,106.9,83.6
+2021-06-13,India,Tamil Nadu,48,31.7,116.8,73.6
+2021-06-20,India,Tamil Nadu,73,26.2,89.7,81.8
+2021-06-27,India,Tamil Nadu,63,29.0,134.8,77.6
+2021-07-04,India,Tamil Nadu,73,23.5,145.6,72.7
+2021-07-11,India,Tamil Nadu,49,31.6,73.2,79.7
+2021-07-18,India,Tamil Nadu,52,26.9,110.3,76.4
+2021-07-25,India,Tamil Nadu,8,24.0,95.1,86.4
+2021-08-01,India,Tamil Nadu,40,30.6,142.3,68.2
+2021-08-08,India,Tamil Nadu,63,25.0,174.2,80.5
+2021-08-15,India,Tamil Nadu,64,28.4,152.5,75.0
+2021-08-22,India,Tamil Nadu,42,27.6,72.8,84.1
+2021-08-29,India,Tamil Nadu,53,25.3,63.6,70.5
+2021-09-05,India,Tamil Nadu,43,27.7,191.9,80.9
+2021-09-12,India,Tamil Nadu,24,32.2,80.2,65.7
+2021-09-19,India,Tamil Nadu,36,28.4,91.1,79.1
+2021-09-26,India,Tamil Nadu,46,30.2,160.0,74.4
+2021-10-03,India,Tamil Nadu,40,22.7,95.0,68.8
+2021-10-10,India,Tamil Nadu,72,28.7,109.3,72.6
+2021-10-17,India,Tamil Nadu,28,24.2,46.8,83.3
+2021-10-24,India,Tamil Nadu,30,25.2,192.1,79.9
+2021-10-31,India,Tamil Nadu,59,28.7,177.8,78.5
+2021-11-07,India,Tamil Nadu,42,30.4,137.2,75.2
+2021-11-14,India,Tamil Nadu,45,28.8,129.4,73.6
+2021-11-21,India,Tamil Nadu,84,27.1,104.6,68.7
+2021-11-28,India,Tamil Nadu,56,25.8,85.5,70.9
+2021-12-05,India,Tamil Nadu,61,27.4,61.4,78.3
+2021-12-12,India,Tamil Nadu,56,27.8,73.5,86.0
+2021-12-19,India,Tamil Nadu,95,24.2,156.6,70.7
+2021-12-26,India,Tamil Nadu,37,28.2,140.5,64.6
+2022-01-02,India,Tamil Nadu,65,32.0,112.7,85.2
+2022-01-09,India,Tamil Nadu,58,28.4,168.5,80.1
+2022-01-16,India,Tamil Nadu,45,24.7,5.1,72.8
+2022-01-23,India,Tamil Nadu,42,35.8,74.0,71.6
+2022-01-30,India,Tamil Nadu,70,27.2,73.4,83.7
+2022-02-06,India,Tamil Nadu,63,28.0,94.6,78.9
+2022-02-13,India,Tamil Nadu,67,30.0,164.6,77.3
+2022-02-20,India,Tamil Nadu,50,25.1,89.0,77.8
+2022-02-27,India,Tamil Nadu,64,30.5,108.3,74.3
+2022-03-06,India,Tamil Nadu,68,26.6,123.9,74.4
+2022-03-13,India,Tamil Nadu,85,29.4,120.3,68.8
+2022-03-20,India,Tamil Nadu,80,35.5,118.8,66.5
+2022-03-27,India,Tamil Nadu,67,22.5,226.7,86.2
+2022-04-03,India,Tamil Nadu,51,21.3,64.9,74.1
+2022-04-10,India,Tamil Nadu,81,27.8,92.5,75.6
+2022-04-17,India,Tamil Nadu,67,25.1,65.9,75.2
+2022-04-24,India,Tamil Nadu,88,30.7,101.4,84.3
+2022-05-01,India,Tamil Nadu,101,31.3,105.3,75.8
+2022-05-08,India,Tamil Nadu,70,26.9,121.9,73.7
+2022-05-15,India,Tamil Nadu,81,24.5,70.3,70.4
+2022-05-22,India,Tamil Nadu,68,31.1,96.2,76.1
+2022-05-29,India,Tamil Nadu,40,25.6,134.5,78.3
+2022-06-05,India,Tamil Nadu,56,27.2,64.7,73.0
+2022-06-12,India,Tamil Nadu,81,27.9,86.8,73.2
+2022-06-19,India,Tamil Nadu,69,29.7,71.8,72.2
+2022-06-26,India,Tamil Nadu,87,29.5,75.8,73.8
+2022-07-03,India,Tamil Nadu,83,26.2,176.4,80.5
+2022-07-10,India,Tamil Nadu,71,26.1,93.3,72.8
+2022-07-17,India,Tamil Nadu,52,26.3,129.2,78.4
+2022-07-24,India,Tamil Nadu,43,31.9,104.3,79.2
+2022-07-31,India,Tamil Nadu,51,25.8,129.2,77.2
+2022-08-07,India,Tamil Nadu,28,27.0,162.0,69.4
+2022-08-14,India,Tamil Nadu,40,30.8,134.4,76.8
+2022-08-21,India,Tamil Nadu,17,29.5,168.8,87.6
+2022-08-28,India,Tamil Nadu,4,26.7,80.7,83.1
+2022-09-04,India,Tamil Nadu,62,29.5,89.7,83.2
+2022-09-11,India,Tamil Nadu,32,29.1,36.8,72.1
+2022-09-18,India,Tamil Nadu,67,24.0,146.2,67.7
+2022-09-25,India,Tamil Nadu,37,33.9,84.6,76.6
+2022-10-02,India,Tamil Nadu,45,30.7,151.0,76.3
+2022-10-09,India,Tamil Nadu,24,26.1,117.5,75.8
+2022-10-16,India,Tamil Nadu,21,28.0,84.7,72.0
+2022-10-23,India,Tamil Nadu,55,28.2,68.8,72.6
+2022-10-30,India,Tamil Nadu,42,29.9,60.8,76.8
+2022-11-06,India,Tamil Nadu,54,33.1,155.3,67.3
+2022-11-13,India,Tamil Nadu,79,31.8,122.4,73.3
+2022-11-20,India,Tamil Nadu,51,30.0,179.1,81.8
+2022-11-27,India,Tamil Nadu,28,26.3,99.0,73.9
+2022-12-04,India,Tamil Nadu,81,30.0,162.7,73.5
+2022-12-11,India,Tamil Nadu,48,23.3,142.2,83.4
+2022-12-18,India,Tamil Nadu,23,27.4,141.7,77.5
+2022-12-25,India,Tamil Nadu,48,25.5,99.5,68.2
+2023-01-01,India,Tamil Nadu,63,24.0,85.2,73.3
+2023-01-08,India,Tamil Nadu,76,27.7,120.1,76.9
+2023-01-15,India,Tamil Nadu,68,30.6,130.7,90.5
+2023-01-22,India,Tamil Nadu,59,35.8,116.5,74.6
+2023-01-29,India,Tamil Nadu,84,32.5,165.6,78.0
+2023-02-05,India,Tamil Nadu,67,24.2,38.0,81.2
+2023-02-12,India,Tamil Nadu,48,30.2,71.3,83.3
+2023-02-19,India,Tamil Nadu,78,23.8,157.8,62.0
+2023-02-26,India,Tamil Nadu,61,27.7,70.6,74.0
+2023-03-05,India,Tamil Nadu,79,32.6,172.2,71.6
+2023-03-12,India,Tamil Nadu,72,24.0,142.9,80.2
+2023-03-19,India,Tamil Nadu,100,28.1,96.2,66.9
+2023-03-26,India,Tamil Nadu,92,25.7,69.6,74.2
+2023-04-02,India,Tamil Nadu,84,26.2,21.9,70.6
+2023-04-09,India,Tamil Nadu,55,34.6,49.6,68.5
+2023-04-16,India,Tamil Nadu,80,23.1,148.2,82.5
+2023-04-23,India,Tamil Nadu,92,26.6,171.6,75.9
+2023-04-30,India,Tamil Nadu,85,26.5,101.8,68.8
+2023-05-07,India,Tamil Nadu,98,28.6,64.2,70.6
+2023-05-14,India,Tamil Nadu,78,33.9,91.5,75.3
+2023-05-21,India,Tamil Nadu,39,28.4,33.0,77.1
+2023-05-28,India,Tamil Nadu,57,25.8,120.2,78.0
+2023-06-04,India,Tamil Nadu,66,26.6,76.2,74.5
+2023-06-11,India,Tamil Nadu,72,30.0,79.3,76.9
+2023-06-18,India,Tamil Nadu,73,28.6,89.6,75.9
+2023-06-25,India,Tamil Nadu,53,30.5,172.6,70.0
+2023-07-02,India,Tamil Nadu,60,23.2,137.2,73.3
+2023-07-09,India,Tamil Nadu,65,26.2,86.9,81.1
+2023-07-16,India,Tamil Nadu,47,27.7,130.7,78.9
+2023-07-23,India,Tamil Nadu,68,23.6,64.0,68.3
+2023-07-30,India,Tamil Nadu,64,32.0,163.5,64.9
+2023-08-06,India,Tamil Nadu,73,34.6,144.5,64.2
+2023-08-13,India,Tamil Nadu,28,28.1,90.7,77.3
+2023-08-20,India,Tamil Nadu,43,28.0,164.8,78.1
+2023-08-27,India,Tamil Nadu,16,28.3,52.7,74.3
+2023-09-03,India,Tamil Nadu,54,31.1,12.6,79.3
+2023-09-10,India,Tamil Nadu,36,32.0,103.5,79.6
+2023-09-17,India,Tamil Nadu,17,24.4,161.2,74.5
+2023-09-24,India,Tamil Nadu,73,26.6,82.9,77.3
+2023-10-01,India,Tamil Nadu,52,29.6,108.3,87.3
+2023-10-08,India,Tamil Nadu,37,28.8,80.8,76.6
+2023-10-15,India,Tamil Nadu,46,28.3,152.6,72.3
+2023-10-22,India,Tamil Nadu,37,30.8,73.5,70.9
+2023-10-29,India,Tamil Nadu,41,26.6,146.1,70.0
+2023-11-05,India,Tamil Nadu,58,35.6,116.5,77.9
+2023-11-12,India,Tamil Nadu,47,26.6,56.7,75.9
+2023-11-19,India,Tamil Nadu,31,23.1,115.0,80.3
+2023-11-26,India,Tamil Nadu,56,29.3,135.7,77.9
+2023-12-03,India,Tamil Nadu,39,27.3,54.9,72.8
+2023-12-10,India,Tamil Nadu,53,27.8,143.7,68.4
+2023-12-17,India,Tamil Nadu,35,24.8,70.4,77.8
+2023-12-24,India,Tamil Nadu,32,30.2,45.9,78.3
+2023-12-31,India,Tamil Nadu,51,26.1,175.9,83.5
+2018-01-07,India,Kerala,40,28.9,78.6,66.9
+2018-01-14,India,Kerala,31,24.7,71.5,72.1
+2018-01-21,India,Kerala,47,25.7,101.3,71.9
+2018-01-28,India,Kerala,71,31.1,104.3,77.3
+2018-02-04,India,Kerala,70,24.5,50.7,78.5
+2018-02-11,India,Kerala,33,27.2,169.1,75.5
+2018-02-18,India,Kerala,46,25.0,125.2,70.4
+2018-02-25,India,Kerala,28,32.8,87.7,81.6
+2018-03-04,India,Kerala,59,26.4,43.7,75.4
+2018-03-11,India,Kerala,52,28.2,149.1,71.3
+2018-03-18,India,Kerala,58,26.4,114.5,77.5
+2018-03-25,India,Kerala,46,24.8,64.4,71.5
+2018-04-01,India,Kerala,25,28.3,128.3,70.8
+2018-04-08,India,Kerala,50,34.5,54.7,79.2
+2018-04-15,India,Kerala,56,28.8,99.9,73.1
+2018-04-22,India,Kerala,57,26.7,146.7,77.8
+2018-04-29,India,Kerala,42,26.5,90.5,69.1
+2018-05-06,India,Kerala,49,24.9,152.5,75.3
+2018-05-13,India,Kerala,40,27.3,107.9,87.3
+2018-05-20,India,Kerala,44,26.0,121.2,62.4
+2018-05-27,India,Kerala,42,26.9,60.3,77.5
+2018-06-03,India,Kerala,43,22.6,74.1,60.6
+2018-06-10,India,Kerala,17,28.8,68.3,77.7
+2018-06-17,India,Kerala,34,25.1,116.7,71.6
+2018-06-24,India,Kerala,21,26.3,83.6,73.2
+2018-07-01,India,Kerala,19,28.9,74.9,75.1
+2018-07-08,India,Kerala,62,23.4,136.5,77.5
+2018-07-15,India,Kerala,40,24.9,91.6,74.4
+2018-07-22,India,Kerala,18,26.5,53.2,81.0
+2018-07-29,India,Kerala,18,30.6,130.5,74.9
+2018-08-05,India,Kerala,6,26.8,99.4,79.3
+2018-08-12,India,Kerala,16,28.3,55.3,70.0
+2018-08-19,India,Kerala,14,22.1,182.4,69.0
+2018-08-26,India,Kerala,6,31.5,65.5,63.5
+2018-09-02,India,Kerala,15,25.4,8.9,76.4
+2018-09-09,India,Kerala,5,31.4,55.2,67.0
+2018-09-16,India,Kerala,28,27.7,136.9,82.1
+2018-09-23,India,Kerala,12,28.8,132.0,71.8
+2018-09-30,India,Kerala,35,24.4,102.5,75.4
+2018-10-07,India,Kerala,3,27.3,103.6,76.2
+2018-10-14,India,Kerala,0,25.6,152.0,70.1
+2018-10-21,India,Kerala,4,30.0,146.3,72.7
+2018-10-28,India,Kerala,25,28.8,71.7,71.1
+2018-11-04,India,Kerala,5,29.8,152.4,68.7
+2018-11-11,India,Kerala,33,28.8,63.0,78.2
+2018-11-18,India,Kerala,43,26.2,101.5,82.3
+2018-11-25,India,Kerala,23,30.2,123.7,70.7
+2018-12-02,India,Kerala,1,29.7,91.6,72.0
+2018-12-09,India,Kerala,24,22.8,22.1,77.9
+2018-12-16,India,Kerala,22,26.5,86.7,76.1
+2018-12-23,India,Kerala,31,24.0,136.5,76.5
+2018-12-30,India,Kerala,27,30.5,67.5,81.1
+2019-01-06,India,Kerala,39,30.7,129.4,69.8
+2019-01-13,India,Kerala,33,29.0,101.2,74.5
+2019-01-20,India,Kerala,14,30.4,123.1,75.2
+2019-01-27,India,Kerala,55,29.5,128.9,86.5
+2019-02-03,India,Kerala,50,22.3,103.1,84.1
+2019-02-10,India,Kerala,50,29.0,136.0,71.9
+2019-02-17,India,Kerala,30,27.2,99.2,79.1
+2019-02-24,India,Kerala,25,31.9,83.1,76.3
+2019-03-03,India,Kerala,30,30.2,157.9,72.4
+2019-03-10,India,Kerala,31,28.8,158.2,67.8
+2019-03-17,India,Kerala,17,26.6,67.2,70.9
+2019-03-24,India,Kerala,71,29.8,113.5,66.5
+2019-03-31,India,Kerala,41,33.0,70.0,80.8
+2019-04-07,India,Kerala,45,28.5,66.6,86.1
+2019-04-14,India,Kerala,77,28.4,72.5,84.3
+2019-04-21,India,Kerala,61,32.9,138.3,71.9
+2019-04-28,India,Kerala,38,28.0,152.5,80.6
+2019-05-05,India,Kerala,58,30.8,127.3,61.1
+2019-05-12,India,Kerala,43,26.7,64.6,70.8
+2019-05-19,India,Kerala,52,29.4,45.4,75.9
+2019-05-26,India,Kerala,45,33.6,56.9,73.3
+2019-06-02,India,Kerala,10,31.4,87.8,81.0
+2019-06-09,India,Kerala,19,24.2,113.9,67.9
+2019-06-16,India,Kerala,37,26.4,130.9,65.5
+2019-06-23,India,Kerala,38,31.1,92.2,73.2
+2019-06-30,India,Kerala,29,27.4,155.6,69.4
+2019-07-07,India,Kerala,25,28.6,84.9,60.6
+2019-07-14,India,Kerala,9,30.7,131.1,76.8
+2019-07-21,India,Kerala,25,29.2,77.1,76.8
+2019-07-28,India,Kerala,17,25.1,64.3,76.8
+2019-08-04,India,Kerala,42,25.5,63.1,73.5
+2019-08-11,India,Kerala,0,26.4,99.4,75.5
+2019-08-18,India,Kerala,16,22.7,58.9,76.2
+2019-08-25,India,Kerala,4,30.1,103.9,74.5
+2019-09-01,India,Kerala,21,30.7,63.2,69.4
+2019-09-08,India,Kerala,16,24.0,196.6,75.4
+2019-09-15,India,Kerala,2,25.6,87.4,72.9
+2019-09-22,India,Kerala,50,29.9,82.0,80.1
+2019-09-29,India,Kerala,37,27.1,106.1,76.9
+2019-10-06,India,Kerala,9,27.8,66.8,68.7
+2019-10-13,India,Kerala,0,26.7,180.4,83.8
+2019-10-20,India,Kerala,11,25.9,103.0,82.0
+2019-10-27,India,Kerala,21,26.1,97.6,71.9
+2019-11-03,India,Kerala,1,25.9,79.6,80.8
+2019-11-10,India,Kerala,22,23.7,103.8,73.2
+2019-11-17,India,Kerala,5,29.0,98.7,74.7
+2019-11-24,India,Kerala,18,28.3,135.3,70.1
+2019-12-01,India,Kerala,11,31.1,120.2,81.5
+2019-12-08,India,Kerala,42,22.5,108.0,76.8
+2019-12-15,India,Kerala,21,31.6,121.5,78.8
+2019-12-22,India,Kerala,36,24.3,104.7,79.9
+2019-12-29,India,Kerala,36,30.5,82.9,73.7
+2020-01-05,India,Kerala,43,26.4,79.4,76.5
+2020-01-12,India,Kerala,37,27.4,53.5,71.3
+2020-01-19,India,Kerala,36,28.6,109.6,77.6
+2020-01-26,India,Kerala,60,28.8,98.2,80.7
+2020-02-02,India,Kerala,36,24.4,89.8,75.2
+2020-02-09,India,Kerala,51,33.4,109.0,71.0
+2020-02-16,India,Kerala,49,28.8,112.2,84.0
+2020-02-23,India,Kerala,65,27.1,21.8,74.2
+2020-03-01,India,Kerala,62,27.7,10.4,72.5
+2020-03-08,India,Kerala,42,29.6,66.4,72.2
+2020-03-15,India,Kerala,68,26.0,18.8,78.8
+2020-03-22,India,Kerala,68,23.4,149.8,74.5
+2020-03-29,India,Kerala,38,28.1,105.4,76.9
+2020-04-05,India,Kerala,57,31.6,55.1,73.0
+2020-04-12,India,Kerala,64,26.5,131.1,81.9
+2020-04-19,India,Kerala,29,22.2,105.0,80.1
+2020-04-26,India,Kerala,60,30.2,126.7,68.9
+2020-05-03,India,Kerala,49,28.8,126.0,70.2
+2020-05-10,India,Kerala,62,22.9,8.9,75.7
+2020-05-17,India,Kerala,29,28.8,97.5,74.1
+2020-05-24,India,Kerala,53,27.3,116.9,72.8
+2020-05-31,India,Kerala,32,28.6,112.7,79.4
+2020-06-07,India,Kerala,28,30.0,84.5,76.7
+2020-06-14,India,Kerala,31,25.3,103.7,65.6
+2020-06-21,India,Kerala,20,23.2,131.2,80.3
+2020-06-28,India,Kerala,34,29.3,136.0,79.5
+2020-07-05,India,Kerala,21,30.2,74.0,75.4
+2020-07-12,India,Kerala,43,25.8,101.4,76.7
+2020-07-19,India,Kerala,64,28.8,125.7,78.3
+2020-07-26,India,Kerala,16,22.6,72.5,82.4
+2020-08-02,India,Kerala,2,30.7,109.2,85.5
+2020-08-09,India,Kerala,29,31.7,170.0,69.9
+2020-08-16,India,Kerala,0,25.1,101.2,73.7
+2020-08-23,India,Kerala,23,29.3,105.7,82.4
+2020-08-30,India,Kerala,9,34.9,104.3,74.5
+2020-09-06,India,Kerala,0,26.7,11.7,73.9
+2020-09-13,India,Kerala,0,29.4,50.4,70.5
+2020-09-20,India,Kerala,1,27.4,100.3,80.4
+2020-09-27,India,Kerala,7,29.4,209.2,76.9
+2020-10-04,India,Kerala,14,25.7,92.2,70.6
+2020-10-11,India,Kerala,26,28.3,13.5,74.9
+2020-10-18,India,Kerala,0,26.8,73.9,68.1
+2020-10-25,India,Kerala,34,30.5,92.7,78.9
+2020-11-01,India,Kerala,3,30.8,78.3,75.7
+2020-11-08,India,Kerala,0,25.9,113.7,70.8
+2020-11-15,India,Kerala,8,25.3,87.7,82.6
+2020-11-22,India,Kerala,35,29.5,93.3,81.1
+2020-11-29,India,Kerala,31,31.5,30.6,76.0
+2020-12-06,India,Kerala,10,29.1,125.5,75.3
+2020-12-13,India,Kerala,16,22.9,74.2,88.4
+2020-12-20,India,Kerala,45,22.1,129.3,79.3
+2020-12-27,India,Kerala,17,29.4,133.8,84.2
+2021-01-03,India,Kerala,52,25.2,56.2,73.7
+2021-01-10,India,Kerala,23,29.6,119.5,65.9
+2021-01-17,India,Kerala,47,22.5,146.8,82.9
+2021-01-24,India,Kerala,19,25.0,159.3,73.7
+2021-01-31,India,Kerala,37,25.1,82.8,75.2
+2021-02-07,India,Kerala,31,23.8,148.5,74.2
+2021-02-14,India,Kerala,63,31.3,52.7,66.9
+2021-02-21,India,Kerala,28,33.7,81.5,74.8
+2021-02-28,India,Kerala,53,28.0,81.0,74.5
+2021-03-07,India,Kerala,42,24.7,85.5,66.0
+2021-03-14,India,Kerala,62,27.7,109.2,76.2
+2021-03-21,India,Kerala,19,23.4,40.5,77.6
+2021-03-28,India,Kerala,53,28.5,52.8,82.9
+2021-04-04,India,Kerala,36,27.3,149.1,69.7
+2021-04-11,India,Kerala,57,24.2,65.4,75.3
+2021-04-18,India,Kerala,32,30.9,27.0,74.1
+2021-04-25,India,Kerala,61,27.4,193.4,76.5
+2021-05-02,India,Kerala,28,33.9,145.1,72.8
+2021-05-09,India,Kerala,49,27.9,77.3,67.4
+2021-05-16,India,Kerala,48,28.8,170.8,73.2
+2021-05-23,India,Kerala,24,26.0,134.9,74.4
+2021-05-30,India,Kerala,56,28.0,115.6,76.3
+2021-06-06,India,Kerala,27,23.7,66.3,78.2
+2021-06-13,India,Kerala,32,28.7,3.2,88.6
+2021-06-20,India,Kerala,56,31.6,86.5,77.1
+2021-06-27,India,Kerala,46,31.5,91.8,74.3
+2021-07-04,India,Kerala,25,35.0,107.7,84.8
+2021-07-11,India,Kerala,15,30.9,144.0,73.0
+2021-07-18,India,Kerala,14,31.4,78.7,70.5
+2021-07-25,India,Kerala,32,26.4,134.3,77.6
+2021-08-01,India,Kerala,37,29.3,76.2,78.5
+2021-08-08,India,Kerala,21,29.8,118.0,71.2
+2021-08-15,India,Kerala,0,25.5,99.0,66.8
+2021-08-22,India,Kerala,12,27.4,78.1,75.5
+2021-08-29,India,Kerala,9,28.1,124.3,72.7
+2021-09-05,India,Kerala,13,32.4,100.1,74.1
+2021-09-12,India,Kerala,0,27.5,71.6,70.0
+2021-09-19,India,Kerala,20,30.6,74.8,74.2
+2021-09-26,India,Kerala,8,27.2,125.3,67.3
+2021-10-03,India,Kerala,28,28.2,100.9,66.7
+2021-10-10,India,Kerala,25,25.4,113.4,75.0
+2021-10-17,India,Kerala,13,34.6,48.4,71.8
+2021-10-24,India,Kerala,19,24.7,131.3,79.2
+2021-10-31,India,Kerala,13,28.7,154.8,69.2
+2021-11-07,India,Kerala,13,25.8,135.6,65.8
+2021-11-14,India,Kerala,15,29.0,62.1,71.9
+2021-11-21,India,Kerala,34,30.9,58.7,70.7
+2021-11-28,India,Kerala,11,27.2,68.9,78.6
+2021-12-05,India,Kerala,35,31.1,73.5,74.2
+2021-12-12,India,Kerala,53,27.3,130.2,74.7
+2021-12-19,India,Kerala,13,32.7,46.9,77.6
+2021-12-26,India,Kerala,44,28.6,102.7,69.7
+2022-01-02,India,Kerala,32,28.6,88.6,72.8
+2022-01-09,India,Kerala,33,29.2,95.0,60.8
+2022-01-16,India,Kerala,14,23.7,91.6,68.0
+2022-01-23,India,Kerala,44,31.7,87.2,73.0
+2022-01-30,India,Kerala,45,26.9,184.2,73.6
+2022-02-06,India,Kerala,35,30.9,164.1,71.3
+2022-02-13,India,Kerala,23,31.8,132.4,80.4
+2022-02-20,India,Kerala,43,32.6,69.5,76.0
+2022-02-27,India,Kerala,48,25.4,43.5,66.3
+2022-03-06,India,Kerala,8,23.4,54.6,73.9
+2022-03-13,India,Kerala,49,30.3,3.6,74.6
+2022-03-20,India,Kerala,52,29.6,98.3,85.1
+2022-03-27,India,Kerala,73,31.2,71.1,75.6
+2022-04-03,India,Kerala,38,27.3,107.7,79.9
+2022-04-10,India,Kerala,29,21.5,110.2,79.9
+2022-04-17,India,Kerala,35,30.0,127.1,63.6
+2022-04-24,India,Kerala,36,26.8,92.8,71.3
+2022-05-01,India,Kerala,46,33.0,95.7,71.5
+2022-05-08,India,Kerala,36,29.6,102.1,74.0
+2022-05-15,India,Kerala,29,26.0,76.1,76.7
+2022-05-22,India,Kerala,37,29.2,156.5,76.6
+2022-05-29,India,Kerala,53,24.1,163.1,69.1
+2022-06-05,India,Kerala,11,29.9,90.5,73.7
+2022-06-12,India,Kerala,34,29.0,124.8,69.6
+2022-06-19,India,Kerala,9,28.1,123.4,75.0
+2022-06-26,India,Kerala,22,26.4,109.0,79.2
+2022-07-03,India,Kerala,28,34.6,24.2,72.2
+2022-07-10,India,Kerala,32,27.4,50.7,77.2
+2022-07-17,India,Kerala,0,28.1,113.3,72.9
+2022-07-24,India,Kerala,23,25.9,106.3,75.8
+2022-07-31,India,Kerala,28,29.6,76.8,75.1
+2022-08-07,India,Kerala,30,27.7,50.3,70.2
+2022-08-14,India,Kerala,0,32.2,147.0,76.2
+2022-08-21,India,Kerala,11,28.0,162.5,78.1
+2022-08-28,India,Kerala,0,29.9,49.2,71.5
+2022-09-04,India,Kerala,0,29.4,128.6,74.2
+2022-09-11,India,Kerala,16,27.9,80.5,71.0
+2022-09-18,India,Kerala,0,25.7,37.3,68.3
+2022-09-25,India,Kerala,18,28.7,106.0,75.5
+2022-10-02,India,Kerala,0,31.6,76.3,77.0
+2022-10-09,India,Kerala,1,32.1,50.2,71.4
+2022-10-16,India,Kerala,7,23.4,101.3,76.1
+2022-10-23,India,Kerala,50,23.4,179.3,77.7
+2022-10-30,India,Kerala,8,25.6,138.3,78.9
+2022-11-06,India,Kerala,0,32.2,83.8,73.2
+2022-11-13,India,Kerala,0,29.2,47.0,72.2
+2022-11-20,India,Kerala,27,26.9,117.8,75.1
+2022-11-27,India,Kerala,33,31.8,85.2,72.6
+2022-12-04,India,Kerala,27,31.1,129.6,70.2
+2022-12-11,India,Kerala,0,28.3,142.1,72.1
+2022-12-18,India,Kerala,10,30.1,0.0,71.3
+2022-12-25,India,Kerala,40,24.9,70.0,81.1
+2023-01-01,India,Kerala,12,27.2,145.3,69.7
+2023-01-08,India,Kerala,15,30.6,123.2,72.7
+2023-01-15,India,Kerala,38,32.4,31.2,72.0
+2023-01-22,India,Kerala,28,33.4,115.3,77.4
+2023-01-29,India,Kerala,51,29.7,104.2,67.1
+2023-02-05,India,Kerala,27,30.9,132.1,75.2
+2023-02-12,India,Kerala,58,21.1,106.3,80.4
+2023-02-19,India,Kerala,59,30.4,97.0,80.4
+2023-02-26,India,Kerala,54,26.7,127.1,72.3
+2023-03-05,India,Kerala,61,24.1,51.1,80.3
+2023-03-12,India,Kerala,47,29.9,103.5,63.0
+2023-03-19,India,Kerala,71,29.4,78.6,71.4
+2023-03-26,India,Kerala,34,27.8,118.2,78.9
+2023-04-02,India,Kerala,50,28.6,152.8,84.1
+2023-04-09,India,Kerala,70,27.3,110.8,76.2
+2023-04-16,India,Kerala,34,25.0,88.8,69.4
+2023-04-23,India,Kerala,60,29.1,132.4,71.8
+2023-04-30,India,Kerala,38,31.3,177.4,75.3
+2023-05-07,India,Kerala,23,25.0,55.9,81.2
+2023-05-14,India,Kerala,42,31.7,65.3,71.6
+2023-05-21,India,Kerala,33,25.9,137.3,84.1
+2023-05-28,India,Kerala,38,26.7,93.5,77.7
+2023-06-04,India,Kerala,46,32.2,145.9,69.1
+2023-06-11,India,Kerala,28,32.6,80.2,73.5
+2023-06-18,India,Kerala,35,26.5,33.3,68.4
+2023-06-25,India,Kerala,57,32.5,75.5,71.8
+2023-07-02,India,Kerala,19,24.7,33.6,70.9
+2023-07-09,India,Kerala,8,22.8,94.9,79.7
+2023-07-16,India,Kerala,27,28.3,115.8,74.6
+2023-07-23,India,Kerala,41,28.6,67.5,82.5
+2023-07-30,India,Kerala,34,31.6,140.5,67.1
+2023-08-06,India,Kerala,22,30.0,38.5,73.9
+2023-08-13,India,Kerala,42,33.0,129.0,70.7
+2023-08-20,India,Kerala,0,28.1,89.8,73.4
+2023-08-27,India,Kerala,19,27.7,119.9,73.1
+2023-09-03,India,Kerala,15,25.4,94.4,76.6
+2023-09-10,India,Kerala,3,23.2,82.4,83.4
+2023-09-17,India,Kerala,29,28.0,96.5,82.8
+2023-09-24,India,Kerala,18,30.4,61.1,76.8
+2023-10-01,India,Kerala,5,25.9,65.2,83.5
+2023-10-08,India,Kerala,16,32.8,139.9,77.0
+2023-10-15,India,Kerala,20,23.8,108.3,82.1
+2023-10-22,India,Kerala,2,28.5,168.5,74.1
+2023-10-29,India,Kerala,16,28.5,130.7,66.4
+2023-11-05,India,Kerala,23,30.4,89.2,80.5
+2023-11-12,India,Kerala,0,34.4,70.0,79.2
+2023-11-19,India,Kerala,19,23.2,18.6,77.7
+2023-11-26,India,Kerala,18,26.6,29.1,71.5
+2023-12-03,India,Kerala,15,30.4,99.3,76.3
+2023-12-10,India,Kerala,15,33.2,59.3,71.5
+2023-12-17,India,Kerala,27,29.6,58.4,75.7
+2023-12-24,India,Kerala,10,25.9,113.2,70.0
+2023-12-31,India,Kerala,37,28.3,33.6,64.3
+2018-01-07,India,Maharashtra,75,29.4,121.9,77.7
+2018-01-14,India,Maharashtra,48,27.6,113.1,75.4
+2018-01-21,India,Maharashtra,128,27.3,65.9,75.9
+2018-01-28,India,Maharashtra,93,29.1,87.5,79.6
+2018-02-04,India,Maharashtra,71,29.3,124.3,85.3
+2018-02-11,India,Maharashtra,76,29.4,62.9,77.8
+2018-02-18,India,Maharashtra,105,26.7,88.2,79.9
+2018-02-25,India,Maharashtra,74,24.3,102.2,71.5
+2018-03-04,India,Maharashtra,101,27.3,87.7,87.1
+2018-03-11,India,Maharashtra,127,23.9,77.4,80.1
+2018-03-18,India,Maharashtra,102,23.2,24.8,84.4
+2018-03-25,India,Maharashtra,96,25.4,121.4,61.8
+2018-04-01,India,Maharashtra,98,29.0,137.0,69.9
+2018-04-08,India,Maharashtra,90,25.2,110.2,70.5
+2018-04-15,India,Maharashtra,92,25.0,126.0,79.3
+2018-04-22,India,Maharashtra,94,28.1,42.1,73.5
+2018-04-29,India,Maharashtra,109,35.9,55.5,82.3
+2018-05-06,India,Maharashtra,99,28.8,170.3,76.9
+2018-05-13,India,Maharashtra,82,27.8,148.9,80.5
+2018-05-20,India,Maharashtra,89,24.0,91.9,71.0
+2018-05-27,India,Maharashtra,89,31.7,81.7,74.8
+2018-06-03,India,Maharashtra,89,30.5,10.1,72.0
+2018-06-10,India,Maharashtra,93,31.6,80.3,65.6
+2018-06-17,India,Maharashtra,79,26.1,52.4,71.9
+2018-06-24,India,Maharashtra,98,26.2,11.8,79.5
+2018-07-01,India,Maharashtra,77,30.0,54.5,74.0
+2018-07-08,India,Maharashtra,75,29.8,126.7,71.3
+2018-07-15,India,Maharashtra,84,29.4,158.2,78.5
+2018-07-22,India,Maharashtra,57,28.3,156.4,77.0
+2018-07-29,India,Maharashtra,60,32.2,127.9,72.8
+2018-08-05,India,Maharashtra,70,28.9,118.5,76.0
+2018-08-12,India,Maharashtra,78,33.1,142.9,76.0
+2018-08-19,India,Maharashtra,58,24.9,115.9,84.0
+2018-08-26,India,Maharashtra,48,25.5,73.9,69.6
+2018-09-02,India,Maharashtra,72,26.9,43.8,75.1
+2018-09-09,India,Maharashtra,73,25.3,160.8,77.6
+2018-09-16,India,Maharashtra,70,26.0,134.2,69.5
+2018-09-23,India,Maharashtra,43,28.5,122.1,69.1
+2018-09-30,India,Maharashtra,36,29.8,62.1,77.3
+2018-10-07,India,Maharashtra,66,30.5,50.7,77.8
+2018-10-14,India,Maharashtra,49,25.9,123.3,76.3
+2018-10-21,India,Maharashtra,34,25.0,21.5,76.7
+2018-10-28,India,Maharashtra,54,28.3,89.5,78.4
+2018-11-04,India,Maharashtra,65,27.0,129.3,76.7
+2018-11-11,India,Maharashtra,71,29.4,38.6,78.8
+2018-11-18,India,Maharashtra,61,24.9,90.2,74.8
+2018-11-25,India,Maharashtra,45,29.0,157.3,80.4
+2018-12-02,India,Maharashtra,83,29.9,153.2,76.9
+2018-12-09,India,Maharashtra,85,34.0,140.9,76.2
+2018-12-16,India,Maharashtra,95,28.4,101.0,73.2
+2018-12-23,India,Maharashtra,53,25.5,161.3,77.5
+2018-12-30,India,Maharashtra,89,29.1,16.0,78.1
+2019-01-06,India,Maharashtra,71,26.2,104.9,84.8
+2019-01-13,India,Maharashtra,81,24.8,159.3,84.8
+2019-01-20,India,Maharashtra,76,31.0,153.7,71.3
+2019-01-27,India,Maharashtra,72,31.7,167.4,77.8
+2019-02-03,India,Maharashtra,93,34.0,78.8,73.3
+2019-02-10,India,Maharashtra,96,32.7,134.2,77.1
+2019-02-17,India,Maharashtra,87,28.1,122.3,62.4
+2019-02-24,India,Maharashtra,90,28.7,54.0,76.9
+2019-03-03,India,Maharashtra,92,33.3,162.9,72.7
+2019-03-10,India,Maharashtra,84,27.8,81.9,76.0
+2019-03-17,India,Maharashtra,84,24.6,124.9,78.1
+2019-03-24,India,Maharashtra,109,30.7,74.7,76.3
+2019-03-31,India,Maharashtra,94,27.9,118.2,72.4
+2019-04-07,India,Maharashtra,73,27.4,70.1,74.1
+2019-04-14,India,Maharashtra,92,26.5,88.6,73.7
+2019-04-21,India,Maharashtra,86,27.8,119.2,79.4
+2019-04-28,India,Maharashtra,89,24.4,58.3,72.6
+2019-05-05,India,Maharashtra,96,25.7,48.2,72.7
+2019-05-12,India,Maharashtra,78,29.8,77.7,72.9
+2019-05-19,India,Maharashtra,63,27.9,66.1,77.9
+2019-05-26,India,Maharashtra,129,26.9,112.0,75.9
+2019-06-02,India,Maharashtra,60,29.0,59.8,74.5
+2019-06-09,India,Maharashtra,76,27.8,66.7,79.6
+2019-06-16,India,Maharashtra,77,27.6,74.6,83.7
+2019-06-23,India,Maharashtra,85,33.5,132.6,77.4
+2019-06-30,India,Maharashtra,90,29.2,22.9,73.6
+2019-07-07,India,Maharashtra,100,27.9,43.8,74.7
+2019-07-14,India,Maharashtra,67,31.7,97.5,79.8
+2019-07-21,India,Maharashtra,66,22.9,63.0,82.8
+2019-07-28,India,Maharashtra,92,27.3,88.0,84.5
+2019-08-04,India,Maharashtra,43,34.7,93.6,76.5
+2019-08-11,India,Maharashtra,47,32.4,53.3,76.1
+2019-08-18,India,Maharashtra,54,26.2,66.5,72.0
+2019-08-25,India,Maharashtra,64,26.4,133.3,69.5
+2019-09-01,India,Maharashtra,56,31.7,79.5,71.4
+2019-09-08,India,Maharashtra,65,31.5,107.8,72.3
+2019-09-15,India,Maharashtra,53,24.7,127.3,77.0
+2019-09-22,India,Maharashtra,75,25.5,64.5,77.7
+2019-09-29,India,Maharashtra,48,26.1,118.3,64.6
+2019-10-06,India,Maharashtra,47,27.9,63.6,70.3
+2019-10-13,India,Maharashtra,25,28.9,92.5,63.8
+2019-10-20,India,Maharashtra,50,26.2,118.3,61.3
+2019-10-27,India,Maharashtra,64,26.4,155.5,73.1
+2019-11-03,India,Maharashtra,63,28.4,14.8,78.8
+2019-11-10,India,Maharashtra,87,29.5,257.0,64.6
+2019-11-17,India,Maharashtra,56,27.1,111.5,74.8
+2019-11-24,India,Maharashtra,76,26.3,113.2,67.4
+2019-12-01,India,Maharashtra,85,26.8,54.8,72.7
+2019-12-08,India,Maharashtra,80,26.4,114.3,71.3
+2019-12-15,India,Maharashtra,81,30.1,173.9,74.1
+2019-12-22,India,Maharashtra,85,28.3,151.8,71.4
+2019-12-29,India,Maharashtra,80,27.4,97.4,75.5
+2020-01-05,India,Maharashtra,93,27.7,108.6,82.9
+2020-01-12,India,Maharashtra,95,30.6,81.8,70.6
+2020-01-19,India,Maharashtra,79,30.6,158.9,72.0
+2020-01-26,India,Maharashtra,78,23.1,84.3,80.0
+2020-02-02,India,Maharashtra,70,29.9,92.4,76.6
+2020-02-09,India,Maharashtra,65,28.3,0.0,74.1
+2020-02-16,India,Maharashtra,114,31.6,131.1,77.3
+2020-02-23,India,Maharashtra,89,25.2,169.9,79.7
+2020-03-01,India,Maharashtra,85,31.4,55.7,70.9
+2020-03-08,India,Maharashtra,91,26.4,57.7,81.1
+2020-03-15,India,Maharashtra,100,29.1,77.2,65.9
+2020-03-22,India,Maharashtra,126,22.3,97.3,68.2
+2020-03-29,India,Maharashtra,84,30.7,104.2,81.3
+2020-04-05,India,Maharashtra,116,29.6,108.0,76.3
+2020-04-12,India,Maharashtra,82,30.2,111.5,66.7
+2020-04-19,India,Maharashtra,132,27.6,103.7,69.3
+2020-04-26,India,Maharashtra,91,32.5,124.1,75.4
+2020-05-03,India,Maharashtra,75,25.1,103.1,76.3
+2020-05-10,India,Maharashtra,79,29.0,93.8,65.5
+2020-05-17,India,Maharashtra,70,26.8,175.5,77.8
+2020-05-24,India,Maharashtra,81,29.5,38.1,80.4
+2020-05-31,India,Maharashtra,66,27.7,153.0,68.6
+2020-06-07,India,Maharashtra,42,26.2,141.5,67.4
+2020-06-14,India,Maharashtra,75,26.6,122.1,81.0
+2020-06-21,India,Maharashtra,74,26.8,146.2,65.7
+2020-06-28,India,Maharashtra,78,28.6,118.0,72.5
+2020-07-05,India,Maharashtra,60,20.5,73.7,77.3
+2020-07-12,India,Maharashtra,75,28.2,117.9,73.3
+2020-07-19,India,Maharashtra,73,25.1,91.7,78.1
+2020-07-26,India,Maharashtra,37,26.2,109.0,78.6
+2020-08-02,India,Maharashtra,84,31.5,86.5,77.1
+2020-08-09,India,Maharashtra,52,23.9,71.6,73.6
+2020-08-16,India,Maharashtra,65,33.2,65.7,72.2
+2020-08-23,India,Maharashtra,56,24.4,84.2,76.6
+2020-08-30,India,Maharashtra,64,27.7,78.8,67.4
+2020-09-06,India,Maharashtra,69,33.3,100.7,76.1
+2020-09-13,India,Maharashtra,82,24.2,168.1,76.0
+2020-09-20,India,Maharashtra,65,25.8,172.7,78.9
+2020-09-27,India,Maharashtra,59,28.7,90.1,81.0
+2020-10-04,India,Maharashtra,61,22.1,55.3,74.1
+2020-10-11,India,Maharashtra,59,27.8,148.8,65.2
+2020-10-18,India,Maharashtra,64,22.5,130.4,74.5
+2020-10-25,India,Maharashtra,67,25.4,151.2,80.2
+2020-11-01,India,Maharashtra,72,27.6,123.2,71.5
+2020-11-08,India,Maharashtra,66,32.9,142.8,71.4
+2020-11-15,India,Maharashtra,34,24.1,122.9,77.3
+2020-11-22,India,Maharashtra,46,24.5,88.7,73.5
+2020-11-29,India,Maharashtra,55,29.2,110.1,74.0
+2020-12-06,India,Maharashtra,59,31.1,166.2,72.6
+2020-12-13,India,Maharashtra,82,29.5,85.7,74.3
+2020-12-20,India,Maharashtra,67,22.3,152.7,75.4
+2020-12-27,India,Maharashtra,98,27.7,98.5,66.3
+2021-01-03,India,Maharashtra,62,28.1,117.7,79.8
+2021-01-10,India,Maharashtra,48,29.4,89.3,79.2
+2021-01-17,India,Maharashtra,89,27.7,75.9,77.2
+2021-01-24,India,Maharashtra,71,25.9,71.5,74.4
+2021-01-31,India,Maharashtra,81,30.5,85.2,60.5
+2021-02-07,India,Maharashtra,90,24.9,34.7,68.8
+2021-02-14,India,Maharashtra,97,32.0,112.5,72.0
+2021-02-21,India,Maharashtra,66,26.6,72.2,69.2
+2021-02-28,India,Maharashtra,87,26.8,106.3,74.5
+2021-03-07,India,Maharashtra,106,25.2,124.3,68.4
+2021-03-14,India,Maharashtra,88,25.0,69.9,67.7
+2021-03-21,India,Maharashtra,104,30.9,120.6,79.9
+2021-03-28,India,Maharashtra,116,24.7,86.8,71.1
+2021-04-04,India,Maharashtra,124,24.4,135.7,79.5
+2021-04-11,India,Maharashtra,87,26.8,128.5,86.4
+2021-04-18,India,Maharashtra,67,23.4,24.8,78.6
+2021-04-25,India,Maharashtra,101,26.9,117.5,75.9
+2021-05-02,India,Maharashtra,84,28.7,151.2,70.2
+2021-05-09,India,Maharashtra,99,25.7,133.2,79.5
+2021-05-16,India,Maharashtra,114,31.6,52.9,83.3
+2021-05-23,India,Maharashtra,81,30.2,171.3,66.7
+2021-05-30,India,Maharashtra,98,25.8,128.9,69.7
+2021-06-06,India,Maharashtra,70,32.1,127.8,76.4
+2021-06-13,India,Maharashtra,82,25.5,150.0,78.9
+2021-06-20,India,Maharashtra,109,26.7,19.0,69.6
+2021-06-27,India,Maharashtra,59,24.2,107.6,80.0
+2021-07-04,India,Maharashtra,119,28.6,137.5,75.1
+2021-07-11,India,Maharashtra,85,23.0,142.3,74.1
+2021-07-18,India,Maharashtra,43,29.3,70.7,76.1
+2021-07-25,India,Maharashtra,84,29.8,111.9,78.2
+2021-08-01,India,Maharashtra,56,29.1,105.9,70.6
+2021-08-08,India,Maharashtra,65,31.6,157.5,73.8
+2021-08-15,India,Maharashtra,92,25.3,146.9,78.3
+2021-08-22,India,Maharashtra,71,25.4,84.9,76.2
+2021-08-29,India,Maharashtra,70,27.4,65.1,79.4
+2021-09-05,India,Maharashtra,60,25.3,154.2,80.9
+2021-09-12,India,Maharashtra,58,28.2,122.2,70.7
+2021-09-19,India,Maharashtra,79,21.5,135.1,67.2
+2021-09-26,India,Maharashtra,52,27.0,91.5,71.9
+2021-10-03,India,Maharashtra,62,32.3,0.5,81.4
+2021-10-10,India,Maharashtra,43,24.4,57.0,83.4
+2021-10-17,India,Maharashtra,43,24.5,145.5,76.7
+2021-10-24,India,Maharashtra,74,28.6,59.0,80.5
+2021-10-31,India,Maharashtra,59,29.6,114.5,83.8
+2021-11-07,India,Maharashtra,45,24.5,118.0,85.4
+2021-11-14,India,Maharashtra,47,26.9,116.7,74.7
+2021-11-21,India,Maharashtra,50,31.4,192.8,76.0
+2021-11-28,India,Maharashtra,73,23.4,110.3,80.5
+2021-12-05,India,Maharashtra,80,28.0,76.4,69.5
+2021-12-12,India,Maharashtra,79,30.7,38.2,82.9
+2021-12-19,India,Maharashtra,70,32.2,46.3,68.2
+2021-12-26,India,Maharashtra,71,29.5,171.9,78.5
+2022-01-02,India,Maharashtra,102,24.9,149.2,70.2
+2022-01-09,India,Maharashtra,78,27.1,163.6,78.4
+2022-01-16,India,Maharashtra,83,26.4,86.4,77.1
+2022-01-23,India,Maharashtra,52,26.2,93.4,75.4
+2022-01-30,India,Maharashtra,61,29.4,60.8,69.2
+2022-02-06,India,Maharashtra,118,22.6,45.8,71.5
+2022-02-13,India,Maharashtra,92,26.4,107.1,77.0
+2022-02-20,India,Maharashtra,119,27.8,52.2,82.3
+2022-02-27,India,Maharashtra,79,23.0,59.0,73.6
+2022-03-06,India,Maharashtra,112,29.5,70.9,85.8
+2022-03-13,India,Maharashtra,87,28.6,141.1,80.5
+2022-03-20,India,Maharashtra,98,25.6,103.1,79.3
+2022-03-27,India,Maharashtra,95,23.3,67.9,74.6
+2022-04-03,India,Maharashtra,119,33.9,44.6,77.5
+2022-04-10,India,Maharashtra,105,34.8,83.8,77.5
+2022-04-17,India,Maharashtra,58,28.6,96.0,77.2
+2022-04-24,India,Maharashtra,126,30.0,105.0,73.9
+2022-05-01,India,Maharashtra,81,26.0,83.9,85.0
+2022-05-08,India,Maharashtra,96,26.3,94.1,79.2
+2022-05-15,India,Maharashtra,90,24.1,78.7,72.0
+2022-05-22,India,Maharashtra,105,29.3,116.7,66.1
+2022-05-29,India,Maharashtra,104,28.8,155.4,77.2
+2022-06-05,India,Maharashtra,84,29.4,153.8,77.6
+2022-06-12,India,Maharashtra,64,34.8,135.6,77.9
+2022-06-19,India,Maharashtra,72,24.1,111.7,75.7
+2022-06-26,India,Maharashtra,61,28.4,163.5,78.5
+2022-07-03,India,Maharashtra,70,27.7,67.8,73.1
+2022-07-10,India,Maharashtra,65,26.6,49.8,74.4
+2022-07-17,India,Maharashtra,66,19.2,182.1,80.4
+2022-07-24,India,Maharashtra,97,28.1,53.1,83.5
+2022-07-31,India,Maharashtra,47,28.5,140.9,75.9
+2022-08-07,India,Maharashtra,61,26.8,105.3,72.7
+2022-08-14,India,Maharashtra,47,27.7,96.8,75.3
+2022-08-21,India,Maharashtra,30,25.8,48.6,79.9
+2022-08-28,India,Maharashtra,21,31.5,155.5,73.5
+2022-09-04,India,Maharashtra,51,26.9,97.4,69.9
+2022-09-11,India,Maharashtra,34,32.6,126.6,70.4
+2022-09-18,India,Maharashtra,49,27.0,91.5,77.5
+2022-09-25,India,Maharashtra,56,29.5,177.4,79.1
+2022-10-02,India,Maharashtra,47,27.5,85.7,80.9
+2022-10-09,India,Maharashtra,36,28.1,102.0,72.5
+2022-10-16,India,Maharashtra,49,29.0,97.6,77.5
+2022-10-23,India,Maharashtra,32,31.7,64.9,83.6
+2022-10-30,India,Maharashtra,65,29.3,119.0,71.0
+2022-11-06,India,Maharashtra,23,31.8,11.3,77.5
+2022-11-13,India,Maharashtra,44,25.1,165.2,72.1
+2022-11-20,India,Maharashtra,48,27.4,182.7,65.8
+2022-11-27,India,Maharashtra,47,32.5,174.3,74.5
+2022-12-04,India,Maharashtra,55,34.3,163.8,78.4
+2022-12-11,India,Maharashtra,92,27.9,93.6,76.7
+2022-12-18,India,Maharashtra,77,30.6,56.9,81.9
+2022-12-25,India,Maharashtra,74,30.1,158.7,69.4
+2023-01-01,India,Maharashtra,115,26.4,37.3,76.7
+2023-01-08,India,Maharashtra,81,22.5,98.7,78.2
+2023-01-15,India,Maharashtra,70,27.7,48.0,76.2
+2023-01-22,India,Maharashtra,85,21.4,147.8,79.8
+2023-01-29,India,Maharashtra,100,28.7,143.0,76.1
+2023-02-05,India,Maharashtra,91,27.1,152.5,76.6
+2023-02-12,India,Maharashtra,80,24.2,111.5,70.8
+2023-02-19,India,Maharashtra,112,25.6,57.4,85.6
+2023-02-26,India,Maharashtra,74,33.8,51.1,75.4
+2023-03-05,India,Maharashtra,88,25.9,63.3,81.2
+2023-03-12,India,Maharashtra,73,31.2,124.2,86.5
+2023-03-19,India,Maharashtra,111,31.8,145.9,70.1
+2023-03-26,India,Maharashtra,86,29.0,90.9,70.9
+2023-04-02,India,Maharashtra,85,34.1,100.0,78.9
+2023-04-09,India,Maharashtra,90,25.7,143.3,68.3
+2023-04-16,India,Maharashtra,102,28.1,104.5,74.1
+2023-04-23,India,Maharashtra,91,30.1,129.4,70.1
+2023-04-30,India,Maharashtra,99,31.6,135.8,68.1
+2023-05-07,India,Maharashtra,79,22.1,101.9,84.5
+2023-05-14,India,Maharashtra,82,25.5,130.6,67.3
+2023-05-21,India,Maharashtra,101,29.8,74.6,73.8
+2023-05-28,India,Maharashtra,93,29.3,110.7,73.3
+2023-06-04,India,Maharashtra,83,27.6,118.3,72.5
+2023-06-11,India,Maharashtra,67,25.0,98.6,70.9
+2023-06-18,India,Maharashtra,75,28.8,108.5,78.9
+2023-06-25,India,Maharashtra,66,29.2,122.0,77.2
+2023-07-02,India,Maharashtra,45,28.4,114.6,75.0
+2023-07-09,India,Maharashtra,63,28.5,188.5,73.2
+2023-07-16,India,Maharashtra,53,29.1,112.5,81.0
+2023-07-23,India,Maharashtra,74,30.2,123.6,74.3
+2023-07-30,India,Maharashtra,79,31.1,134.9,69.3
+2023-08-06,India,Maharashtra,63,27.8,102.9,75.4
+2023-08-13,India,Maharashtra,57,31.6,96.7,69.4
+2023-08-20,India,Maharashtra,49,28.5,149.2,78.0
+2023-08-27,India,Maharashtra,58,35.5,110.6,81.4
+2023-09-03,India,Maharashtra,75,29.6,133.6,81.1
+2023-09-10,India,Maharashtra,63,30.6,87.4,72.1
+2023-09-17,India,Maharashtra,79,30.8,91.1,80.3
+2023-09-24,India,Maharashtra,61,25.3,66.5,74.3
+2023-10-01,India,Maharashtra,57,26.4,154.1,77.1
+2023-10-08,India,Maharashtra,25,23.7,47.4,76.4
+2023-10-15,India,Maharashtra,92,31.0,93.7,91.2
+2023-10-22,India,Maharashtra,83,27.5,95.7,80.0
+2023-10-29,India,Maharashtra,68,23.1,28.5,71.9
+2023-11-05,India,Maharashtra,25,29.5,142.8,69.0
+2023-11-12,India,Maharashtra,64,30.6,66.9,64.9
+2023-11-19,India,Maharashtra,61,30.4,95.1,72.7
+2023-11-26,India,Maharashtra,73,26.9,46.1,71.4
+2023-12-03,India,Maharashtra,65,29.0,106.7,70.0
+2023-12-10,India,Maharashtra,47,21.5,107.1,82.1
+2023-12-17,India,Maharashtra,65,26.2,113.2,81.3
+2023-12-24,India,Maharashtra,105,25.9,21.2,75.5
+2023-12-31,India,Maharashtra,76,28.8,99.1,76.6
+2018-01-07,Brazil,Sao Paulo,75,30.7,71.6,73.8
+2018-01-14,Brazil,Sao Paulo,65,26.8,125.9,80.7
+2018-01-21,Brazil,Sao Paulo,49,28.9,95.2,75.6
+2018-01-28,Brazil,Sao Paulo,38,27.1,48.5,70.5
+2018-02-04,Brazil,Sao Paulo,84,28.8,167.7,72.7
+2018-02-11,Brazil,Sao Paulo,87,31.4,52.0,70.1
+2018-02-18,Brazil,Sao Paulo,80,27.7,48.4,71.8
+2018-02-25,Brazil,Sao Paulo,71,25.6,0.0,73.4
+2018-03-04,Brazil,Sao Paulo,80,28.0,150.4,75.3
+2018-03-11,Brazil,Sao Paulo,58,31.2,100.4,85.7
+2018-03-18,Brazil,Sao Paulo,75,25.2,124.6,81.3
+2018-03-25,Brazil,Sao Paulo,83,25.0,170.4,71.0
+2018-04-01,Brazil,Sao Paulo,70,31.9,82.3,71.9
+2018-04-08,Brazil,Sao Paulo,107,30.7,142.4,75.2
+2018-04-15,Brazil,Sao Paulo,113,28.1,151.7,72.8
+2018-04-22,Brazil,Sao Paulo,98,32.7,94.9,82.2
+2018-04-29,Brazil,Sao Paulo,84,32.7,0.7,78.6
+2018-05-06,Brazil,Sao Paulo,94,29.4,108.7,76.2
+2018-05-13,Brazil,Sao Paulo,80,29.6,108.7,80.7
+2018-05-20,Brazil,Sao Paulo,49,29.5,174.7,72.8
+2018-05-27,Brazil,Sao Paulo,72,28.2,108.6,78.6
+2018-06-03,Brazil,Sao Paulo,83,30.3,200.2,79.0
+2018-06-10,Brazil,Sao Paulo,58,27.6,44.6,63.5
+2018-06-17,Brazil,Sao Paulo,44,20.3,120.5,73.1
+2018-06-24,Brazil,Sao Paulo,72,28.4,70.5,77.3
+2018-07-01,Brazil,Sao Paulo,38,25.9,90.5,76.1
+2018-07-08,Brazil,Sao Paulo,50,28.6,42.8,77.8
+2018-07-15,Brazil,Sao Paulo,70,23.7,76.8,72.3
+2018-07-22,Brazil,Sao Paulo,61,28.5,61.7,83.2
+2018-07-29,Brazil,Sao Paulo,46,27.0,37.8,72.9
+2018-08-05,Brazil,Sao Paulo,23,29.1,124.3,79.0
+2018-08-12,Brazil,Sao Paulo,46,28.6,93.6,88.4
+2018-08-19,Brazil,Sao Paulo,14,26.1,104.4,75.0
+2018-08-26,Brazil,Sao Paulo,29,29.2,87.6,74.9
+2018-09-02,Brazil,Sao Paulo,47,24.7,135.2,80.5
+2018-09-09,Brazil,Sao Paulo,30,22.6,119.3,66.0
+2018-09-16,Brazil,Sao Paulo,59,30.6,126.3,77.3
+2018-09-23,Brazil,Sao Paulo,38,29.7,19.2,73.2
+2018-09-30,Brazil,Sao Paulo,75,27.5,75.3,69.8
+2018-10-07,Brazil,Sao Paulo,48,26.8,194.1,69.3
+2018-10-14,Brazil,Sao Paulo,39,28.7,63.1,72.7
+2018-10-21,Brazil,Sao Paulo,50,25.5,89.8,63.2
+2018-10-28,Brazil,Sao Paulo,51,31.7,118.2,86.3
+2018-11-04,Brazil,Sao Paulo,48,31.4,149.5,61.2
+2018-11-11,Brazil,Sao Paulo,39,23.9,52.8,70.0
+2018-11-18,Brazil,Sao Paulo,56,30.0,117.4,74.9
+2018-11-25,Brazil,Sao Paulo,36,30.4,117.7,66.4
+2018-12-02,Brazil,Sao Paulo,49,28.1,129.3,68.4
+2018-12-09,Brazil,Sao Paulo,31,23.3,141.0,76.2
+2018-12-16,Brazil,Sao Paulo,37,23.9,115.5,81.9
+2018-12-23,Brazil,Sao Paulo,66,30.4,78.3,79.1
+2018-12-30,Brazil,Sao Paulo,66,28.5,26.6,78.4
+2019-01-06,Brazil,Sao Paulo,77,29.2,107.8,70.6
+2019-01-13,Brazil,Sao Paulo,65,30.7,57.0,81.6
+2019-01-20,Brazil,Sao Paulo,86,28.4,92.9,74.6
+2019-01-27,Brazil,Sao Paulo,81,31.1,140.5,75.9
+2019-02-03,Brazil,Sao Paulo,39,25.5,123.3,74.2
+2019-02-10,Brazil,Sao Paulo,62,23.2,73.5,77.1
+2019-02-17,Brazil,Sao Paulo,93,26.2,130.5,72.2
+2019-02-24,Brazil,Sao Paulo,84,31.5,100.9,78.8
+2019-03-03,Brazil,Sao Paulo,62,27.3,134.5,80.0
+2019-03-10,Brazil,Sao Paulo,70,28.5,105.7,79.2
+2019-03-17,Brazil,Sao Paulo,60,26.2,106.8,80.9
+2019-03-24,Brazil,Sao Paulo,52,24.9,79.2,73.3
+2019-03-31,Brazil,Sao Paulo,103,32.5,94.8,73.6
+2019-04-07,Brazil,Sao Paulo,78,30.2,78.6,75.8
+2019-04-14,Brazil,Sao Paulo,50,32.3,93.3,67.8
+2019-04-21,Brazil,Sao Paulo,78,32.4,68.5,78.4
+2019-04-28,Brazil,Sao Paulo,55,26.8,89.6,82.9
+2019-05-05,Brazil,Sao Paulo,95,26.8,136.3,68.6
+2019-05-12,Brazil,Sao Paulo,53,30.7,110.9,72.5
+2019-05-19,Brazil,Sao Paulo,45,30.1,209.9,75.7
+2019-05-26,Brazil,Sao Paulo,61,29.4,134.4,70.4
+2019-06-02,Brazil,Sao Paulo,55,25.8,78.7,74.1
+2019-06-09,Brazil,Sao Paulo,60,24.3,107.0,74.1
+2019-06-16,Brazil,Sao Paulo,58,28.2,39.2,76.3
+2019-06-23,Brazil,Sao Paulo,63,28.7,116.0,80.7
+2019-06-30,Brazil,Sao Paulo,58,31.2,87.1,73.6
+2019-07-07,Brazil,Sao Paulo,38,30.3,125.2,75.7
+2019-07-14,Brazil,Sao Paulo,37,29.8,65.5,70.4
+2019-07-21,Brazil,Sao Paulo,77,27.8,148.5,70.2
+2019-07-28,Brazil,Sao Paulo,34,30.7,41.4,73.1
+2019-08-04,Brazil,Sao Paulo,43,30.0,60.5,66.9
+2019-08-11,Brazil,Sao Paulo,52,31.5,92.3,77.0
+2019-08-18,Brazil,Sao Paulo,36,23.5,64.0,75.0
+2019-08-25,Brazil,Sao Paulo,47,33.1,50.9,70.5
+2019-09-01,Brazil,Sao Paulo,25,26.1,0.0,84.7
+2019-09-08,Brazil,Sao Paulo,16,29.7,49.9,70.7
+2019-09-15,Brazil,Sao Paulo,34,25.8,74.2,74.3
+2019-09-22,Brazil,Sao Paulo,59,23.7,79.0,82.2
+2019-09-29,Brazil,Sao Paulo,47,29.4,126.5,85.3
+2019-10-06,Brazil,Sao Paulo,38,29.9,37.4,69.4
+2019-10-13,Brazil,Sao Paulo,18,25.6,60.1,70.6
+2019-10-20,Brazil,Sao Paulo,52,25.6,113.6,84.0
+2019-10-27,Brazil,Sao Paulo,40,29.9,35.1,75.6
+2019-11-03,Brazil,Sao Paulo,42,28.9,85.6,83.3
+2019-11-10,Brazil,Sao Paulo,60,28.5,21.5,74.5
+2019-11-17,Brazil,Sao Paulo,71,29.7,13.8,72.8
+2019-11-24,Brazil,Sao Paulo,44,27.5,112.9,83.1
+2019-12-01,Brazil,Sao Paulo,54,30.4,116.5,78.1
+2019-12-08,Brazil,Sao Paulo,26,26.4,82.1,70.7
+2019-12-15,Brazil,Sao Paulo,77,31.7,100.4,81.0
+2019-12-22,Brazil,Sao Paulo,45,28.2,47.5,74.0
+2019-12-29,Brazil,Sao Paulo,48,22.1,79.9,74.6
+2020-01-05,Brazil,Sao Paulo,88,25.7,48.9,76.0
+2020-01-12,Brazil,Sao Paulo,61,31.8,126.1,78.4
+2020-01-19,Brazil,Sao Paulo,67,22.6,85.2,70.2
+2020-01-26,Brazil,Sao Paulo,42,31.7,178.9,75.3
+2020-02-02,Brazil,Sao Paulo,69,28.2,103.6,78.4
+2020-02-09,Brazil,Sao Paulo,79,28.2,74.7,73.4
+2020-02-16,Brazil,Sao Paulo,98,22.0,87.3,78.4
+2020-02-23,Brazil,Sao Paulo,69,26.8,147.4,83.5
+2020-03-01,Brazil,Sao Paulo,92,26.3,92.7,74.6
+2020-03-08,Brazil,Sao Paulo,58,25.7,161.5,71.0
+2020-03-15,Brazil,Sao Paulo,84,29.6,149.2,75.9
+2020-03-22,Brazil,Sao Paulo,72,33.9,149.8,75.2
+2020-03-29,Brazil,Sao Paulo,74,31.3,133.2,77.1
+2020-04-05,Brazil,Sao Paulo,69,27.8,94.1,73.4
+2020-04-12,Brazil,Sao Paulo,47,28.8,74.1,75.9
+2020-04-19,Brazil,Sao Paulo,86,26.2,143.9,70.5
+2020-04-26,Brazil,Sao Paulo,72,25.5,131.0,73.5
+2020-05-03,Brazil,Sao Paulo,95,28.2,46.3,79.9
+2020-05-10,Brazil,Sao Paulo,73,26.9,121.0,78.9
+2020-05-17,Brazil,Sao Paulo,63,24.7,163.8,73.0
+2020-05-24,Brazil,Sao Paulo,56,32.9,124.4,76.3
+2020-05-31,Brazil,Sao Paulo,76,30.4,215.9,79.4
+2020-06-07,Brazil,Sao Paulo,61,30.2,86.9,73.3
+2020-06-14,Brazil,Sao Paulo,60,26.3,85.9,73.2
+2020-06-21,Brazil,Sao Paulo,64,27.2,109.7,75.4
+2020-06-28,Brazil,Sao Paulo,65,32.6,103.1,86.1
+2020-07-05,Brazil,Sao Paulo,21,26.7,154.0,74.6
+2020-07-12,Brazil,Sao Paulo,41,28.0,90.0,83.0
+2020-07-19,Brazil,Sao Paulo,50,27.0,150.7,77.0
+2020-07-26,Brazil,Sao Paulo,38,25.7,114.1,74.9
+2020-08-02,Brazil,Sao Paulo,62,25.9,67.4,70.0
+2020-08-09,Brazil,Sao Paulo,42,30.4,137.4,75.0
+2020-08-16,Brazil,Sao Paulo,36,27.3,140.8,65.9
+2020-08-23,Brazil,Sao Paulo,18,25.3,154.4,72.6
+2020-08-30,Brazil,Sao Paulo,31,28.7,85.2,72.2
+2020-09-06,Brazil,Sao Paulo,37,25.9,128.3,76.1
+2020-09-13,Brazil,Sao Paulo,44,24.7,93.2,76.3
+2020-09-20,Brazil,Sao Paulo,66,28.5,63.1,63.0
+2020-09-27,Brazil,Sao Paulo,13,24.1,21.4,75.7
+2020-10-04,Brazil,Sao Paulo,44,25.6,122.0,83.9
+2020-10-11,Brazil,Sao Paulo,32,26.7,97.9,66.0
+2020-10-18,Brazil,Sao Paulo,10,26.7,106.1,84.7
+2020-10-25,Brazil,Sao Paulo,27,26.8,26.7,72.5
+2020-11-01,Brazil,Sao Paulo,53,23.5,136.5,76.3
+2020-11-08,Brazil,Sao Paulo,43,26.4,97.2,83.0
+2020-11-15,Brazil,Sao Paulo,36,30.4,75.3,78.6
+2020-11-22,Brazil,Sao Paulo,22,22.3,99.7,72.6
+2020-11-29,Brazil,Sao Paulo,26,28.6,64.3,90.5
+2020-12-06,Brazil,Sao Paulo,63,24.4,134.8,74.3
+2020-12-13,Brazil,Sao Paulo,69,29.1,76.7,68.1
+2020-12-20,Brazil,Sao Paulo,53,24.1,122.4,79.6
+2020-12-27,Brazil,Sao Paulo,12,27.1,60.7,77.3
+2021-01-03,Brazil,Sao Paulo,63,30.1,104.8,73.9
+2021-01-10,Brazil,Sao Paulo,82,23.9,3.5,77.3
+2021-01-17,Brazil,Sao Paulo,70,22.8,57.9,78.8
+2021-01-24,Brazil,Sao Paulo,55,36.9,143.0,79.2
+2021-01-31,Brazil,Sao Paulo,67,29.6,159.8,74.2
+2021-02-07,Brazil,Sao Paulo,74,28.4,73.4,76.3
+2021-02-14,Brazil,Sao Paulo,70,32.4,92.4,78.4
+2021-02-21,Brazil,Sao Paulo,85,29.9,90.0,77.9
+2021-02-28,Brazil,Sao Paulo,68,24.8,144.1,74.2
+2021-03-07,Brazil,Sao Paulo,82,25.9,111.9,75.0
+2021-03-14,Brazil,Sao Paulo,78,29.2,124.3,88.9
+2021-03-21,Brazil,Sao Paulo,97,25.8,19.2,69.0
+2021-03-28,Brazil,Sao Paulo,83,30.2,46.0,87.3
+2021-04-04,Brazil,Sao Paulo,90,29.4,189.8,83.7
+2021-04-11,Brazil,Sao Paulo,83,30.5,136.9,73.8
+2021-04-18,Brazil,Sao Paulo,74,29.7,94.9,70.2
+2021-04-25,Brazil,Sao Paulo,82,25.0,102.6,66.1
+2021-05-02,Brazil,Sao Paulo,88,23.1,83.9,77.5
+2021-05-09,Brazil,Sao Paulo,89,30.0,112.8,69.4
+2021-05-16,Brazil,Sao Paulo,93,24.7,143.8,78.1
+2021-05-23,Brazil,Sao Paulo,53,28.1,67.2,68.5
+2021-05-30,Brazil,Sao Paulo,77,23.1,137.7,80.3
+2021-06-06,Brazil,Sao Paulo,70,27.9,182.4,74.5
+2021-06-13,Brazil,Sao Paulo,55,27.9,86.5,78.2
+2021-06-20,Brazil,Sao Paulo,64,25.9,127.3,72.5
+2021-06-27,Brazil,Sao Paulo,50,27.0,99.5,71.6
+2021-07-04,Brazil,Sao Paulo,71,25.5,133.7,75.9
+2021-07-11,Brazil,Sao Paulo,55,31.1,81.6,79.4
+2021-07-18,Brazil,Sao Paulo,48,27.5,150.1,77.8
+2021-07-25,Brazil,Sao Paulo,28,29.5,49.4,76.2
+2021-08-01,Brazil,Sao Paulo,76,25.0,123.4,61.6
+2021-08-08,Brazil,Sao Paulo,87,30.5,26.5,87.0
+2021-08-15,Brazil,Sao Paulo,39,27.5,62.9,83.4
+2021-08-22,Brazil,Sao Paulo,39,28.5,148.7,74.2
+2021-08-29,Brazil,Sao Paulo,23,24.2,74.8,73.7
+2021-09-05,Brazil,Sao Paulo,27,24.6,101.3,65.8
+2021-09-12,Brazil,Sao Paulo,34,33.8,86.2,72.6
+2021-09-19,Brazil,Sao Paulo,33,27.0,123.0,77.5
+2021-09-26,Brazil,Sao Paulo,38,27.4,152.5,67.4
+2021-10-03,Brazil,Sao Paulo,25,28.4,68.9,74.4
+2021-10-10,Brazil,Sao Paulo,38,29.9,46.5,80.3
+2021-10-17,Brazil,Sao Paulo,29,26.7,59.8,80.2
+2021-10-24,Brazil,Sao Paulo,39,24.5,142.1,70.5
+2021-10-31,Brazil,Sao Paulo,29,30.5,106.3,83.7
+2021-11-07,Brazil,Sao Paulo,62,27.4,94.7,78.1
+2021-11-14,Brazil,Sao Paulo,46,28.2,94.5,67.6
+2021-11-21,Brazil,Sao Paulo,42,26.0,124.7,73.0
+2021-11-28,Brazil,Sao Paulo,50,23.6,27.5,84.3
+2021-12-05,Brazil,Sao Paulo,60,29.2,63.5,79.4
+2021-12-12,Brazil,Sao Paulo,52,25.6,57.6,71.3
+2021-12-19,Brazil,Sao Paulo,44,28.5,101.5,81.5
+2021-12-26,Brazil,Sao Paulo,67,24.7,100.0,66.5
+2022-01-02,Brazil,Sao Paulo,73,28.3,86.5,73.0
+2022-01-09,Brazil,Sao Paulo,75,30.6,90.1,78.0
+2022-01-16,Brazil,Sao Paulo,48,29.0,91.8,76.9
+2022-01-23,Brazil,Sao Paulo,40,28.2,90.7,73.1
+2022-01-30,Brazil,Sao Paulo,73,24.9,80.6,79.5
+2022-02-06,Brazil,Sao Paulo,72,30.8,149.7,76.6
+2022-02-13,Brazil,Sao Paulo,74,25.1,179.5,67.9
+2022-02-20,Brazil,Sao Paulo,68,30.5,133.9,69.2
+2022-02-27,Brazil,Sao Paulo,65,25.6,20.8,75.7
+2022-03-06,Brazil,Sao Paulo,69,32.5,124.6,75.2
+2022-03-13,Brazil,Sao Paulo,106,28.3,89.8,75.3
+2022-03-20,Brazil,Sao Paulo,72,24.8,93.3,78.5
+2022-03-27,Brazil,Sao Paulo,81,32.7,127.1,71.4
+2022-04-03,Brazil,Sao Paulo,97,25.9,68.1,74.3
+2022-04-10,Brazil,Sao Paulo,82,30.2,99.1,78.9
+2022-04-17,Brazil,Sao Paulo,89,24.5,94.2,74.6
+2022-04-24,Brazil,Sao Paulo,67,26.3,63.5,74.8
+2022-05-01,Brazil,Sao Paulo,90,27.0,96.8,73.1
+2022-05-08,Brazil,Sao Paulo,65,32.2,134.5,66.1
+2022-05-15,Brazil,Sao Paulo,70,27.5,26.1,70.6
+2022-05-22,Brazil,Sao Paulo,64,26.7,100.3,68.1
+2022-05-29,Brazil,Sao Paulo,75,28.5,100.4,77.2
+2022-06-05,Brazil,Sao Paulo,63,26.8,104.8,71.0
+2022-06-12,Brazil,Sao Paulo,81,24.8,142.6,73.6
+2022-06-19,Brazil,Sao Paulo,75,28.9,64.6,76.3
+2022-06-26,Brazil,Sao Paulo,61,27.8,103.0,72.2
+2022-07-03,Brazil,Sao Paulo,77,28.7,76.8,69.6
+2022-07-10,Brazil,Sao Paulo,33,29.8,78.1,76.1
+2022-07-17,Brazil,Sao Paulo,53,22.1,143.4,76.1
+2022-07-24,Brazil,Sao Paulo,35,28.7,229.0,79.3
+2022-07-31,Brazil,Sao Paulo,57,23.0,142.2,79.3
+2022-08-07,Brazil,Sao Paulo,57,25.6,114.5,71.4
+2022-08-14,Brazil,Sao Paulo,47,30.9,78.3,80.7
+2022-08-21,Brazil,Sao Paulo,33,29.5,47.6,76.2
+2022-08-28,Brazil,Sao Paulo,28,29.4,158.7,76.4
+2022-09-04,Brazil,Sao Paulo,44,29.9,116.1,85.3
+2022-09-11,Brazil,Sao Paulo,41,26.2,130.8,74.4
+2022-09-18,Brazil,Sao Paulo,37,25.2,95.1,75.2
+2022-09-25,Brazil,Sao Paulo,21,26.2,111.5,70.4
+2022-10-02,Brazil,Sao Paulo,11,30.1,124.7,68.5
+2022-10-09,Brazil,Sao Paulo,36,25.0,94.9,80.8
+2022-10-16,Brazil,Sao Paulo,18,25.7,105.9,74.4
+2022-10-23,Brazil,Sao Paulo,53,23.9,46.1,87.4
+2022-10-30,Brazil,Sao Paulo,57,26.2,144.3,72.2
+2022-11-06,Brazil,Sao Paulo,44,28.2,73.6,78.4
+2022-11-13,Brazil,Sao Paulo,56,29.2,108.6,76.0
+2022-11-20,Brazil,Sao Paulo,41,35.8,150.0,76.1
+2022-11-27,Brazil,Sao Paulo,32,27.4,49.8,78.3
+2022-12-04,Brazil,Sao Paulo,42,26.9,126.8,73.8
+2022-12-11,Brazil,Sao Paulo,43,24.4,148.2,70.8
+2022-12-18,Brazil,Sao Paulo,57,22.6,99.2,73.3
+2022-12-25,Brazil,Sao Paulo,55,24.5,129.4,65.8
+2023-01-01,Brazil,Sao Paulo,71,28.3,102.3,75.8
+2023-01-08,Brazil,Sao Paulo,70,32.0,93.8,70.2
+2023-01-15,Brazil,Sao Paulo,51,27.2,150.6,72.0
+2023-01-22,Brazil,Sao Paulo,61,28.4,30.4,72.7
+2023-01-29,Brazil,Sao Paulo,85,28.7,60.1,70.6
+2023-02-05,Brazil,Sao Paulo,69,28.0,134.6,72.3
+2023-02-12,Brazil,Sao Paulo,69,28.6,169.9,73.9
+2023-02-19,Brazil,Sao Paulo,89,31.3,84.8,76.4
+2023-02-26,Brazil,Sao Paulo,89,26.3,113.6,83.7
+2023-03-05,Brazil,Sao Paulo,62,28.9,91.0,72.0
+2023-03-12,Brazil,Sao Paulo,82,32.5,152.6,71.7
+2023-03-19,Brazil,Sao Paulo,78,28.3,147.4,76.9
+2023-03-26,Brazil,Sao Paulo,82,26.4,113.6,73.3
+2023-04-02,Brazil,Sao Paulo,86,27.8,85.1,70.1
+2023-04-09,Brazil,Sao Paulo,88,28.1,171.5,69.8
+2023-04-16,Brazil,Sao Paulo,83,27.8,184.0,77.7
+2023-04-23,Brazil,Sao Paulo,56,27.8,71.9,76.6
+2023-04-30,Brazil,Sao Paulo,71,24.0,140.5,66.2
+2023-05-07,Brazil,Sao Paulo,90,24.9,83.9,75.9
+2023-05-14,Brazil,Sao Paulo,134,31.7,63.2,72.7
+2023-05-21,Brazil,Sao Paulo,68,27.2,64.7,71.4
+2023-05-28,Brazil,Sao Paulo,69,26.8,90.6,74.9
+2023-06-04,Brazil,Sao Paulo,75,25.1,114.8,75.6
+2023-06-11,Brazil,Sao Paulo,63,22.9,106.3,65.1
+2023-06-18,Brazil,Sao Paulo,73,30.0,141.8,76.7
+2023-06-25,Brazil,Sao Paulo,73,27.1,79.6,88.5
+2023-07-02,Brazil,Sao Paulo,76,24.5,30.6,72.7
+2023-07-09,Brazil,Sao Paulo,56,28.1,11.0,74.1
+2023-07-16,Brazil,Sao Paulo,26,20.8,101.0,69.9
+2023-07-23,Brazil,Sao Paulo,41,32.8,57.7,71.7
+2023-07-30,Brazil,Sao Paulo,44,28.0,170.7,69.0
+2023-08-06,Brazil,Sao Paulo,56,28.4,65.2,73.4
+2023-08-13,Brazil,Sao Paulo,44,25.7,86.5,72.8
+2023-08-20,Brazil,Sao Paulo,4,28.7,123.5,84.7
+2023-08-27,Brazil,Sao Paulo,55,27.5,45.4,73.1
+2023-09-03,Brazil,Sao Paulo,38,31.6,149.8,81.2
+2023-09-10,Brazil,Sao Paulo,57,32.2,163.9,75.7
+2023-09-17,Brazil,Sao Paulo,30,28.1,156.4,74.2
+2023-09-24,Brazil,Sao Paulo,24,24.6,93.1,75.4
+2023-10-01,Brazil,Sao Paulo,54,27.2,78.9,69.6
+2023-10-08,Brazil,Sao Paulo,38,31.6,141.3,74.6
+2023-10-15,Brazil,Sao Paulo,82,24.8,116.6,75.8
+2023-10-22,Brazil,Sao Paulo,55,31.3,112.6,74.8
+2023-10-29,Brazil,Sao Paulo,32,25.3,145.6,69.6
+2023-11-05,Brazil,Sao Paulo,34,22.5,124.6,76.2
+2023-11-12,Brazil,Sao Paulo,32,25.2,155.1,74.3
+2023-11-19,Brazil,Sao Paulo,28,33.8,73.7,80.7
+2023-11-26,Brazil,Sao Paulo,51,26.9,120.1,74.7
+2023-12-03,Brazil,Sao Paulo,42,26.4,36.1,82.3
+2023-12-10,Brazil,Sao Paulo,41,28.9,128.1,76.5
+2023-12-17,Brazil,Sao Paulo,56,31.5,120.5,76.0
+2023-12-24,Brazil,Sao Paulo,48,33.0,70.8,77.1
+2023-12-31,Brazil,Sao Paulo,49,22.2,21.5,69.9
+2018-01-07,Brazil,Rio de Janeiro,21,23.2,91.6,62.6
+2018-01-14,Brazil,Rio de Janeiro,29,22.5,141.9,75.1
+2018-01-21,Brazil,Rio de Janeiro,48,29.5,139.5,77.5
+2018-01-28,Brazil,Rio de Janeiro,53,28.7,136.1,72.7
+2018-02-04,Brazil,Rio de Janeiro,86,27.2,35.5,79.6
+2018-02-11,Brazil,Rio de Janeiro,59,25.4,138.5,70.8
+2018-02-18,Brazil,Rio de Janeiro,31,32.5,79.2,74.9
+2018-02-25,Brazil,Rio de Janeiro,72,26.0,23.7,77.1
+2018-03-04,Brazil,Rio de Janeiro,72,27.3,111.4,73.4
+2018-03-11,Brazil,Rio de Janeiro,56,28.4,20.6,79.7
+2018-03-18,Brazil,Rio de Janeiro,44,24.2,82.4,65.5
+2018-03-25,Brazil,Rio de Janeiro,63,28.4,109.1,76.5
+2018-04-01,Brazil,Rio de Janeiro,39,25.9,97.8,72.8
+2018-04-08,Brazil,Rio de Janeiro,73,25.7,135.6,82.9
+2018-04-15,Brazil,Rio de Janeiro,94,32.6,103.4,83.7
+2018-04-22,Brazil,Rio de Janeiro,56,22.8,108.9,75.4
+2018-04-29,Brazil,Rio de Janeiro,61,29.5,101.6,71.3
+2018-05-06,Brazil,Rio de Janeiro,56,31.6,107.3,78.1
+2018-05-13,Brazil,Rio de Janeiro,57,29.4,51.6,72.5
+2018-05-20,Brazil,Rio de Janeiro,59,24.2,66.8,76.6
+2018-05-27,Brazil,Rio de Janeiro,45,30.4,76.0,75.3
+2018-06-03,Brazil,Rio de Janeiro,69,30.1,147.6,77.4
+2018-06-10,Brazil,Rio de Janeiro,35,28.1,132.2,75.4
+2018-06-17,Brazil,Rio de Janeiro,43,28.7,60.2,86.7
+2018-06-24,Brazil,Rio de Janeiro,18,29.9,99.5,68.8
+2018-07-01,Brazil,Rio de Janeiro,19,30.2,162.0,71.3
+2018-07-08,Brazil,Rio de Janeiro,50,27.0,62.5,71.7
+2018-07-15,Brazil,Rio de Janeiro,49,27.8,66.8,77.9
+2018-07-22,Brazil,Rio de Janeiro,43,27.0,105.5,77.6
+2018-07-29,Brazil,Rio de Janeiro,28,28.1,157.3,77.9
+2018-08-05,Brazil,Rio de Janeiro,23,26.7,77.7,78.2
+2018-08-12,Brazil,Rio de Janeiro,48,26.7,142.3,76.0
+2018-08-19,Brazil,Rio de Janeiro,44,30.4,52.9,74.5
+2018-08-26,Brazil,Rio de Janeiro,1,24.3,116.8,74.8
+2018-09-02,Brazil,Rio de Janeiro,26,28.4,66.5,69.2
+2018-09-09,Brazil,Rio de Janeiro,35,22.2,73.0,87.8
+2018-09-16,Brazil,Rio de Janeiro,16,25.4,156.2,70.0
+2018-09-23,Brazil,Rio de Janeiro,9,24.6,110.2,81.8
+2018-09-30,Brazil,Rio de Janeiro,0,21.8,143.6,82.8
+2018-10-07,Brazil,Rio de Janeiro,3,29.4,109.1,71.1
+2018-10-14,Brazil,Rio de Janeiro,15,31.0,107.2,76.3
+2018-10-21,Brazil,Rio de Janeiro,46,25.6,1.8,73.9
+2018-10-28,Brazil,Rio de Janeiro,35,25.3,39.1,77.2
+2018-11-04,Brazil,Rio de Janeiro,25,26.2,86.0,76.3
+2018-11-11,Brazil,Rio de Janeiro,47,31.0,197.5,66.5
+2018-11-18,Brazil,Rio de Janeiro,31,28.3,155.5,78.6
+2018-11-25,Brazil,Rio de Janeiro,44,30.3,84.2,71.1
+2018-12-02,Brazil,Rio de Janeiro,0,25.5,125.7,75.2
+2018-12-09,Brazil,Rio de Janeiro,0,26.3,113.4,73.0
+2018-12-16,Brazil,Rio de Janeiro,31,32.0,106.8,77.2
+2018-12-23,Brazil,Rio de Janeiro,66,29.6,173.4,71.3
+2018-12-30,Brazil,Rio de Janeiro,49,29.2,65.2,86.1
+2019-01-06,Brazil,Rio de Janeiro,48,30.0,89.2,71.0
+2019-01-13,Brazil,Rio de Janeiro,70,32.7,87.6,74.9
+2019-01-20,Brazil,Rio de Janeiro,47,27.1,120.4,79.4
+2019-01-27,Brazil,Rio de Janeiro,65,28.9,126.4,73.0
+2019-02-03,Brazil,Rio de Janeiro,47,26.4,73.0,67.4
+2019-02-10,Brazil,Rio de Janeiro,31,25.6,84.0,78.1
+2019-02-17,Brazil,Rio de Janeiro,63,22.1,70.0,77.3
+2019-02-24,Brazil,Rio de Janeiro,67,25.7,146.8,71.7
+2019-03-03,Brazil,Rio de Janeiro,72,26.9,65.2,72.0
+2019-03-10,Brazil,Rio de Janeiro,38,29.1,138.7,76.8
+2019-03-17,Brazil,Rio de Janeiro,57,34.3,115.0,77.6
+2019-03-24,Brazil,Rio de Janeiro,32,31.3,56.3,78.0
+2019-03-31,Brazil,Rio de Janeiro,84,30.0,56.8,76.4
+2019-04-07,Brazil,Rio de Janeiro,56,30.5,149.0,80.6
+2019-04-14,Brazil,Rio de Janeiro,84,29.8,31.0,71.6
+2019-04-21,Brazil,Rio de Janeiro,71,26.8,25.3,85.1
+2019-04-28,Brazil,Rio de Janeiro,65,30.3,60.8,76.4
+2019-05-05,Brazil,Rio de Janeiro,55,25.5,93.2,67.5
+2019-05-12,Brazil,Rio de Janeiro,37,30.9,70.1,84.5
+2019-05-19,Brazil,Rio de Janeiro,78,27.2,73.7,74.1
+2019-05-26,Brazil,Rio de Janeiro,57,25.0,81.9,78.3
+2019-06-02,Brazil,Rio de Janeiro,70,28.5,61.4,74.6
+2019-06-09,Brazil,Rio de Janeiro,59,23.2,72.1,65.9
+2019-06-16,Brazil,Rio de Janeiro,34,31.7,92.7,70.0
+2019-06-23,Brazil,Rio de Janeiro,36,27.1,88.0,79.6
+2019-06-30,Brazil,Rio de Janeiro,39,29.3,87.8,71.3
+2019-07-07,Brazil,Rio de Janeiro,24,29.0,136.6,73.7
+2019-07-14,Brazil,Rio de Janeiro,39,31.0,64.1,76.3
+2019-07-21,Brazil,Rio de Janeiro,0,27.5,80.5,78.1
+2019-07-28,Brazil,Rio de Janeiro,40,31.4,63.5,77.0
+2019-08-04,Brazil,Rio de Janeiro,9,31.8,107.9,70.9
+2019-08-11,Brazil,Rio de Janeiro,26,27.0,21.7,71.9
+2019-08-18,Brazil,Rio de Janeiro,24,25.9,101.7,73.8
+2019-08-25,Brazil,Rio de Janeiro,39,20.7,48.2,78.2
+2019-09-01,Brazil,Rio de Janeiro,15,22.5,67.4,80.4
+2019-09-08,Brazil,Rio de Janeiro,17,27.7,157.7,73.2
+2019-09-15,Brazil,Rio de Janeiro,25,27.5,174.1,77.2
+2019-09-22,Brazil,Rio de Janeiro,8,26.4,121.6,78.3
+2019-09-29,Brazil,Rio de Janeiro,10,30.1,94.0,75.1
+2019-10-06,Brazil,Rio de Janeiro,29,26.8,58.8,69.6
+2019-10-13,Brazil,Rio de Janeiro,7,26.9,48.0,85.9
+2019-10-20,Brazil,Rio de Janeiro,21,31.3,40.9,77.3
+2019-10-27,Brazil,Rio de Janeiro,13,26.1,107.9,75.3
+2019-11-03,Brazil,Rio de Janeiro,8,25.4,37.0,76.5
+2019-11-10,Brazil,Rio de Janeiro,17,28.0,123.7,76.0
+2019-11-17,Brazil,Rio de Janeiro,26,30.7,83.7,68.3
+2019-11-24,Brazil,Rio de Janeiro,20,29.8,73.0,79.4
+2019-12-01,Brazil,Rio de Janeiro,33,26.1,58.2,78.4
+2019-12-08,Brazil,Rio de Janeiro,47,25.1,84.2,59.6
+2019-12-15,Brazil,Rio de Janeiro,32,27.5,3.8,67.7
+2019-12-22,Brazil,Rio de Janeiro,46,24.1,131.7,77.1
+2019-12-29,Brazil,Rio de Janeiro,29,20.2,79.0,71.5
+2020-01-05,Brazil,Rio de Janeiro,57,26.8,55.0,76.1
+2020-01-12,Brazil,Rio de Janeiro,65,30.0,94.5,85.0
+2020-01-19,Brazil,Rio de Janeiro,65,27.7,80.7,81.7
+2020-01-26,Brazil,Rio de Janeiro,39,23.8,143.4,74.2
+2020-02-02,Brazil,Rio de Janeiro,78,22.1,89.2,74.9
+2020-02-09,Brazil,Rio de Janeiro,69,30.9,76.7,76.9
+2020-02-16,Brazil,Rio de Janeiro,64,28.3,76.5,72.3
+2020-02-23,Brazil,Rio de Janeiro,40,29.2,88.3,61.9
+2020-03-01,Brazil,Rio de Janeiro,76,29.9,14.8,80.9
+2020-03-08,Brazil,Rio de Janeiro,60,28.1,123.9,77.6
+2020-03-15,Brazil,Rio de Janeiro,45,23.9,138.7,82.0
+2020-03-22,Brazil,Rio de Janeiro,65,23.8,94.5,71.9
+2020-03-29,Brazil,Rio de Janeiro,57,31.6,10.2,82.9
+2020-04-05,Brazil,Rio de Janeiro,64,29.5,124.7,78.7
+2020-04-12,Brazil,Rio de Janeiro,37,28.9,111.6,71.8
+2020-04-19,Brazil,Rio de Janeiro,51,24.3,95.8,71.1
+2020-04-26,Brazil,Rio de Janeiro,72,33.4,134.4,73.7
+2020-05-03,Brazil,Rio de Janeiro,54,26.7,104.4,77.2
+2020-05-10,Brazil,Rio de Janeiro,25,25.9,149.0,78.1
+2020-05-17,Brazil,Rio de Janeiro,70,26.0,68.7,71.9
+2020-05-24,Brazil,Rio de Janeiro,64,28.1,44.4,73.1
+2020-05-31,Brazil,Rio de Janeiro,78,27.3,74.2,76.7
+2020-06-07,Brazil,Rio de Janeiro,51,29.4,152.0,72.1
+2020-06-14,Brazil,Rio de Janeiro,35,27.9,104.7,77.2
+2020-06-21,Brazil,Rio de Janeiro,79,29.9,34.9,68.3
+2020-06-28,Brazil,Rio de Janeiro,10,26.5,129.2,83.5
+2020-07-05,Brazil,Rio de Janeiro,24,31.4,126.0,83.2
+2020-07-12,Brazil,Rio de Janeiro,39,32.4,70.4,80.3
+2020-07-19,Brazil,Rio de Janeiro,0,30.3,102.0,65.8
+2020-07-26,Brazil,Rio de Janeiro,31,28.6,89.5,77.0
+2020-08-02,Brazil,Rio de Janeiro,38,34.1,109.2,72.8
+2020-08-09,Brazil,Rio de Janeiro,31,26.7,103.7,68.9
+2020-08-16,Brazil,Rio de Janeiro,13,26.6,55.1,84.9
+2020-08-23,Brazil,Rio de Janeiro,8,28.0,67.9,76.5
+2020-08-30,Brazil,Rio de Janeiro,44,30.5,181.4,70.8
+2020-09-06,Brazil,Rio de Janeiro,22,26.9,160.2,85.9
+2020-09-13,Brazil,Rio de Janeiro,32,23.4,137.9,76.1
+2020-09-20,Brazil,Rio de Janeiro,29,27.0,64.6,80.8
+2020-09-27,Brazil,Rio de Janeiro,19,23.7,127.5,77.4
+2020-10-04,Brazil,Rio de Janeiro,35,32.9,75.3,74.2
+2020-10-11,Brazil,Rio de Janeiro,18,28.2,44.6,75.9
+2020-10-18,Brazil,Rio de Janeiro,9,30.6,106.0,75.5
+2020-10-25,Brazil,Rio de Janeiro,25,27.3,138.8,71.1
+2020-11-01,Brazil,Rio de Janeiro,29,25.2,52.6,74.6
+2020-11-08,Brazil,Rio de Janeiro,9,34.0,81.8,74.7
+2020-11-15,Brazil,Rio de Janeiro,46,29.8,115.9,82.4
+2020-11-22,Brazil,Rio de Janeiro,30,29.1,81.2,76.0
+2020-11-29,Brazil,Rio de Janeiro,11,30.9,133.0,73.5
+2020-12-06,Brazil,Rio de Janeiro,44,32.0,123.3,73.4
+2020-12-13,Brazil,Rio de Janeiro,32,28.2,152.7,65.4
+2020-12-20,Brazil,Rio de Janeiro,22,32.8,122.5,83.9
+2020-12-27,Brazil,Rio de Janeiro,38,31.2,140.5,66.6
+2021-01-03,Brazil,Rio de Janeiro,58,27.7,35.2,73.6
+2021-01-10,Brazil,Rio de Janeiro,47,26.8,109.7,76.2
+2021-01-17,Brazil,Rio de Janeiro,49,25.9,126.4,67.1
+2021-01-24,Brazil,Rio de Janeiro,62,32.2,82.1,71.4
+2021-01-31,Brazil,Rio de Janeiro,18,28.5,129.8,75.2
+2021-02-07,Brazil,Rio de Janeiro,3,31.5,182.8,81.4
+2021-02-14,Brazil,Rio de Janeiro,59,29.4,81.3,69.6
+2021-02-21,Brazil,Rio de Janeiro,42,27.6,120.3,75.3
+2021-02-28,Brazil,Rio de Janeiro,40,26.3,70.5,66.4
+2021-03-07,Brazil,Rio de Janeiro,50,27.4,157.0,72.3
+2021-03-14,Brazil,Rio de Janeiro,93,24.5,101.2,80.9
+2021-03-21,Brazil,Rio de Janeiro,57,28.9,105.6,72.3
+2021-03-28,Brazil,Rio de Janeiro,63,29.9,87.4,74.2
+2021-04-04,Brazil,Rio de Janeiro,72,26.2,97.0,64.9
+2021-04-11,Brazil,Rio de Janeiro,76,35.1,77.9,76.9
+2021-04-18,Brazil,Rio de Janeiro,67,31.8,89.4,66.0
+2021-04-25,Brazil,Rio de Janeiro,64,28.4,86.2,74.3
+2021-05-02,Brazil,Rio de Janeiro,67,29.1,112.8,73.9
+2021-05-09,Brazil,Rio de Janeiro,61,27.1,125.7,71.9
+2021-05-16,Brazil,Rio de Janeiro,42,23.1,85.2,77.8
+2021-05-23,Brazil,Rio de Janeiro,39,27.0,3.8,68.2
+2021-05-30,Brazil,Rio de Janeiro,48,28.3,113.3,74.7
+2021-06-06,Brazil,Rio de Janeiro,47,26.9,128.6,76.1
+2021-06-13,Brazil,Rio de Janeiro,58,31.9,178.0,68.8
+2021-06-20,Brazil,Rio de Janeiro,47,37.3,111.2,75.6
+2021-06-27,Brazil,Rio de Janeiro,45,29.5,130.2,68.8
+2021-07-04,Brazil,Rio de Janeiro,48,21.2,91.6,70.5
+2021-07-11,Brazil,Rio de Janeiro,30,23.0,79.5,79.8
+2021-07-18,Brazil,Rio de Janeiro,35,22.3,110.3,72.1
+2021-07-25,Brazil,Rio de Janeiro,78,25.8,179.0,67.2
+2021-08-01,Brazil,Rio de Janeiro,24,26.8,107.3,72.1
+2021-08-08,Brazil,Rio de Janeiro,37,25.6,124.1,67.9
+2021-08-15,Brazil,Rio de Janeiro,11,21.4,110.9,79.2
+2021-08-22,Brazil,Rio de Janeiro,15,30.0,102.1,83.0
+2021-08-29,Brazil,Rio de Janeiro,1,36.4,4.4,73.4
+2021-09-05,Brazil,Rio de Janeiro,32,33.6,89.5,74.1
+2021-09-12,Brazil,Rio de Janeiro,27,28.0,76.2,68.7
+2021-09-19,Brazil,Rio de Janeiro,0,29.1,127.8,84.6
+2021-09-26,Brazil,Rio de Janeiro,0,27.8,147.7,74.4
+2021-10-03,Brazil,Rio de Janeiro,34,24.1,113.1,76.5
+2021-10-10,Brazil,Rio de Janeiro,28,25.7,110.4,70.3
+2021-10-17,Brazil,Rio de Janeiro,0,28.2,67.2,82.8
+2021-10-24,Brazil,Rio de Janeiro,34,27.6,66.3,84.2
+2021-10-31,Brazil,Rio de Janeiro,12,26.1,88.8,84.3
+2021-11-07,Brazil,Rio de Janeiro,37,22.7,111.6,76.6
+2021-11-14,Brazil,Rio de Janeiro,11,30.0,170.8,66.4
+2021-11-21,Brazil,Rio de Janeiro,59,30.0,55.8,67.7
+2021-11-28,Brazil,Rio de Janeiro,52,23.1,85.9,74.7
+2021-12-05,Brazil,Rio de Janeiro,44,22.4,116.6,70.5
+2021-12-12,Brazil,Rio de Janeiro,0,25.3,162.9,70.5
+2021-12-19,Brazil,Rio de Janeiro,21,25.6,89.5,80.4
+2021-12-26,Brazil,Rio de Janeiro,39,24.3,138.4,68.1
+2022-01-02,Brazil,Rio de Janeiro,30,27.5,108.7,71.3
+2022-01-09,Brazil,Rio de Janeiro,65,29.0,64.2,68.2
+2022-01-16,Brazil,Rio de Janeiro,30,29.5,170.7,78.9
+2022-01-23,Brazil,Rio de Janeiro,45,28.3,59.4,66.7
+2022-01-30,Brazil,Rio de Janeiro,46,30.9,111.0,68.0
+2022-02-06,Brazil,Rio de Janeiro,52,27.6,32.4,78.6
+2022-02-13,Brazil,Rio de Janeiro,52,23.8,42.1,80.5
+2022-02-20,Brazil,Rio de Janeiro,51,31.6,162.9,80.1
+2022-02-27,Brazil,Rio de Janeiro,60,20.5,112.5,85.5
+2022-03-06,Brazil,Rio de Janeiro,45,22.0,73.0,74.1
+2022-03-13,Brazil,Rio de Janeiro,89,20.3,96.1,71.1
+2022-03-20,Brazil,Rio de Janeiro,64,28.3,118.8,74.4
+2022-03-27,Brazil,Rio de Janeiro,67,23.0,58.4,80.4
+2022-04-03,Brazil,Rio de Janeiro,93,26.8,119.4,77.5
+2022-04-10,Brazil,Rio de Janeiro,72,28.5,57.5,74.4
+2022-04-17,Brazil,Rio de Janeiro,49,31.0,35.4,76.3
+2022-04-24,Brazil,Rio de Janeiro,52,26.3,133.8,78.7
+2022-05-01,Brazil,Rio de Janeiro,65,27.5,78.6,89.5
+2022-05-08,Brazil,Rio de Janeiro,87,25.5,152.9,81.8
+2022-05-15,Brazil,Rio de Janeiro,55,34.3,128.3,73.3
+2022-05-22,Brazil,Rio de Janeiro,56,27.1,83.8,81.2
+2022-05-29,Brazil,Rio de Janeiro,29,30.9,127.1,69.5
+2022-06-05,Brazil,Rio de Janeiro,43,24.3,82.9,75.7
+2022-06-12,Brazil,Rio de Janeiro,52,30.1,78.9,76.3
+2022-06-19,Brazil,Rio de Janeiro,39,33.2,61.0,86.0
+2022-06-26,Brazil,Rio de Janeiro,59,24.0,91.3,91.2
+2022-07-03,Brazil,Rio de Janeiro,48,29.8,131.8,71.2
+2022-07-10,Brazil,Rio de Janeiro,35,28.0,172.4,74.5
+2022-07-17,Brazil,Rio de Janeiro,20,24.5,105.6,76.5
+2022-07-24,Brazil,Rio de Janeiro,54,29.4,109.3,80.1
+2022-07-31,Brazil,Rio de Janeiro,60,28.3,58.5,70.8
+2022-08-07,Brazil,Rio de Janeiro,43,28.5,169.8,77.5
+2022-08-14,Brazil,Rio de Janeiro,11,30.8,51.1,76.5
+2022-08-21,Brazil,Rio de Janeiro,37,27.1,125.6,69.9
+2022-08-28,Brazil,Rio de Janeiro,11,23.5,145.7,71.7
+2022-09-04,Brazil,Rio de Janeiro,17,23.7,76.8,65.5
+2022-09-11,Brazil,Rio de Janeiro,28,31.3,92.5,69.1
+2022-09-18,Brazil,Rio de Janeiro,29,28.4,178.3,79.0
+2022-09-25,Brazil,Rio de Janeiro,48,30.7,94.6,74.6
+2022-10-02,Brazil,Rio de Janeiro,19,23.1,138.7,74.4
+2022-10-09,Brazil,Rio de Janeiro,17,26.3,106.1,74.8
+2022-10-16,Brazil,Rio de Janeiro,17,25.9,23.8,71.4
+2022-10-23,Brazil,Rio de Janeiro,10,28.5,178.5,71.9
+2022-10-30,Brazil,Rio de Janeiro,37,25.9,106.1,77.9
+2022-11-06,Brazil,Rio de Janeiro,58,30.5,138.8,73.6
+2022-11-13,Brazil,Rio de Janeiro,37,26.9,104.4,81.5
+2022-11-20,Brazil,Rio de Janeiro,10,21.3,100.2,79.3
+2022-11-27,Brazil,Rio de Janeiro,22,30.3,115.6,80.9
+2022-12-04,Brazil,Rio de Janeiro,76,31.0,106.4,83.8
+2022-12-11,Brazil,Rio de Janeiro,46,32.6,119.2,86.6
+2022-12-18,Brazil,Rio de Janeiro,51,25.3,98.4,78.8
+2022-12-25,Brazil,Rio de Janeiro,49,24.6,56.3,73.3
+2023-01-01,Brazil,Rio de Janeiro,70,30.0,105.7,70.8
+2023-01-08,Brazil,Rio de Janeiro,65,24.8,152.1,78.7
+2023-01-15,Brazil,Rio de Janeiro,41,26.7,94.3,75.3
+2023-01-22,Brazil,Rio de Janeiro,41,28.7,163.2,68.5
+2023-01-29,Brazil,Rio de Janeiro,65,25.7,96.2,74.3
+2023-02-05,Brazil,Rio de Janeiro,59,28.1,112.1,77.0
+2023-02-12,Brazil,Rio de Janeiro,95,30.1,95.1,83.2
+2023-02-19,Brazil,Rio de Janeiro,42,30.1,109.1,78.1
+2023-02-26,Brazil,Rio de Janeiro,49,28.5,70.7,77.5
+2023-03-05,Brazil,Rio de Janeiro,67,27.0,25.1,69.1
+2023-03-12,Brazil,Rio de Janeiro,69,25.4,142.6,70.2
+2023-03-19,Brazil,Rio de Janeiro,56,25.7,115.4,67.3
+2023-03-26,Brazil,Rio de Janeiro,45,25.5,135.3,77.3
+2023-04-02,Brazil,Rio de Janeiro,83,27.4,69.1,79.8
+2023-04-09,Brazil,Rio de Janeiro,60,23.7,133.1,70.9
+2023-04-16,Brazil,Rio de Janeiro,75,28.1,172.7,70.0
+2023-04-23,Brazil,Rio de Janeiro,62,24.5,50.4,75.1
+2023-04-30,Brazil,Rio de Janeiro,59,19.5,146.4,64.3
+2023-05-07,Brazil,Rio de Janeiro,38,32.0,188.4,73.2
+2023-05-14,Brazil,Rio de Janeiro,49,31.9,134.6,72.6
+2023-05-21,Brazil,Rio de Janeiro,48,25.8,86.2,76.6
+2023-05-28,Brazil,Rio de Janeiro,49,26.7,125.7,67.6
+2023-06-04,Brazil,Rio de Janeiro,66,23.0,104.3,65.3
+2023-06-11,Brazil,Rio de Janeiro,76,24.1,29.1,73.2
+2023-06-18,Brazil,Rio de Janeiro,42,30.1,23.1,68.3
+2023-06-25,Brazil,Rio de Janeiro,69,34.7,62.4,70.3
+2023-07-02,Brazil,Rio de Janeiro,42,28.6,142.1,71.4
+2023-07-09,Brazil,Rio de Janeiro,47,31.9,94.2,80.6
+2023-07-16,Brazil,Rio de Janeiro,49,24.9,99.3,79.9
+2023-07-23,Brazil,Rio de Janeiro,13,27.9,24.3,66.0
+2023-07-30,Brazil,Rio de Janeiro,49,26.5,84.9,67.6
+2023-08-06,Brazil,Rio de Janeiro,47,24.2,45.2,75.4
+2023-08-13,Brazil,Rio de Janeiro,12,34.2,123.3,82.9
+2023-08-20,Brazil,Rio de Janeiro,37,34.5,25.5,72.5
+2023-08-27,Brazil,Rio de Janeiro,22,23.2,62.9,69.6
+2023-09-03,Brazil,Rio de Janeiro,0,32.3,100.7,72.7
+2023-09-10,Brazil,Rio de Janeiro,24,29.4,131.6,66.5
+2023-09-17,Brazil,Rio de Janeiro,11,28.6,138.6,71.4
+2023-09-24,Brazil,Rio de Janeiro,23,26.6,151.4,80.2
+2023-10-01,Brazil,Rio de Janeiro,7,31.1,5.3,79.0
+2023-10-08,Brazil,Rio de Janeiro,32,33.3,57.4,70.7
+2023-10-15,Brazil,Rio de Janeiro,32,30.0,82.1,76.9
+2023-10-22,Brazil,Rio de Janeiro,46,29.2,83.8,77.5
+2023-10-29,Brazil,Rio de Janeiro,10,24.3,66.4,75.1
+2023-11-05,Brazil,Rio de Janeiro,21,22.6,143.7,63.9
+2023-11-12,Brazil,Rio de Janeiro,12,30.3,110.7,73.1
+2023-11-19,Brazil,Rio de Janeiro,32,29.0,60.5,76.3
+2023-11-26,Brazil,Rio de Janeiro,38,28.5,74.4,85.2
+2023-12-03,Brazil,Rio de Janeiro,28,27.2,110.6,71.1
+2023-12-10,Brazil,Rio de Janeiro,30,35.2,69.3,74.6
+2023-12-17,Brazil,Rio de Janeiro,52,24.9,116.8,75.2
+2023-12-24,Brazil,Rio de Janeiro,51,30.4,136.0,70.4
+2023-12-31,Brazil,Rio de Janeiro,22,30.0,59.2,73.4
+2018-01-07,Thailand,Bangkok,12,30.8,80.8,80.0
+2018-01-14,Thailand,Bangkok,45,29.2,68.0,76.0
+2018-01-21,Thailand,Bangkok,47,29.6,102.8,68.1
+2018-01-28,Thailand,Bangkok,54,31.1,58.3,70.5
+2018-02-04,Thailand,Bangkok,30,27.4,65.2,76.4
+2018-02-11,Thailand,Bangkok,58,28.5,83.5,73.4
+2018-02-18,Thailand,Bangkok,34,20.6,122.2,79.7
+2018-02-25,Thailand,Bangkok,33,30.8,61.6,71.7
+2018-03-04,Thailand,Bangkok,42,30.9,30.2,83.2
+2018-03-11,Thailand,Bangkok,38,29.8,121.1,75.8
+2018-03-18,Thailand,Bangkok,61,31.7,79.4,71.3
+2018-03-25,Thailand,Bangkok,39,28.4,154.3,74.7
+2018-04-01,Thailand,Bangkok,61,28.8,82.1,71.9
+2018-04-08,Thailand,Bangkok,46,33.5,90.1,70.1
+2018-04-15,Thailand,Bangkok,58,29.5,110.3,81.0
+2018-04-22,Thailand,Bangkok,64,24.7,80.3,68.1
+2018-04-29,Thailand,Bangkok,55,22.0,48.7,72.4
+2018-05-06,Thailand,Bangkok,48,26.4,85.4,73.3
+2018-05-13,Thailand,Bangkok,50,24.3,62.1,83.4
+2018-05-20,Thailand,Bangkok,49,30.3,102.3,74.3
+2018-05-27,Thailand,Bangkok,54,30.2,133.8,74.4
+2018-06-03,Thailand,Bangkok,46,20.6,135.7,72.9
+2018-06-10,Thailand,Bangkok,13,26.1,46.9,76.7
+2018-06-17,Thailand,Bangkok,45,26.8,67.5,74.1
+2018-06-24,Thailand,Bangkok,22,26.5,112.6,78.7
+2018-07-01,Thailand,Bangkok,36,26.2,154.8,74.6
+2018-07-08,Thailand,Bangkok,32,29.5,52.1,71.2
+2018-07-15,Thailand,Bangkok,41,21.8,91.5,70.7
+2018-07-22,Thailand,Bangkok,20,29.0,147.6,74.8
+2018-07-29,Thailand,Bangkok,31,27.1,79.9,88.4
+2018-08-05,Thailand,Bangkok,22,24.8,205.6,73.0
+2018-08-12,Thailand,Bangkok,40,30.8,38.5,70.9
+2018-08-19,Thailand,Bangkok,12,27.3,139.9,72.7
+2018-08-26,Thailand,Bangkok,2,33.4,117.5,73.3
+2018-09-02,Thailand,Bangkok,0,26.2,149.7,78.8
+2018-09-09,Thailand,Bangkok,1,28.3,97.3,76.6
+2018-09-16,Thailand,Bangkok,0,31.3,99.9,76.9
+2018-09-23,Thailand,Bangkok,8,25.8,206.3,84.0
+2018-09-30,Thailand,Bangkok,0,32.6,148.5,71.9
+2018-10-07,Thailand,Bangkok,19,30.0,110.4,73.0
+2018-10-14,Thailand,Bangkok,0,23.7,104.6,68.8
+2018-10-21,Thailand,Bangkok,0,25.9,114.5,71.6
+2018-10-28,Thailand,Bangkok,38,29.4,159.7,78.2
+2018-11-04,Thailand,Bangkok,11,32.2,80.5,78.2
+2018-11-11,Thailand,Bangkok,34,31.2,96.3,71.1
+2018-11-18,Thailand,Bangkok,5,29.0,73.5,72.5
+2018-11-25,Thailand,Bangkok,18,25.0,80.9,76.9
+2018-12-02,Thailand,Bangkok,24,26.7,159.8,64.9
+2018-12-09,Thailand,Bangkok,18,27.6,61.2,76.8
+2018-12-16,Thailand,Bangkok,16,31.7,134.7,84.5
+2018-12-23,Thailand,Bangkok,19,32.2,53.4,74.4
+2018-12-30,Thailand,Bangkok,38,29.8,123.1,70.5
+2019-01-06,Thailand,Bangkok,8,26.9,67.3,74.9
+2019-01-13,Thailand,Bangkok,32,30.8,97.8,74.8
+2019-01-20,Thailand,Bangkok,34,32.9,160.8,81.8
+2019-01-27,Thailand,Bangkok,50,24.7,99.4,76.6
+2019-02-03,Thailand,Bangkok,30,28.9,58.9,72.3
+2019-02-10,Thailand,Bangkok,46,29.6,122.5,78.5
+2019-02-17,Thailand,Bangkok,45,21.8,31.0,74.3
+2019-02-24,Thailand,Bangkok,55,31.8,103.1,70.1
+2019-03-03,Thailand,Bangkok,47,27.9,83.9,66.9
+2019-03-10,Thailand,Bangkok,57,28.7,60.2,78.7
+2019-03-17,Thailand,Bangkok,53,28.1,100.5,79.7
+2019-03-24,Thailand,Bangkok,18,25.9,92.1,77.8
+2019-03-31,Thailand,Bangkok,64,25.2,127.3,81.0
+2019-04-07,Thailand,Bangkok,45,30.7,105.2,69.9
+2019-04-14,Thailand,Bangkok,40,22.0,152.0,70.9
+2019-04-21,Thailand,Bangkok,51,31.2,35.4,69.1
+2019-04-28,Thailand,Bangkok,65,29.6,97.1,74.8
+2019-05-05,Thailand,Bangkok,41,29.9,120.0,78.9
+2019-05-12,Thailand,Bangkok,57,34.5,7.7,82.3
+2019-05-19,Thailand,Bangkok,59,28.7,103.2,74.2
+2019-05-26,Thailand,Bangkok,64,27.9,70.9,79.5
+2019-06-02,Thailand,Bangkok,24,22.2,194.3,69.8
+2019-06-09,Thailand,Bangkok,19,24.3,100.0,68.6
+2019-06-16,Thailand,Bangkok,52,25.9,105.5,76.2
+2019-06-23,Thailand,Bangkok,4,31.7,141.0,73.7
+2019-06-30,Thailand,Bangkok,20,22.4,140.7,79.2
+2019-07-07,Thailand,Bangkok,29,23.7,58.1,75.9
+2019-07-14,Thailand,Bangkok,41,31.1,82.0,73.8
+2019-07-21,Thailand,Bangkok,33,21.6,112.7,73.3
+2019-07-28,Thailand,Bangkok,0,29.5,72.1,72.5
+2019-08-04,Thailand,Bangkok,12,30.2,109.6,82.0
+2019-08-11,Thailand,Bangkok,14,30.7,57.2,61.5
+2019-08-18,Thailand,Bangkok,32,26.3,58.0,79.5
+2019-08-25,Thailand,Bangkok,3,28.3,92.7,75.3
+2019-09-01,Thailand,Bangkok,0,29.7,38.4,69.6
+2019-09-08,Thailand,Bangkok,22,29.6,87.9,81.8
+2019-09-15,Thailand,Bangkok,16,25.6,125.3,73.0
+2019-09-22,Thailand,Bangkok,33,30.6,144.6,76.0
+2019-09-29,Thailand,Bangkok,0,29.3,105.4,73.5
+2019-10-06,Thailand,Bangkok,16,29.3,104.0,76.3
+2019-10-13,Thailand,Bangkok,15,28.8,180.5,72.4
+2019-10-20,Thailand,Bangkok,0,27.3,1.5,74.0
+2019-10-27,Thailand,Bangkok,3,27.8,98.9,76.9
+2019-11-03,Thailand,Bangkok,0,26.8,128.0,71.0
+2019-11-10,Thailand,Bangkok,16,28.5,142.8,78.4
+2019-11-17,Thailand,Bangkok,18,31.8,143.3,73.3
+2019-11-24,Thailand,Bangkok,14,28.9,96.5,80.7
+2019-12-01,Thailand,Bangkok,0,26.5,0.0,71.0
+2019-12-08,Thailand,Bangkok,37,27.9,49.9,78.0
+2019-12-15,Thailand,Bangkok,51,27.9,60.6,76.4
+2019-12-22,Thailand,Bangkok,0,32.7,43.8,67.8
+2019-12-29,Thailand,Bangkok,15,24.6,110.1,72.2
+2020-01-05,Thailand,Bangkok,45,31.1,121.2,66.5
+2020-01-12,Thailand,Bangkok,30,29.5,121.1,72.1
+2020-01-19,Thailand,Bangkok,22,22.1,134.7,70.0
+2020-01-26,Thailand,Bangkok,51,25.3,172.0,71.7
+2020-02-02,Thailand,Bangkok,30,27.9,66.8,69.9
+2020-02-09,Thailand,Bangkok,34,27.8,124.1,72.6
+2020-02-16,Thailand,Bangkok,58,25.4,52.2,68.6
+2020-02-23,Thailand,Bangkok,40,26.4,82.4,71.7
+2020-03-01,Thailand,Bangkok,67,29.1,80.5,75.9
+2020-03-08,Thailand,Bangkok,69,25.5,82.4,78.2
+2020-03-15,Thailand,Bangkok,46,24.3,32.0,75.0
+2020-03-22,Thailand,Bangkok,64,30.1,121.9,74.8
+2020-03-29,Thailand,Bangkok,48,26.0,108.5,68.9
+2020-04-05,Thailand,Bangkok,21,23.6,55.4,83.5
+2020-04-12,Thailand,Bangkok,51,27.4,133.1,86.1
+2020-04-19,Thailand,Bangkok,54,28.7,101.6,80.3
+2020-04-26,Thailand,Bangkok,23,26.3,144.6,72.7
+2020-05-03,Thailand,Bangkok,60,23.2,92.0,75.5
+2020-05-10,Thailand,Bangkok,44,29.9,103.2,80.1
+2020-05-17,Thailand,Bangkok,9,24.1,39.7,81.4
+2020-05-24,Thailand,Bangkok,37,27.4,219.3,77.3
+2020-05-31,Thailand,Bangkok,49,22.9,164.7,81.1
+2020-06-07,Thailand,Bangkok,22,28.0,122.9,74.3
+2020-06-14,Thailand,Bangkok,32,30.9,98.0,77.6
+2020-06-21,Thailand,Bangkok,32,29.4,99.4,74.5
+2020-06-28,Thailand,Bangkok,29,36.9,132.1,87.9
+2020-07-05,Thailand,Bangkok,13,27.1,57.0,83.0
+2020-07-12,Thailand,Bangkok,1,33.4,59.4,79.4
+2020-07-19,Thailand,Bangkok,20,26.7,100.9,72.0
+2020-07-26,Thailand,Bangkok,12,27.5,132.3,64.6
+2020-08-02,Thailand,Bangkok,29,31.8,122.5,81.4
+2020-08-09,Thailand,Bangkok,50,24.7,126.4,75.5
+2020-08-16,Thailand,Bangkok,21,30.4,120.9,78.3
+2020-08-23,Thailand,Bangkok,27,29.3,89.3,77.7
+2020-08-30,Thailand,Bangkok,28,31.2,137.6,82.5
+2020-09-06,Thailand,Bangkok,6,29.9,54.3,69.3
+2020-09-13,Thailand,Bangkok,0,28.1,155.9,61.1
+2020-09-20,Thailand,Bangkok,1,27.4,60.1,71.0
+2020-09-27,Thailand,Bangkok,18,25.2,69.1,81.8
+2020-10-04,Thailand,Bangkok,21,30.3,98.6,80.1
+2020-10-11,Thailand,Bangkok,25,29.8,73.8,72.8
+2020-10-18,Thailand,Bangkok,33,26.4,48.5,72.3
+2020-10-25,Thailand,Bangkok,22,26.4,113.1,71.9
+2020-11-01,Thailand,Bangkok,0,29.6,40.4,76.3
+2020-11-08,Thailand,Bangkok,18,26.3,99.5,84.2
+2020-11-15,Thailand,Bangkok,3,25.7,87.3,79.6
+2020-11-22,Thailand,Bangkok,9,31.3,79.1,70.4
+2020-11-29,Thailand,Bangkok,17,23.2,13.1,74.6
+2020-12-06,Thailand,Bangkok,23,28.8,96.5,86.6
+2020-12-13,Thailand,Bangkok,16,23.9,55.2,75.0
+2020-12-20,Thailand,Bangkok,49,24.3,97.6,74.8
+2020-12-27,Thailand,Bangkok,32,25.3,83.3,83.0
+2021-01-03,Thailand,Bangkok,31,25.2,71.4,68.9
+2021-01-10,Thailand,Bangkok,45,31.1,165.2,67.6
+2021-01-17,Thailand,Bangkok,5,28.5,89.5,72.9
+2021-01-24,Thailand,Bangkok,43,29.9,47.2,71.3
+2021-01-31,Thailand,Bangkok,41,22.6,47.2,81.1
+2021-02-07,Thailand,Bangkok,58,26.0,105.0,78.3
+2021-02-14,Thailand,Bangkok,52,24.7,59.0,78.0
+2021-02-21,Thailand,Bangkok,44,24.0,60.5,74.0
+2021-02-28,Thailand,Bangkok,35,28.2,45.6,75.2
+2021-03-07,Thailand,Bangkok,59,24.5,99.6,74.4
+2021-03-14,Thailand,Bangkok,43,25.4,109.4,67.2
+2021-03-21,Thailand,Bangkok,60,29.4,121.9,77.8
+2021-03-28,Thailand,Bangkok,41,26.7,119.8,84.3
+2021-04-04,Thailand,Bangkok,46,32.1,135.1,73.7
+2021-04-11,Thailand,Bangkok,41,28.4,132.8,77.0
+2021-04-18,Thailand,Bangkok,27,21.8,126.9,65.3
+2021-04-25,Thailand,Bangkok,42,26.8,51.4,76.6
+2021-05-02,Thailand,Bangkok,46,30.4,35.7,71.7
+2021-05-09,Thailand,Bangkok,37,28.1,127.8,70.4
+2021-05-16,Thailand,Bangkok,54,29.5,12.1,76.9
+2021-05-23,Thailand,Bangkok,51,24.0,87.4,82.5
+2021-05-30,Thailand,Bangkok,39,29.3,139.6,84.0
+2021-06-06,Thailand,Bangkok,23,26.8,139.5,74.1
+2021-06-13,Thailand,Bangkok,29,26.4,112.5,72.8
+2021-06-20,Thailand,Bangkok,22,24.9,157.4,73.3
+2021-06-27,Thailand,Bangkok,23,26.2,132.1,77.9
+2021-07-04,Thailand,Bangkok,5,28.1,111.1,71.5
+2021-07-11,Thailand,Bangkok,30,29.5,74.1,77.2
+2021-07-18,Thailand,Bangkok,6,28.2,83.0,71.8
+2021-07-25,Thailand,Bangkok,39,26.2,122.8,82.0
+2021-08-01,Thailand,Bangkok,0,28.4,155.9,73.5
+2021-08-08,Thailand,Bangkok,40,33.8,121.3,67.3
+2021-08-15,Thailand,Bangkok,35,25.8,79.0,80.1
+2021-08-22,Thailand,Bangkok,1,25.0,158.8,79.4
+2021-08-29,Thailand,Bangkok,32,27.3,160.6,67.2
+2021-09-05,Thailand,Bangkok,40,30.5,120.4,75.7
+2021-09-12,Thailand,Bangkok,38,34.4,75.4,78.1
+2021-09-19,Thailand,Bangkok,0,25.6,109.7,80.0
+2021-09-26,Thailand,Bangkok,26,30.5,56.5,76.0
+2021-10-03,Thailand,Bangkok,1,20.8,131.4,85.2
+2021-10-10,Thailand,Bangkok,20,29.7,153.4,67.0
+2021-10-17,Thailand,Bangkok,0,31.1,125.5,75.4
+2021-10-24,Thailand,Bangkok,5,32.2,101.4,70.5
+2021-10-31,Thailand,Bangkok,5,29.1,37.6,75.1
+2021-11-07,Thailand,Bangkok,34,32.0,25.0,79.7
+2021-11-14,Thailand,Bangkok,0,22.5,31.3,83.9
+2021-11-21,Thailand,Bangkok,15,37.3,27.8,75.9
+2021-11-28,Thailand,Bangkok,15,27.4,118.5,77.6
+2021-12-05,Thailand,Bangkok,22,25.0,141.9,78.1
+2021-12-12,Thailand,Bangkok,30,29.8,130.8,71.2
+2021-12-19,Thailand,Bangkok,34,26.3,132.1,74.0
+2021-12-26,Thailand,Bangkok,27,26.7,126.5,70.1
+2022-01-02,Thailand,Bangkok,56,30.9,118.7,76.0
+2022-01-09,Thailand,Bangkok,43,31.1,134.2,78.3
+2022-01-16,Thailand,Bangkok,39,33.0,83.3,80.0
+2022-01-23,Thailand,Bangkok,23,26.9,96.0,76.1
+2022-01-30,Thailand,Bangkok,59,30.6,95.9,75.4
+2022-02-06,Thailand,Bangkok,24,28.4,162.1,72.4
+2022-02-13,Thailand,Bangkok,27,27.1,0.0,79.5
+2022-02-20,Thailand,Bangkok,37,26.1,128.7,75.6
+2022-02-27,Thailand,Bangkok,76,21.9,152.0,78.6
+2022-03-06,Thailand,Bangkok,44,26.2,41.8,80.0
+2022-03-13,Thailand,Bangkok,50,29.9,164.8,76.9
+2022-03-20,Thailand,Bangkok,66,28.7,34.5,80.5
+2022-03-27,Thailand,Bangkok,70,29.6,39.4,74.4
+2022-04-03,Thailand,Bangkok,59,26.3,147.4,75.3
+2022-04-10,Thailand,Bangkok,32,26.8,103.4,77.2
+2022-04-17,Thailand,Bangkok,56,28.8,0.0,72.0
+2022-04-24,Thailand,Bangkok,62,31.4,118.9,68.0
+2022-05-01,Thailand,Bangkok,34,24.6,124.6,69.5
+2022-05-08,Thailand,Bangkok,52,25.1,105.6,74.0
+2022-05-15,Thailand,Bangkok,17,27.9,39.3,76.4
+2022-05-22,Thailand,Bangkok,17,25.3,85.4,72.8
+2022-05-29,Thailand,Bangkok,57,32.1,165.9,86.3
+2022-06-05,Thailand,Bangkok,67,26.8,83.5,72.7
+2022-06-12,Thailand,Bangkok,38,27.7,150.8,81.0
+2022-06-19,Thailand,Bangkok,52,23.6,96.2,75.7
+2022-06-26,Thailand,Bangkok,27,28.1,51.7,79.9
+2022-07-03,Thailand,Bangkok,15,20.4,113.0,77.5
+2022-07-10,Thailand,Bangkok,2,27.4,126.3,76.7
+2022-07-17,Thailand,Bangkok,0,31.8,168.3,72.4
+2022-07-24,Thailand,Bangkok,54,30.3,73.1,77.7
+2022-07-31,Thailand,Bangkok,38,23.4,68.1,74.0
+2022-08-07,Thailand,Bangkok,12,38.7,109.9,66.8
+2022-08-14,Thailand,Bangkok,0,25.7,128.9,76.9
+2022-08-21,Thailand,Bangkok,13,25.5,85.6,73.8
+2022-08-28,Thailand,Bangkok,4,28.1,149.4,73.0
+2022-09-04,Thailand,Bangkok,0,24.0,91.0,76.3
+2022-09-11,Thailand,Bangkok,15,27.0,146.4,78.2
+2022-09-18,Thailand,Bangkok,28,29.9,77.1,71.5
+2022-09-25,Thailand,Bangkok,0,30.5,70.1,65.6
+2022-10-02,Thailand,Bangkok,30,29.6,73.7,76.7
+2022-10-09,Thailand,Bangkok,0,27.7,109.4,78.4
+2022-10-16,Thailand,Bangkok,11,25.7,129.0,75.2
+2022-10-23,Thailand,Bangkok,17,28.1,139.1,77.2
+2022-10-30,Thailand,Bangkok,2,31.7,164.3,86.2
+2022-11-06,Thailand,Bangkok,3,35.4,56.1,84.7
+2022-11-13,Thailand,Bangkok,15,27.8,100.7,70.7
+2022-11-20,Thailand,Bangkok,39,25.6,50.6,74.8
+2022-11-27,Thailand,Bangkok,0,27.2,137.6,70.8
+2022-12-04,Thailand,Bangkok,32,29.4,170.2,76.0
+2022-12-11,Thailand,Bangkok,29,32.5,98.5,74.2
+2022-12-18,Thailand,Bangkok,24,30.0,44.0,76.5
+2022-12-25,Thailand,Bangkok,4,25.6,97.2,69.2
+2023-01-01,Thailand,Bangkok,14,28.2,136.1,73.3
+2023-01-08,Thailand,Bangkok,43,25.6,122.0,83.3
+2023-01-15,Thailand,Bangkok,49,31.9,58.1,74.6
+2023-01-22,Thailand,Bangkok,40,23.8,73.7,79.7
+2023-01-29,Thailand,Bangkok,7,25.1,34.8,81.7
+2023-02-05,Thailand,Bangkok,24,29.9,78.7,80.2
+2023-02-12,Thailand,Bangkok,30,35.8,116.1,77.8
+2023-02-19,Thailand,Bangkok,50,27.6,95.7,84.0
+2023-02-26,Thailand,Bangkok,24,29.6,121.3,78.1
+2023-03-05,Thailand,Bangkok,69,34.1,64.9,74.8
+2023-03-12,Thailand,Bangkok,49,33.8,132.2,72.5
+2023-03-19,Thailand,Bangkok,67,28.5,108.1,68.8
+2023-03-26,Thailand,Bangkok,52,28.4,71.1,72.5
+2023-04-02,Thailand,Bangkok,72,23.8,135.1,76.2
+2023-04-09,Thailand,Bangkok,42,28.2,56.6,69.0
+2023-04-16,Thailand,Bangkok,39,27.1,77.3,75.6
+2023-04-23,Thailand,Bangkok,42,28.8,79.2,78.2
+2023-04-30,Thailand,Bangkok,43,31.7,126.1,76.0
+2023-05-07,Thailand,Bangkok,46,23.4,156.5,71.6
+2023-05-14,Thailand,Bangkok,25,29.0,92.7,81.8
+2023-05-21,Thailand,Bangkok,38,33.2,126.9,73.8
+2023-05-28,Thailand,Bangkok,42,21.3,66.1,73.2
+2023-06-04,Thailand,Bangkok,41,31.8,181.5,76.4
+2023-06-11,Thailand,Bangkok,32,26.5,31.4,72.0
+2023-06-18,Thailand,Bangkok,24,30.9,120.8,76.1
+2023-06-25,Thailand,Bangkok,26,22.1,23.1,66.7
+2023-07-02,Thailand,Bangkok,21,31.0,138.7,79.0
+2023-07-09,Thailand,Bangkok,1,31.4,62.8,79.3
+2023-07-16,Thailand,Bangkok,13,24.5,166.1,74.0
+2023-07-23,Thailand,Bangkok,25,31.3,148.7,72.8
+2023-07-30,Thailand,Bangkok,33,28.4,0.0,68.0
+2023-08-06,Thailand,Bangkok,35,25.5,121.2,76.3
+2023-08-13,Thailand,Bangkok,3,23.9,115.8,74.7
+2023-08-20,Thailand,Bangkok,14,25.6,109.1,78.1
+2023-08-27,Thailand,Bangkok,0,28.3,80.1,72.8
+2023-09-03,Thailand,Bangkok,0,26.4,123.8,78.5
+2023-09-10,Thailand,Bangkok,0,25.3,71.6,74.7
+2023-09-17,Thailand,Bangkok,9,25.4,44.6,77.0
+2023-09-24,Thailand,Bangkok,0,26.6,57.5,72.8
+2023-10-01,Thailand,Bangkok,11,32.9,139.9,71.5
+2023-10-08,Thailand,Bangkok,0,30.8,72.4,67.9
+2023-10-15,Thailand,Bangkok,0,31.8,92.4,76.5
+2023-10-22,Thailand,Bangkok,23,24.2,56.7,68.3
+2023-10-29,Thailand,Bangkok,18,32.5,101.5,67.4
+2023-11-05,Thailand,Bangkok,9,31.8,138.9,74.9
+2023-11-12,Thailand,Bangkok,8,27.9,149.0,78.8
+2023-11-19,Thailand,Bangkok,36,26.8,80.7,69.7
+2023-11-26,Thailand,Bangkok,10,25.6,119.6,71.7
+2023-12-03,Thailand,Bangkok,2,27.7,121.8,73.7
+2023-12-10,Thailand,Bangkok,18,28.1,69.3,82.7
+2023-12-17,Thailand,Bangkok,10,26.0,179.0,78.7
+2023-12-24,Thailand,Bangkok,39,25.6,119.0,75.2
+2023-12-31,Thailand,Bangkok,26,26.0,128.0,63.8
+2018-01-07,Thailand,Chiang Mai,24,27.9,154.6,78.3
+2018-01-14,Thailand,Chiang Mai,41,24.9,132.7,77.0
+2018-01-21,Thailand,Chiang Mai,39,25.5,124.3,71.2
+2018-01-28,Thailand,Chiang Mai,27,32.3,73.6,67.1
+2018-02-04,Thailand,Chiang Mai,37,31.0,110.2,74.4
+2018-02-11,Thailand,Chiang Mai,36,29.5,66.0,76.5
+2018-02-18,Thailand,Chiang Mai,48,25.3,74.5,73.1
+2018-02-25,Thailand,Chiang Mai,44,28.7,0.0,71.0
+2018-03-04,Thailand,Chiang Mai,74,32.5,56.8,75.8
+2018-03-11,Thailand,Chiang Mai,45,24.1,115.8,71.0
+2018-03-18,Thailand,Chiang Mai,66,25.6,70.7,88.6
+2018-03-25,Thailand,Chiang Mai,59,31.3,119.7,67.0
+2018-04-01,Thailand,Chiang Mai,64,31.2,65.9,79.8
+2018-04-08,Thailand,Chiang Mai,48,33.6,83.3,69.5
+2018-04-15,Thailand,Chiang Mai,54,32.3,26.9,64.7
+2018-04-22,Thailand,Chiang Mai,44,26.7,100.3,79.7
+2018-04-29,Thailand,Chiang Mai,35,22.4,181.8,70.0
+2018-05-06,Thailand,Chiang Mai,57,31.3,84.6,74.7
+2018-05-13,Thailand,Chiang Mai,17,31.3,86.7,82.6
+2018-05-20,Thailand,Chiang Mai,49,30.3,66.4,81.9
+2018-05-27,Thailand,Chiang Mai,55,26.0,126.5,79.5
+2018-06-03,Thailand,Chiang Mai,42,24.9,80.6,75.0
+2018-06-10,Thailand,Chiang Mai,36,30.2,19.4,76.7
+2018-06-17,Thailand,Chiang Mai,0,25.5,70.3,73.9
+2018-06-24,Thailand,Chiang Mai,24,25.9,65.0,77.7
+2018-07-01,Thailand,Chiang Mai,47,27.4,161.7,80.0
+2018-07-08,Thailand,Chiang Mai,28,26.5,121.7,73.8
+2018-07-15,Thailand,Chiang Mai,26,29.2,76.1,82.5
+2018-07-22,Thailand,Chiang Mai,5,29.9,158.2,80.2
+2018-07-29,Thailand,Chiang Mai,8,29.3,134.0,79.5
+2018-08-05,Thailand,Chiang Mai,18,26.0,139.8,71.2
+2018-08-12,Thailand,Chiang Mai,7,32.7,98.1,71.4
+2018-08-19,Thailand,Chiang Mai,24,29.0,46.7,73.8
+2018-08-26,Thailand,Chiang Mai,35,31.9,126.7,71.4
+2018-09-02,Thailand,Chiang Mai,37,27.1,50.6,74.1
+2018-09-09,Thailand,Chiang Mai,0,28.5,100.5,83.2
+2018-09-16,Thailand,Chiang Mai,17,24.1,35.4,76.9
+2018-09-23,Thailand,Chiang Mai,14,32.6,109.7,73.0
+2018-09-30,Thailand,Chiang Mai,21,28.4,33.1,88.6
+2018-10-07,Thailand,Chiang Mai,12,28.6,124.6,78.5
+2018-10-14,Thailand,Chiang Mai,2,26.1,124.0,76.9
+2018-10-21,Thailand,Chiang Mai,36,32.3,111.7,78.6
+2018-10-28,Thailand,Chiang Mai,5,28.1,112.7,79.1
+2018-11-04,Thailand,Chiang Mai,52,28.2,105.0,70.2
+2018-11-11,Thailand,Chiang Mai,29,23.8,48.1,81.6
+2018-11-18,Thailand,Chiang Mai,20,24.9,124.3,82.3
+2018-11-25,Thailand,Chiang Mai,39,35.8,31.0,78.5
+2018-12-02,Thailand,Chiang Mai,31,30.7,91.8,73.5
+2018-12-09,Thailand,Chiang Mai,11,30.4,124.1,80.2
+2018-12-16,Thailand,Chiang Mai,44,27.3,62.4,73.1
+2018-12-23,Thailand,Chiang Mai,32,28.3,204.3,76.0
+2018-12-30,Thailand,Chiang Mai,50,28.3,74.5,74.7
+2019-01-06,Thailand,Chiang Mai,29,28.3,68.3,70.4
+2019-01-13,Thailand,Chiang Mai,33,28.2,147.7,68.3
+2019-01-20,Thailand,Chiang Mai,30,28.4,26.7,70.8
+2019-01-27,Thailand,Chiang Mai,34,25.6,107.7,74.2
+2019-02-03,Thailand,Chiang Mai,16,29.3,168.9,83.2
+2019-02-10,Thailand,Chiang Mai,40,29.7,92.9,75.8
+2019-02-17,Thailand,Chiang Mai,35,28.4,106.1,72.1
+2019-02-24,Thailand,Chiang Mai,63,26.7,109.4,78.0
+2019-03-03,Thailand,Chiang Mai,69,26.5,111.4,79.8
+2019-03-10,Thailand,Chiang Mai,35,27.8,91.2,76.0
+2019-03-17,Thailand,Chiang Mai,49,27.4,129.8,78.2
+2019-03-24,Thailand,Chiang Mai,52,28.7,67.0,78.5
+2019-03-31,Thailand,Chiang Mai,47,27.2,85.5,74.7
+2019-04-07,Thailand,Chiang Mai,75,30.0,84.2,83.0
+2019-04-14,Thailand,Chiang Mai,48,25.3,102.8,71.7
+2019-04-21,Thailand,Chiang Mai,60,34.0,87.7,76.8
+2019-04-28,Thailand,Chiang Mai,38,25.0,65.8,69.0
+2019-05-05,Thailand,Chiang Mai,52,19.4,121.8,85.3
+2019-05-12,Thailand,Chiang Mai,34,23.8,74.3,72.7
+2019-05-19,Thailand,Chiang Mai,58,30.6,132.4,69.2
+2019-05-26,Thailand,Chiang Mai,32,32.6,176.1,89.3
+2019-06-02,Thailand,Chiang Mai,48,36.5,85.8,72.0
+2019-06-09,Thailand,Chiang Mai,37,26.3,116.0,68.4
+2019-06-16,Thailand,Chiang Mai,46,31.9,97.7,75.7
+2019-06-23,Thailand,Chiang Mai,32,31.5,33.8,77.9
+2019-06-30,Thailand,Chiang Mai,19,28.5,142.4,69.0
+2019-07-07,Thailand,Chiang Mai,30,22.2,78.0,81.7
+2019-07-14,Thailand,Chiang Mai,12,24.0,80.6,67.6
+2019-07-21,Thailand,Chiang Mai,26,29.2,53.0,80.6
+2019-07-28,Thailand,Chiang Mai,36,28.3,88.9,78.9
+2019-08-04,Thailand,Chiang Mai,31,29.0,122.6,73.9
+2019-08-11,Thailand,Chiang Mai,14,27.0,100.1,73.6
+2019-08-18,Thailand,Chiang Mai,36,25.9,118.7,81.6
+2019-08-25,Thailand,Chiang Mai,26,24.2,151.6,73.4
+2019-09-01,Thailand,Chiang Mai,0,25.3,105.7,76.6
+2019-09-08,Thailand,Chiang Mai,35,29.8,153.8,74.1
+2019-09-15,Thailand,Chiang Mai,51,27.4,134.0,63.9
+2019-09-22,Thailand,Chiang Mai,18,32.5,88.6,65.1
+2019-09-29,Thailand,Chiang Mai,0,23.7,117.8,77.1
+2019-10-06,Thailand,Chiang Mai,14,31.4,132.2,79.9
+2019-10-13,Thailand,Chiang Mai,0,23.8,139.1,73.6
+2019-10-20,Thailand,Chiang Mai,47,32.1,184.0,74.8
+2019-10-27,Thailand,Chiang Mai,40,28.3,84.8,71.8
+2019-11-03,Thailand,Chiang Mai,10,25.7,129.4,72.2
+2019-11-10,Thailand,Chiang Mai,35,31.1,84.8,73.0
+2019-11-17,Thailand,Chiang Mai,12,32.8,125.8,71.7
+2019-11-24,Thailand,Chiang Mai,32,28.2,112.8,70.1
+2019-12-01,Thailand,Chiang Mai,16,28.3,31.4,70.4
+2019-12-08,Thailand,Chiang Mai,13,27.8,175.6,76.2
+2019-12-15,Thailand,Chiang Mai,37,28.7,85.9,76.6
+2019-12-22,Thailand,Chiang Mai,44,31.6,99.0,83.2
+2019-12-29,Thailand,Chiang Mai,20,25.9,188.4,76.6
+2020-01-05,Thailand,Chiang Mai,28,33.0,183.1,74.8
+2020-01-12,Thailand,Chiang Mai,46,27.5,128.6,81.4
+2020-01-19,Thailand,Chiang Mai,55,28.3,159.9,73.4
+2020-01-26,Thailand,Chiang Mai,41,27.1,117.2,74.4
+2020-02-02,Thailand,Chiang Mai,33,26.9,153.8,71.3
+2020-02-09,Thailand,Chiang Mai,38,34.4,139.1,63.1
+2020-02-16,Thailand,Chiang Mai,46,22.6,62.0,59.3
+2020-02-23,Thailand,Chiang Mai,51,24.6,102.4,66.9
+2020-03-01,Thailand,Chiang Mai,63,26.8,160.1,82.1
+2020-03-08,Thailand,Chiang Mai,31,27.0,179.4,67.2
+2020-03-15,Thailand,Chiang Mai,50,27.7,190.2,74.0
+2020-03-22,Thailand,Chiang Mai,65,23.7,137.8,79.8
+2020-03-29,Thailand,Chiang Mai,55,26.1,71.7,68.5
+2020-04-05,Thailand,Chiang Mai,46,24.8,52.9,72.9
+2020-04-12,Thailand,Chiang Mai,49,26.4,118.7,75.4
+2020-04-19,Thailand,Chiang Mai,55,28.5,60.3,75.5
+2020-04-26,Thailand,Chiang Mai,53,23.5,139.8,70.6
+2020-05-03,Thailand,Chiang Mai,45,31.5,137.0,75.2
+2020-05-10,Thailand,Chiang Mai,37,30.8,127.0,71.9
+2020-05-17,Thailand,Chiang Mai,64,21.8,106.2,74.6
+2020-05-24,Thailand,Chiang Mai,63,29.1,153.4,71.5
+2020-05-31,Thailand,Chiang Mai,47,26.4,131.1,67.7
+2020-06-07,Thailand,Chiang Mai,34,22.0,89.3,77.2
+2020-06-14,Thailand,Chiang Mai,32,24.8,133.8,74.5
+2020-06-21,Thailand,Chiang Mai,54,28.1,205.5,80.8
+2020-06-28,Thailand,Chiang Mai,24,29.3,106.7,63.0
+2020-07-05,Thailand,Chiang Mai,2,26.6,25.0,69.2
+2020-07-12,Thailand,Chiang Mai,36,27.9,132.8,80.5
+2020-07-19,Thailand,Chiang Mai,8,25.1,22.7,66.2
+2020-07-26,Thailand,Chiang Mai,30,25.3,93.6,69.9
+2020-08-02,Thailand,Chiang Mai,5,27.3,100.4,80.7
+2020-08-09,Thailand,Chiang Mai,34,29.3,99.4,73.3
+2020-08-16,Thailand,Chiang Mai,23,30.6,62.1,74.1
+2020-08-23,Thailand,Chiang Mai,45,27.2,123.4,76.4
+2020-08-30,Thailand,Chiang Mai,25,23.4,95.1,70.5
+2020-09-06,Thailand,Chiang Mai,4,23.1,113.9,71.8
+2020-09-13,Thailand,Chiang Mai,14,23.7,81.4,80.4
+2020-09-20,Thailand,Chiang Mai,5,29.9,166.6,76.3
+2020-09-27,Thailand,Chiang Mai,0,29.4,78.2,72.5
+2020-10-04,Thailand,Chiang Mai,0,30.8,84.6,75.9
+2020-10-11,Thailand,Chiang Mai,27,29.3,69.5,74.3
+2020-10-18,Thailand,Chiang Mai,59,30.4,99.1,66.2
+2020-10-25,Thailand,Chiang Mai,14,33.2,128.9,71.2
+2020-11-01,Thailand,Chiang Mai,5,26.4,150.6,76.3
+2020-11-08,Thailand,Chiang Mai,41,26.6,144.8,83.0
+2020-11-15,Thailand,Chiang Mai,24,30.3,89.9,58.8
+2020-11-22,Thailand,Chiang Mai,1,28.0,105.6,75.3
+2020-11-29,Thailand,Chiang Mai,38,29.7,125.3,78.4
+2020-12-06,Thailand,Chiang Mai,27,29.8,83.6,74.6
+2020-12-13,Thailand,Chiang Mai,59,28.3,139.9,78.2
+2020-12-20,Thailand,Chiang Mai,49,34.6,103.2,55.8
+2020-12-27,Thailand,Chiang Mai,26,26.4,67.9,73.0
+2021-01-03,Thailand,Chiang Mai,40,29.8,37.6,69.6
+2021-01-10,Thailand,Chiang Mai,22,29.9,125.7,71.1
+2021-01-17,Thailand,Chiang Mai,9,26.5,109.6,82.4
+2021-01-24,Thailand,Chiang Mai,56,27.3,46.7,66.7
+2021-01-31,Thailand,Chiang Mai,36,29.6,118.0,79.6
+2021-02-07,Thailand,Chiang Mai,57,26.7,187.4,73.8
+2021-02-14,Thailand,Chiang Mai,39,28.0,26.1,64.8
+2021-02-21,Thailand,Chiang Mai,34,31.2,131.5,79.6
+2021-02-28,Thailand,Chiang Mai,50,32.8,61.4,76.1
+2021-03-07,Thailand,Chiang Mai,31,27.5,153.5,71.5
+2021-03-14,Thailand,Chiang Mai,63,28.1,84.0,91.9
+2021-03-21,Thailand,Chiang Mai,38,26.8,57.8,65.6
+2021-03-28,Thailand,Chiang Mai,57,28.3,157.1,80.6
+2021-04-04,Thailand,Chiang Mai,79,27.0,110.8,72.4
+2021-04-11,Thailand,Chiang Mai,50,27.4,96.5,63.9
+2021-04-18,Thailand,Chiang Mai,65,30.5,57.3,71.2
+2021-04-25,Thailand,Chiang Mai,46,23.6,142.3,72.3
+2021-05-02,Thailand,Chiang Mai,62,24.6,115.1,87.3
+2021-05-09,Thailand,Chiang Mai,70,25.4,145.4,73.4
+2021-05-16,Thailand,Chiang Mai,62,30.4,0.0,70.0
+2021-05-23,Thailand,Chiang Mai,17,28.5,59.0,71.8
+2021-05-30,Thailand,Chiang Mai,77,27.7,188.4,79.0
+2021-06-06,Thailand,Chiang Mai,48,30.6,141.1,84.9
+2021-06-13,Thailand,Chiang Mai,33,27.4,141.3,82.3
+2021-06-20,Thailand,Chiang Mai,49,25.8,105.6,79.2
+2021-06-27,Thailand,Chiang Mai,31,23.7,176.5,71.8
+2021-07-04,Thailand,Chiang Mai,20,25.3,207.9,76.2
+2021-07-11,Thailand,Chiang Mai,43,30.6,130.8,74.1
+2021-07-18,Thailand,Chiang Mai,8,25.5,80.3,64.9
+2021-07-25,Thailand,Chiang Mai,51,33.4,165.7,75.3
+2021-08-01,Thailand,Chiang Mai,22,27.5,90.3,75.3
+2021-08-08,Thailand,Chiang Mai,32,27.4,145.7,75.8
+2021-08-15,Thailand,Chiang Mai,0,31.1,115.5,70.1
+2021-08-22,Thailand,Chiang Mai,18,28.4,93.1,75.4
+2021-08-29,Thailand,Chiang Mai,22,35.8,46.8,65.1
+2021-09-05,Thailand,Chiang Mai,35,26.9,112.6,77.9
+2021-09-12,Thailand,Chiang Mai,26,23.5,77.7,77.1
+2021-09-19,Thailand,Chiang Mai,1,34.6,138.2,74.7
+2021-09-26,Thailand,Chiang Mai,17,26.3,76.3,78.3
+2021-10-03,Thailand,Chiang Mai,19,24.0,82.6,79.4
+2021-10-10,Thailand,Chiang Mai,17,29.7,115.3,83.1
+2021-10-17,Thailand,Chiang Mai,0,26.8,63.4,76.2
+2021-10-24,Thailand,Chiang Mai,1,27.4,91.8,68.2
+2021-10-31,Thailand,Chiang Mai,21,30.4,109.2,75.5
+2021-11-07,Thailand,Chiang Mai,0,28.3,149.7,75.6
+2021-11-14,Thailand,Chiang Mai,0,32.9,114.8,72.1
+2021-11-21,Thailand,Chiang Mai,16,29.2,95.3,82.9
+2021-11-28,Thailand,Chiang Mai,25,25.5,135.8,79.6
+2021-12-05,Thailand,Chiang Mai,42,30.0,98.5,76.2
+2021-12-12,Thailand,Chiang Mai,0,29.9,93.2,81.8
+2021-12-19,Thailand,Chiang Mai,29,34.2,31.8,71.9
+2021-12-26,Thailand,Chiang Mai,36,27.6,140.3,69.7
+2022-01-02,Thailand,Chiang Mai,36,26.3,111.8,74.7
+2022-01-09,Thailand,Chiang Mai,51,26.4,79.6,76.4
+2022-01-16,Thailand,Chiang Mai,38,26.2,65.2,78.1
+2022-01-23,Thailand,Chiang Mai,33,30.5,63.8,66.1
+2022-01-30,Thailand,Chiang Mai,54,25.7,96.8,71.8
+2022-02-06,Thailand,Chiang Mai,48,27.1,106.0,75.8
+2022-02-13,Thailand,Chiang Mai,68,27.9,120.4,71.0
+2022-02-20,Thailand,Chiang Mai,36,27.3,47.5,75.9
+2022-02-27,Thailand,Chiang Mai,55,30.0,188.4,71.1
+2022-03-06,Thailand,Chiang Mai,42,22.7,118.2,70.6
+2022-03-13,Thailand,Chiang Mai,53,24.7,129.3,80.0
+2022-03-20,Thailand,Chiang Mai,21,25.4,163.6,71.2
+2022-03-27,Thailand,Chiang Mai,48,29.4,55.8,79.9
+2022-04-03,Thailand,Chiang Mai,45,29.8,156.1,69.0
+2022-04-10,Thailand,Chiang Mai,44,27.8,161.5,71.7
+2022-04-17,Thailand,Chiang Mai,29,29.4,76.9,75.8
+2022-04-24,Thailand,Chiang Mai,51,34.6,46.1,73.4
+2022-05-01,Thailand,Chiang Mai,62,33.7,47.0,84.9
+2022-05-08,Thailand,Chiang Mai,39,29.3,60.6,77.9
+2022-05-15,Thailand,Chiang Mai,40,31.8,61.2,74.4
+2022-05-22,Thailand,Chiang Mai,64,25.0,129.7,77.7
+2022-05-29,Thailand,Chiang Mai,38,22.7,142.6,87.5
+2022-06-05,Thailand,Chiang Mai,38,33.7,89.5,68.1
+2022-06-12,Thailand,Chiang Mai,49,31.1,66.5,72.0
+2022-06-19,Thailand,Chiang Mai,45,28.0,123.4,76.2
+2022-06-26,Thailand,Chiang Mai,55,26.7,109.3,70.4
+2022-07-03,Thailand,Chiang Mai,36,26.1,145.2,73.8
+2022-07-10,Thailand,Chiang Mai,15,26.5,59.4,66.3
+2022-07-17,Thailand,Chiang Mai,22,27.0,108.5,80.1
+2022-07-24,Thailand,Chiang Mai,47,25.4,42.3,77.4
+2022-07-31,Thailand,Chiang Mai,49,31.8,128.4,78.2
+2022-08-07,Thailand,Chiang Mai,1,29.0,125.8,73.4
+2022-08-14,Thailand,Chiang Mai,49,25.9,99.6,75.3
+2022-08-21,Thailand,Chiang Mai,14,28.2,147.2,72.8
+2022-08-28,Thailand,Chiang Mai,17,24.0,70.3,77.6
+2022-09-04,Thailand,Chiang Mai,48,30.8,107.3,73.2
+2022-09-11,Thailand,Chiang Mai,25,27.7,146.5,73.0
+2022-09-18,Thailand,Chiang Mai,14,30.8,108.3,63.2
+2022-09-25,Thailand,Chiang Mai,0,31.7,121.1,77.2
+2022-10-02,Thailand,Chiang Mai,32,25.8,116.5,77.1
+2022-10-09,Thailand,Chiang Mai,0,27.6,116.2,75.1
+2022-10-16,Thailand,Chiang Mai,5,21.2,117.2,75.9
+2022-10-23,Thailand,Chiang Mai,23,23.1,125.2,73.7
+2022-10-30,Thailand,Chiang Mai,13,33.6,14.3,71.5
+2022-11-06,Thailand,Chiang Mai,19,32.4,34.5,84.7
+2022-11-13,Thailand,Chiang Mai,35,27.7,92.1,72.8
+2022-11-20,Thailand,Chiang Mai,9,24.8,113.8,73.1
+2022-11-27,Thailand,Chiang Mai,40,35.8,116.8,78.1
+2022-12-04,Thailand,Chiang Mai,13,23.7,170.1,62.5
+2022-12-11,Thailand,Chiang Mai,24,26.6,123.3,76.1
+2022-12-18,Thailand,Chiang Mai,40,28.0,60.9,67.5
+2022-12-25,Thailand,Chiang Mai,42,30.1,163.4,71.0
+2023-01-01,Thailand,Chiang Mai,37,27.1,147.6,80.1
+2023-01-08,Thailand,Chiang Mai,26,27.0,138.4,78.2
+2023-01-15,Thailand,Chiang Mai,56,24.0,88.5,82.6
+2023-01-22,Thailand,Chiang Mai,24,24.7,53.3,81.4
+2023-01-29,Thailand,Chiang Mai,32,29.5,75.4,83.1
+2023-02-05,Thailand,Chiang Mai,16,31.4,107.4,76.3
+2023-02-12,Thailand,Chiang Mai,30,21.4,91.2,76.2
+2023-02-19,Thailand,Chiang Mai,47,24.7,122.5,77.8
+2023-02-26,Thailand,Chiang Mai,75,30.3,53.0,73.2
+2023-03-05,Thailand,Chiang Mai,30,28.2,105.1,86.5
+2023-03-12,Thailand,Chiang Mai,65,30.4,166.6,73.4
+2023-03-19,Thailand,Chiang Mai,65,25.1,72.5,76.9
+2023-03-26,Thailand,Chiang Mai,71,31.4,162.8,74.7
+2023-04-02,Thailand,Chiang Mai,60,27.0,136.1,76.0
+2023-04-09,Thailand,Chiang Mai,55,29.3,35.8,69.4
+2023-04-16,Thailand,Chiang Mai,58,22.9,133.2,79.4
+2023-04-23,Thailand,Chiang Mai,54,24.6,155.2,85.2
+2023-04-30,Thailand,Chiang Mai,49,29.5,108.1,77.7
+2023-05-07,Thailand,Chiang Mai,29,27.9,136.2,86.7
+2023-05-14,Thailand,Chiang Mai,40,27.7,52.8,83.0
+2023-05-21,Thailand,Chiang Mai,57,23.7,125.5,83.7
+2023-05-28,Thailand,Chiang Mai,32,28.6,116.4,82.1
+2023-06-04,Thailand,Chiang Mai,38,27.7,81.9,69.2
+2023-06-11,Thailand,Chiang Mai,43,31.3,122.7,78.2
+2023-06-18,Thailand,Chiang Mai,41,29.6,68.0,73.5
+2023-06-25,Thailand,Chiang Mai,30,28.8,112.8,74.3
+2023-07-02,Thailand,Chiang Mai,30,37.5,136.3,77.1
+2023-07-09,Thailand,Chiang Mai,3,26.6,94.8,76.5
+2023-07-16,Thailand,Chiang Mai,25,23.3,74.5,76.0
+2023-07-23,Thailand,Chiang Mai,49,32.4,40.7,71.2
+2023-07-30,Thailand,Chiang Mai,14,28.4,135.4,85.3
+2023-08-06,Thailand,Chiang Mai,17,27.7,89.1,65.2
+2023-08-13,Thailand,Chiang Mai,15,30.6,121.6,78.1
+2023-08-20,Thailand,Chiang Mai,23,26.0,150.8,72.5
+2023-08-27,Thailand,Chiang Mai,0,28.5,158.5,79.9
+2023-09-03,Thailand,Chiang Mai,9,24.4,123.2,74.7
+2023-09-10,Thailand,Chiang Mai,26,31.0,107.5,75.3
+2023-09-17,Thailand,Chiang Mai,24,26.9,162.7,71.1
+2023-09-24,Thailand,Chiang Mai,31,32.3,44.9,73.3
+2023-10-01,Thailand,Chiang Mai,28,31.5,93.1,71.3
+2023-10-08,Thailand,Chiang Mai,17,31.6,53.4,69.0
+2023-10-15,Thailand,Chiang Mai,3,29.9,88.0,78.4
+2023-10-22,Thailand,Chiang Mai,11,21.7,83.0,75.3
+2023-10-29,Thailand,Chiang Mai,29,24.5,27.4,72.4
+2023-11-05,Thailand,Chiang Mai,0,31.8,147.5,70.9
+2023-11-12,Thailand,Chiang Mai,0,29.5,125.4,77.0
+2023-11-19,Thailand,Chiang Mai,32,25.4,98.8,77.4
+2023-11-26,Thailand,Chiang Mai,32,28.4,113.2,75.4
+2023-12-03,Thailand,Chiang Mai,25,28.9,102.6,73.7
+2023-12-10,Thailand,Chiang Mai,47,29.5,110.7,76.9
+2023-12-17,Thailand,Chiang Mai,8,28.8,74.0,79.4
+2023-12-24,Thailand,Chiang Mai,12,24.8,113.4,77.6
+2023-12-31,Thailand,Chiang Mai,48,26.9,75.8,72.6
+2018-01-07,Philippines,Manila,77,28.4,23.3,80.8
+2018-01-14,Philippines,Manila,68,27.9,92.8,72.3
+2018-01-21,Philippines,Manila,74,30.3,79.3,73.6
+2018-01-28,Philippines,Manila,83,27.7,75.3,74.1
+2018-02-04,Philippines,Manila,79,25.3,93.4,84.7
+2018-02-11,Philippines,Manila,106,25.2,58.1,68.7
+2018-02-18,Philippines,Manila,102,31.0,48.4,76.1
+2018-02-25,Philippines,Manila,56,27.9,80.3,86.2
+2018-03-04,Philippines,Manila,68,35.9,102.4,81.5
+2018-03-11,Philippines,Manila,92,25.8,56.8,74.5
+2018-03-18,Philippines,Manila,101,31.2,31.5,75.8
+2018-03-25,Philippines,Manila,87,31.2,82.4,72.9
+2018-04-01,Philippines,Manila,77,28.6,152.1,68.9
+2018-04-08,Philippines,Manila,67,24.0,117.1,80.5
+2018-04-15,Philippines,Manila,100,28.3,141.2,78.9
+2018-04-22,Philippines,Manila,103,24.4,130.8,74.1
+2018-04-29,Philippines,Manila,99,29.3,67.4,76.4
+2018-05-06,Philippines,Manila,93,26.5,105.2,68.3
+2018-05-13,Philippines,Manila,77,27.8,136.6,77.6
+2018-05-20,Philippines,Manila,95,25.5,56.9,72.5
+2018-05-27,Philippines,Manila,100,22.7,58.6,79.3
+2018-06-03,Philippines,Manila,76,25.1,58.1,82.0
+2018-06-10,Philippines,Manila,87,25.3,141.8,77.5
+2018-06-17,Philippines,Manila,83,25.5,115.0,81.2
+2018-06-24,Philippines,Manila,63,30.8,156.1,77.1
+2018-07-01,Philippines,Manila,77,30.6,55.8,73.9
+2018-07-08,Philippines,Manila,49,18.3,110.1,76.5
+2018-07-15,Philippines,Manila,82,29.0,107.6,75.2
+2018-07-22,Philippines,Manila,61,30.6,125.6,69.9
+2018-07-29,Philippines,Manila,69,31.6,91.4,82.8
+2018-08-05,Philippines,Manila,56,33.1,57.3,74.2
+2018-08-12,Philippines,Manila,61,29.8,70.5,67.0
+2018-08-19,Philippines,Manila,56,26.9,81.2,71.5
+2018-08-26,Philippines,Manila,43,24.8,92.2,70.9
+2018-09-02,Philippines,Manila,65,29.1,126.1,73.5
+2018-09-09,Philippines,Manila,34,25.1,39.2,68.3
+2018-09-16,Philippines,Manila,63,24.1,180.8,67.2
+2018-09-23,Philippines,Manila,54,27.9,109.0,70.5
+2018-09-30,Philippines,Manila,46,25.3,136.9,80.0
+2018-10-07,Philippines,Manila,64,27.8,117.3,76.9
+2018-10-14,Philippines,Manila,61,31.0,98.8,72.6
+2018-10-21,Philippines,Manila,64,27.5,104.5,77.7
+2018-10-28,Philippines,Manila,74,28.8,76.5,84.0
+2018-11-04,Philippines,Manila,65,24.9,63.5,71.1
+2018-11-11,Philippines,Manila,42,33.5,79.7,75.8
+2018-11-18,Philippines,Manila,23,33.1,133.0,70.9
+2018-11-25,Philippines,Manila,61,31.1,77.1,79.2
+2018-12-02,Philippines,Manila,49,22.5,67.7,73.2
+2018-12-09,Philippines,Manila,68,28.3,116.1,83.9
+2018-12-16,Philippines,Manila,58,32.5,80.9,80.8
+2018-12-23,Philippines,Manila,79,25.2,61.6,61.8
+2018-12-30,Philippines,Manila,45,24.1,156.3,74.1
+2019-01-06,Philippines,Manila,79,24.6,107.6,65.6
+2019-01-13,Philippines,Manila,80,23.5,70.4,76.0
+2019-01-20,Philippines,Manila,92,30.4,47.7,73.5
+2019-01-27,Philippines,Manila,97,27.1,111.8,75.8
+2019-02-03,Philippines,Manila,82,26.6,44.4,70.2
+2019-02-10,Philippines,Manila,70,23.3,78.2,75.4
+2019-02-17,Philippines,Manila,60,29.0,129.0,77.3
+2019-02-24,Philippines,Manila,89,28.2,106.3,73.1
+2019-03-03,Philippines,Manila,86,28.8,96.4,70.0
+2019-03-10,Philippines,Manila,88,33.6,84.3,80.2
+2019-03-17,Philippines,Manila,98,25.6,88.1,74.9
+2019-03-24,Philippines,Manila,63,35.1,102.2,68.8
+2019-03-31,Philippines,Manila,97,26.7,54.9,77.8
+2019-04-07,Philippines,Manila,116,27.6,126.3,75.3
+2019-04-14,Philippines,Manila,70,29.9,135.8,67.8
+2019-04-21,Philippines,Manila,105,29.4,38.0,71.9
+2019-04-28,Philippines,Manila,118,26.1,51.6,78.3
+2019-05-05,Philippines,Manila,84,25.6,149.0,70.3
+2019-05-12,Philippines,Manila,61,27.8,68.7,79.4
+2019-05-19,Philippines,Manila,89,28.6,143.0,79.0
+2019-05-26,Philippines,Manila,82,32.8,91.2,67.4
+2019-06-02,Philippines,Manila,59,27.6,15.4,69.4
+2019-06-09,Philippines,Manila,64,25.6,86.0,73.4
+2019-06-16,Philippines,Manila,76,24.2,115.1,75.6
+2019-06-23,Philippines,Manila,70,33.3,106.5,73.2
+2019-06-30,Philippines,Manila,40,28.3,124.6,74.8
+2019-07-07,Philippines,Manila,55,26.7,100.1,81.5
+2019-07-14,Philippines,Manila,58,23.1,102.6,79.3
+2019-07-21,Philippines,Manila,65,35.1,185.9,74.6
+2019-07-28,Philippines,Manila,73,32.1,96.4,71.0
+2019-08-04,Philippines,Manila,55,29.4,67.7,76.4
+2019-08-11,Philippines,Manila,52,26.8,68.6,75.6
+2019-08-18,Philippines,Manila,58,28.9,132.8,76.2
+2019-08-25,Philippines,Manila,28,26.4,147.0,70.8
+2019-09-01,Philippines,Manila,71,24.8,141.4,77.3
+2019-09-08,Philippines,Manila,24,24.0,192.8,73.6
+2019-09-15,Philippines,Manila,46,34.6,47.6,73.0
+2019-09-22,Philippines,Manila,60,29.3,68.3,80.2
+2019-09-29,Philippines,Manila,44,28.1,153.0,74.7
+2019-10-06,Philippines,Manila,36,34.0,111.8,70.1
+2019-10-13,Philippines,Manila,47,28.1,4.1,71.8
+2019-10-20,Philippines,Manila,67,27.5,49.7,72.8
+2019-10-27,Philippines,Manila,48,30.9,103.8,74.7
+2019-11-03,Philippines,Manila,59,28.7,104.1,76.6
+2019-11-10,Philippines,Manila,39,24.4,87.6,76.0
+2019-11-17,Philippines,Manila,58,26.0,91.3,74.2
+2019-11-24,Philippines,Manila,59,25.5,138.7,74.1
+2019-12-01,Philippines,Manila,53,26.9,109.4,83.4
+2019-12-08,Philippines,Manila,60,26.4,66.8,74.7
+2019-12-15,Philippines,Manila,63,28.2,118.7,76.7
+2019-12-22,Philippines,Manila,42,33.9,127.6,69.6
+2019-12-29,Philippines,Manila,58,25.9,106.1,71.1
+2020-01-05,Philippines,Manila,86,28.1,86.3,64.8
+2020-01-12,Philippines,Manila,56,30.5,48.6,75.3
+2020-01-19,Philippines,Manila,87,26.2,119.4,79.1
+2020-01-26,Philippines,Manila,71,28.7,151.0,71.9
+2020-02-02,Philippines,Manila,84,20.2,96.3,77.9
+2020-02-09,Philippines,Manila,93,26.1,133.8,74.6
+2020-02-16,Philippines,Manila,92,29.5,157.0,76.7
+2020-02-23,Philippines,Manila,107,27.8,79.9,77.5
+2020-03-01,Philippines,Manila,96,26.2,90.1,75.1
+2020-03-08,Philippines,Manila,77,29.0,136.5,84.9
+2020-03-15,Philippines,Manila,97,29.8,112.8,75.1
+2020-03-22,Philippines,Manila,80,27.2,112.9,68.5
+2020-03-29,Philippines,Manila,82,31.1,140.4,76.3
+2020-04-05,Philippines,Manila,67,30.5,149.5,72.9
+2020-04-12,Philippines,Manila,112,29.3,136.6,77.9
+2020-04-19,Philippines,Manila,80,32.7,87.8,76.0
+2020-04-26,Philippines,Manila,91,24.9,61.5,78.6
+2020-05-03,Philippines,Manila,74,30.7,201.3,77.5
+2020-05-10,Philippines,Manila,54,31.1,67.7,83.7
+2020-05-17,Philippines,Manila,72,26.4,124.9,80.9
+2020-05-24,Philippines,Manila,57,25.4,105.9,84.5
+2020-05-31,Philippines,Manila,67,27.1,110.4,71.0
+2020-06-07,Philippines,Manila,98,27.3,111.7,74.0
+2020-06-14,Philippines,Manila,80,29.8,115.3,80.1
+2020-06-21,Philippines,Manila,102,26.7,89.5,69.4
+2020-06-28,Philippines,Manila,47,30.8,0.0,81.7
+2020-07-05,Philippines,Manila,87,29.6,11.8,72.9
+2020-07-12,Philippines,Manila,43,32.2,112.3,78.9
+2020-07-19,Philippines,Manila,53,29.6,134.0,87.8
+2020-07-26,Philippines,Manila,73,28.0,103.1,78.5
+2020-08-02,Philippines,Manila,19,31.2,139.5,67.6
+2020-08-09,Philippines,Manila,49,26.5,98.6,71.9
+2020-08-16,Philippines,Manila,53,27.0,123.1,69.8
+2020-08-23,Philippines,Manila,78,27.8,122.2,80.8
+2020-08-30,Philippines,Manila,27,25.8,20.0,73.8
+2020-09-06,Philippines,Manila,64,36.2,65.1,77.8
+2020-09-13,Philippines,Manila,37,29.0,183.1,74.0
+2020-09-20,Philippines,Manila,35,25.3,130.0,74.1
+2020-09-27,Philippines,Manila,62,29.3,128.4,76.4
+2020-10-04,Philippines,Manila,35,28.3,76.3,79.1
+2020-10-11,Philippines,Manila,74,24.6,146.2,73.3
+2020-10-18,Philippines,Manila,87,30.6,83.0,77.4
+2020-10-25,Philippines,Manila,78,30.3,123.3,72.0
+2020-11-01,Philippines,Manila,54,32.0,76.6,84.4
+2020-11-08,Philippines,Manila,40,25.5,76.1,79.4
+2020-11-15,Philippines,Manila,44,24.7,82.4,73.6
+2020-11-22,Philippines,Manila,49,26.6,136.7,76.3
+2020-11-29,Philippines,Manila,57,26.7,94.7,74.6
+2020-12-06,Philippines,Manila,82,30.6,107.9,76.1
+2020-12-13,Philippines,Manila,57,33.6,50.8,67.1
+2020-12-20,Philippines,Manila,59,30.3,115.0,80.3
+2020-12-27,Philippines,Manila,83,22.1,45.3,77.8
+2021-01-03,Philippines,Manila,68,22.3,156.4,77.3
+2021-01-10,Philippines,Manila,79,26.1,163.6,79.5
+2021-01-17,Philippines,Manila,79,25.8,164.6,75.2
+2021-01-24,Philippines,Manila,87,28.2,69.4,76.6
+2021-01-31,Philippines,Manila,92,26.7,109.4,75.3
+2021-02-07,Philippines,Manila,76,27.1,109.1,77.2
+2021-02-14,Philippines,Manila,79,25.5,73.5,77.0
+2021-02-21,Philippines,Manila,102,27.3,124.2,80.1
+2021-02-28,Philippines,Manila,87,26.2,136.9,85.4
+2021-03-07,Philippines,Manila,99,27.8,88.7,69.7
+2021-03-14,Philippines,Manila,99,27.8,94.0,78.4
+2021-03-21,Philippines,Manila,120,26.2,76.9,71.9
+2021-03-28,Philippines,Manila,85,32.4,128.3,73.1
+2021-04-04,Philippines,Manila,96,29.1,188.4,76.4
+2021-04-11,Philippines,Manila,81,20.4,110.3,68.0
+2021-04-18,Philippines,Manila,78,28.1,87.9,71.8
+2021-04-25,Philippines,Manila,86,27.4,89.8,75.1
+2021-05-02,Philippines,Manila,87,31.8,18.0,76.2
+2021-05-09,Philippines,Manila,60,27.6,71.8,74.3
+2021-05-16,Philippines,Manila,112,28.6,115.5,71.5
+2021-05-23,Philippines,Manila,113,27.6,101.8,81.7
+2021-05-30,Philippines,Manila,68,24.6,76.9,74.5
+2021-06-06,Philippines,Manila,86,30.5,65.9,81.3
+2021-06-13,Philippines,Manila,88,31.5,66.1,73.1
+2021-06-20,Philippines,Manila,66,30.1,88.5,74.3
+2021-06-27,Philippines,Manila,85,27.5,61.4,69.3
+2021-07-04,Philippines,Manila,72,27.4,146.1,78.0
+2021-07-11,Philippines,Manila,88,25.9,51.6,72.7
+2021-07-18,Philippines,Manila,49,30.7,78.0,72.8
+2021-07-25,Philippines,Manila,87,23.4,104.1,83.6
+2021-08-01,Philippines,Manila,74,29.8,75.9,67.8
+2021-08-08,Philippines,Manila,65,29.3,87.4,72.6
+2021-08-15,Philippines,Manila,88,25.5,109.6,68.9
+2021-08-22,Philippines,Manila,51,25.9,125.9,69.0
+2021-08-29,Philippines,Manila,50,30.7,144.0,78.8
+2021-09-05,Philippines,Manila,52,26.0,56.9,82.5
+2021-09-12,Philippines,Manila,48,28.9,146.6,77.9
+2021-09-19,Philippines,Manila,70,30.2,75.1,67.2
+2021-09-26,Philippines,Manila,40,26.4,87.8,73.9
+2021-10-03,Philippines,Manila,29,31.3,115.0,73.5
+2021-10-10,Philippines,Manila,69,28.9,2.0,76.2
+2021-10-17,Philippines,Manila,80,28.2,148.3,68.9
+2021-10-24,Philippines,Manila,39,31.3,119.0,72.0
+2021-10-31,Philippines,Manila,51,27.8,148.1,68.4
+2021-11-07,Philippines,Manila,31,30.2,137.2,78.7
+2021-11-14,Philippines,Manila,54,31.4,102.7,69.6
+2021-11-21,Philippines,Manila,37,22.1,123.1,74.4
+2021-11-28,Philippines,Manila,24,27.1,71.7,71.8
+2021-12-05,Philippines,Manila,74,23.0,90.8,73.0
+2021-12-12,Philippines,Manila,59,26.1,78.9,72.6
+2021-12-19,Philippines,Manila,99,28.3,83.7,77.9
+2021-12-26,Philippines,Manila,82,25.5,115.7,75.1
+2022-01-02,Philippines,Manila,78,28.6,70.9,69.2
+2022-01-09,Philippines,Manila,73,24.7,147.3,77.8
+2022-01-16,Philippines,Manila,68,24.1,127.0,83.1
+2022-01-23,Philippines,Manila,68,25.8,96.3,77.3
+2022-01-30,Philippines,Manila,74,30.7,176.4,76.7
+2022-02-06,Philippines,Manila,88,29.3,147.1,75.8
+2022-02-13,Philippines,Manila,62,30.1,65.0,77.3
+2022-02-20,Philippines,Manila,80,26.0,145.8,79.4
+2022-02-27,Philippines,Manila,89,33.1,47.6,74.0
+2022-03-06,Philippines,Manila,70,19.6,93.7,69.4
+2022-03-13,Philippines,Manila,60,27.2,27.0,71.0
+2022-03-20,Philippines,Manila,103,28.4,104.2,73.3
+2022-03-27,Philippines,Manila,54,27.1,99.1,70.5
+2022-04-03,Philippines,Manila,99,27.6,89.0,83.5
+2022-04-10,Philippines,Manila,96,26.8,105.7,79.5
+2022-04-17,Philippines,Manila,81,33.0,68.4,79.9
+2022-04-24,Philippines,Manila,90,28.6,77.7,74.3
+2022-05-01,Philippines,Manila,85,29.8,102.5,62.6
+2022-05-08,Philippines,Manila,83,32.4,96.6,82.5
+2022-05-15,Philippines,Manila,80,23.3,82.7,72.2
+2022-05-22,Philippines,Manila,101,24.4,99.6,73.4
+2022-05-29,Philippines,Manila,91,24.4,109.8,77.1
+2022-06-05,Philippines,Manila,53,26.9,108.8,76.8
+2022-06-12,Philippines,Manila,76,27.0,98.7,75.4
+2022-06-19,Philippines,Manila,78,29.3,177.5,72.0
+2022-06-26,Philippines,Manila,45,31.9,28.1,76.3
+2022-07-03,Philippines,Manila,40,34.6,120.9,76.9
+2022-07-10,Philippines,Manila,77,26.5,80.0,83.8
+2022-07-17,Philippines,Manila,39,23.0,118.8,67.5
+2022-07-24,Philippines,Manila,89,29.4,129.8,77.3
+2022-07-31,Philippines,Manila,72,29.1,106.8,68.9
+2022-08-07,Philippines,Manila,99,23.0,180.8,79.4
+2022-08-14,Philippines,Manila,54,29.2,136.8,73.6
+2022-08-21,Philippines,Manila,52,24.8,42.1,75.9
+2022-08-28,Philippines,Manila,35,24.8,64.1,75.2
+2022-09-04,Philippines,Manila,33,29.1,57.5,76.3
+2022-09-11,Philippines,Manila,71,24.6,5.5,74.2
+2022-09-18,Philippines,Manila,62,32.2,113.0,65.0
+2022-09-25,Philippines,Manila,58,28.7,83.7,81.0
+2022-10-02,Philippines,Manila,31,33.9,43.8,68.4
+2022-10-09,Philippines,Manila,40,27.1,163.5,71.9
+2022-10-16,Philippines,Manila,65,29.3,133.7,63.8
+2022-10-23,Philippines,Manila,47,26.0,95.9,82.1
+2022-10-30,Philippines,Manila,46,23.4,41.0,74.9
+2022-11-06,Philippines,Manila,53,28.2,83.9,81.2
+2022-11-13,Philippines,Manila,56,22.7,132.7,84.5
+2022-11-20,Philippines,Manila,63,28.7,68.8,73.8
+2022-11-27,Philippines,Manila,59,31.4,117.8,84.1
+2022-12-04,Philippines,Manila,75,24.6,56.3,81.2
+2022-12-11,Philippines,Manila,50,23.1,91.6,74.1
+2022-12-18,Philippines,Manila,43,23.8,69.1,70.2
+2022-12-25,Philippines,Manila,35,30.5,111.3,72.7
+2023-01-01,Philippines,Manila,52,27.1,120.8,71.3
+2023-01-08,Philippines,Manila,92,27.6,113.4,65.0
+2023-01-15,Philippines,Manila,75,24.3,83.1,80.9
+2023-01-22,Philippines,Manila,89,31.3,162.1,67.7
+2023-01-29,Philippines,Manila,49,32.0,85.0,73.5
+2023-02-05,Philippines,Manila,59,30.3,0.0,79.8
+2023-02-12,Philippines,Manila,70,32.2,115.9,80.0
+2023-02-19,Philippines,Manila,94,24.0,29.5,80.5
+2023-02-26,Philippines,Manila,81,30.1,111.7,77.7
+2023-03-05,Philippines,Manila,132,29.1,65.7,73.3
+2023-03-12,Philippines,Manila,71,28.1,21.1,73.0
+2023-03-19,Philippines,Manila,77,28.5,64.4,73.9
+2023-03-26,Philippines,Manila,118,28.6,74.9,76.8
+2023-04-02,Philippines,Manila,85,24.5,129.0,62.7
+2023-04-09,Philippines,Manila,88,28.7,70.1,66.1
+2023-04-16,Philippines,Manila,105,32.6,94.1,77.8
+2023-04-23,Philippines,Manila,83,35.4,57.9,70.3
+2023-04-30,Philippines,Manila,88,29.8,7.2,78.3
+2023-05-07,Philippines,Manila,100,26.4,117.0,79.4
+2023-05-14,Philippines,Manila,102,28.0,113.0,76.4
+2023-05-21,Philippines,Manila,111,29.1,125.8,79.5
+2023-05-28,Philippines,Manila,72,26.2,165.0,87.4
+2023-06-04,Philippines,Manila,50,27.3,82.9,78.3
+2023-06-11,Philippines,Manila,70,26.5,89.1,73.2
+2023-06-18,Philippines,Manila,99,26.5,131.1,77.7
+2023-06-25,Philippines,Manila,67,30.3,56.1,74.1
+2023-07-02,Philippines,Manila,71,28.8,143.7,75.9
+2023-07-09,Philippines,Manila,44,28.0,132.4,72.2
+2023-07-16,Philippines,Manila,27,29.9,115.0,81.6
+2023-07-23,Philippines,Manila,60,27.7,104.3,67.4
+2023-07-30,Philippines,Manila,54,31.6,183.4,79.9
+2023-08-06,Philippines,Manila,48,31.8,136.5,72.6
+2023-08-13,Philippines,Manila,62,27.5,58.0,73.4
+2023-08-20,Philippines,Manila,63,31.1,84.8,81.9
+2023-08-27,Philippines,Manila,60,30.1,63.2,84.0
+2023-09-03,Philippines,Manila,35,27.0,79.6,73.4
+2023-09-10,Philippines,Manila,43,31.0,63.4,76.4
+2023-09-17,Philippines,Manila,49,30.0,132.3,71.8
+2023-09-24,Philippines,Manila,28,23.7,168.0,80.3
+2023-10-01,Philippines,Manila,38,25.4,94.6,75.2
+2023-10-08,Philippines,Manila,49,24.6,115.8,83.7
+2023-10-15,Philippines,Manila,39,27.1,84.1,69.5
+2023-10-22,Philippines,Manila,50,31.4,17.2,75.4
+2023-10-29,Philippines,Manila,44,28.4,129.1,75.3
+2023-11-05,Philippines,Manila,95,26.0,151.9,80.2
+2023-11-12,Philippines,Manila,60,27.2,74.5,77.3
+2023-11-19,Philippines,Manila,71,29.9,133.9,78.1
+2023-11-26,Philippines,Manila,61,31.6,149.0,63.7
+2023-12-03,Philippines,Manila,81,25.2,142.2,63.6
+2023-12-10,Philippines,Manila,56,25.4,56.2,76.8
+2023-12-17,Philippines,Manila,79,33.3,154.5,72.4
+2023-12-24,Philippines,Manila,88,26.4,77.8,78.6
+2023-12-31,Philippines,Manila,55,26.7,85.4,76.5
+2018-01-07,Philippines,Cebu,49,28.8,35.0,74.8
+2018-01-14,Philippines,Cebu,38,23.9,62.6,77.4
+2018-01-21,Philippines,Cebu,45,27.7,121.6,85.2
+2018-01-28,Philippines,Cebu,46,33.3,21.6,75.7
+2018-02-04,Philippines,Cebu,22,26.4,126.3,73.9
+2018-02-11,Philippines,Cebu,66,23.2,128.9,66.8
+2018-02-18,Philippines,Cebu,64,28.4,93.2,74.6
+2018-02-25,Philippines,Cebu,60,24.5,101.7,69.3
+2018-03-04,Philippines,Cebu,49,29.9,106.6,78.0
+2018-03-11,Philippines,Cebu,48,27.8,90.5,73.5
+2018-03-18,Philippines,Cebu,50,26.7,55.5,66.5
+2018-03-25,Philippines,Cebu,55,29.9,109.4,68.7
+2018-04-01,Philippines,Cebu,95,30.1,82.1,67.9
+2018-04-08,Philippines,Cebu,60,27.5,53.5,75.9
+2018-04-15,Philippines,Cebu,57,23.4,103.7,79.9
+2018-04-22,Philippines,Cebu,51,21.8,113.7,78.0
+2018-04-29,Philippines,Cebu,42,26.3,190.3,71.7
+2018-05-06,Philippines,Cebu,21,28.1,123.0,77.7
+2018-05-13,Philippines,Cebu,38,26.0,146.1,76.6
+2018-05-20,Philippines,Cebu,68,31.7,138.6,73.5
+2018-05-27,Philippines,Cebu,83,34.0,57.8,77.8
+2018-06-03,Philippines,Cebu,71,30.0,69.8,76.2
+2018-06-10,Philippines,Cebu,39,25.0,98.8,73.8
+2018-06-17,Philippines,Cebu,64,28.7,96.0,78.2
+2018-06-24,Philippines,Cebu,47,24.2,102.7,74.7
+2018-07-01,Philippines,Cebu,70,28.0,60.8,82.3
+2018-07-08,Philippines,Cebu,54,29.6,123.9,75.7
+2018-07-15,Philippines,Cebu,39,20.7,99.8,72.1
+2018-07-22,Philippines,Cebu,14,31.3,100.8,73.2
+2018-07-29,Philippines,Cebu,2,27.7,126.9,70.8
+2018-08-05,Philippines,Cebu,51,34.8,113.4,73.9
+2018-08-12,Philippines,Cebu,9,28.4,153.3,81.2
+2018-08-19,Philippines,Cebu,12,29.4,169.0,70.0
+2018-08-26,Philippines,Cebu,0,25.5,135.6,76.4
+2018-09-02,Philippines,Cebu,11,29.0,89.9,74.4
+2018-09-09,Philippines,Cebu,0,29.0,142.0,71.8
+2018-09-16,Philippines,Cebu,0,27.1,130.3,72.9
+2018-09-23,Philippines,Cebu,0,30.3,156.6,75.1
+2018-09-30,Philippines,Cebu,30,27.0,106.1,71.0
+2018-10-07,Philippines,Cebu,31,25.3,101.0,73.9
+2018-10-14,Philippines,Cebu,23,28.0,92.1,71.0
+2018-10-21,Philippines,Cebu,28,27.2,65.2,75.8
+2018-10-28,Philippines,Cebu,4,27.0,137.3,76.3
+2018-11-04,Philippines,Cebu,31,32.0,130.7,80.0
+2018-11-11,Philippines,Cebu,32,21.0,143.7,75.3
+2018-11-18,Philippines,Cebu,20,29.6,177.5,72.3
+2018-11-25,Philippines,Cebu,2,25.4,57.2,69.7
+2018-12-02,Philippines,Cebu,19,29.3,179.5,85.3
+2018-12-09,Philippines,Cebu,36,27.2,149.3,77.2
+2018-12-16,Philippines,Cebu,44,27.2,147.1,69.6
+2018-12-23,Philippines,Cebu,39,29.0,101.7,78.9
+2018-12-30,Philippines,Cebu,50,26.4,103.7,67.0
+2019-01-06,Philippines,Cebu,34,30.6,73.7,70.5
+2019-01-13,Philippines,Cebu,68,27.8,108.6,83.1
+2019-01-20,Philippines,Cebu,73,30.5,104.9,70.4
+2019-01-27,Philippines,Cebu,51,27.3,111.3,78.1
+2019-02-03,Philippines,Cebu,59,31.5,118.2,79.9
+2019-02-10,Philippines,Cebu,35,27.9,103.0,74.7
+2019-02-17,Philippines,Cebu,50,25.0,129.6,68.7
+2019-02-24,Philippines,Cebu,52,24.8,81.7,74.2
+2019-03-03,Philippines,Cebu,49,23.7,92.6,70.2
+2019-03-10,Philippines,Cebu,84,30.2,138.2,68.4
+2019-03-17,Philippines,Cebu,62,26.5,76.0,70.5
+2019-03-24,Philippines,Cebu,65,33.9,38.4,64.7
+2019-03-31,Philippines,Cebu,45,29.7,102.1,78.0
+2019-04-07,Philippines,Cebu,70,25.2,105.0,83.8
+2019-04-14,Philippines,Cebu,43,29.8,57.1,77.1
+2019-04-21,Philippines,Cebu,38,33.3,59.5,71.0
+2019-04-28,Philippines,Cebu,71,28.3,101.8,82.6
+2019-05-05,Philippines,Cebu,47,25.6,134.9,68.8
+2019-05-12,Philippines,Cebu,91,28.4,54.7,80.3
+2019-05-19,Philippines,Cebu,47,27.1,73.9,74.4
+2019-05-26,Philippines,Cebu,82,28.8,47.1,76.6
+2019-06-02,Philippines,Cebu,59,22.0,53.3,72.8
+2019-06-09,Philippines,Cebu,39,30.7,132.4,66.5
+2019-06-16,Philippines,Cebu,26,25.3,97.4,75.1
+2019-06-23,Philippines,Cebu,41,26.7,123.2,71.9
+2019-06-30,Philippines,Cebu,44,33.1,179.6,64.2
+2019-07-07,Philippines,Cebu,59,36.8,119.2,75.1
+2019-07-14,Philippines,Cebu,40,28.7,128.4,73.9
+2019-07-21,Philippines,Cebu,28,29.3,134.6,72.8
+2019-07-28,Philippines,Cebu,40,22.2,84.5,79.8
+2019-08-04,Philippines,Cebu,44,25.0,23.8,74.3
+2019-08-11,Philippines,Cebu,34,26.6,42.2,72.1
+2019-08-18,Philippines,Cebu,41,31.7,89.7,80.3
+2019-08-25,Philippines,Cebu,7,24.5,150.0,76.5
+2019-09-01,Philippines,Cebu,13,33.3,95.0,65.3
+2019-09-08,Philippines,Cebu,19,25.1,72.7,72.8
+2019-09-15,Philippines,Cebu,11,27.1,96.1,77.9
+2019-09-22,Philippines,Cebu,46,31.5,51.0,78.1
+2019-09-29,Philippines,Cebu,14,27.5,107.7,70.2
+2019-10-06,Philippines,Cebu,0,32.7,129.9,77.1
+2019-10-13,Philippines,Cebu,30,25.9,169.6,77.1
+2019-10-20,Philippines,Cebu,0,28.5,75.5,76.7
+2019-10-27,Philippines,Cebu,0,23.2,70.6,76.0
+2019-11-03,Philippines,Cebu,44,28.4,60.2,70.7
+2019-11-10,Philippines,Cebu,4,28.1,63.8,75.9
+2019-11-17,Philippines,Cebu,60,29.1,144.3,78.3
+2019-11-24,Philippines,Cebu,27,22.2,105.1,68.3
+2019-12-01,Philippines,Cebu,30,28.0,191.2,74.7
+2019-12-08,Philippines,Cebu,44,31.0,97.9,84.2
+2019-12-15,Philippines,Cebu,26,30.5,25.3,84.9
+2019-12-22,Philippines,Cebu,20,28.0,73.9,69.9
+2019-12-29,Philippines,Cebu,57,28.3,21.2,73.8
+2020-01-05,Philippines,Cebu,19,29.9,117.3,70.5
+2020-01-12,Philippines,Cebu,43,31.1,82.0,74.6
+2020-01-19,Philippines,Cebu,13,30.0,173.7,82.3
+2020-01-26,Philippines,Cebu,50,27.1,46.1,79.7
+2020-02-02,Philippines,Cebu,39,29.8,84.2,69.8
+2020-02-09,Philippines,Cebu,39,23.4,49.5,67.6
+2020-02-16,Philippines,Cebu,62,24.7,115.8,76.8
+2020-02-23,Philippines,Cebu,91,31.5,96.9,71.1
+2020-03-01,Philippines,Cebu,63,30.7,106.1,75.4
+2020-03-08,Philippines,Cebu,49,27.4,105.1,77.5
+2020-03-15,Philippines,Cebu,37,23.1,17.0,79.4
+2020-03-22,Philippines,Cebu,50,29.4,53.8,69.3
+2020-03-29,Philippines,Cebu,61,28.6,48.5,71.9
+2020-04-05,Philippines,Cebu,58,24.4,157.1,66.4
+2020-04-12,Philippines,Cebu,63,31.8,47.0,74.5
+2020-04-19,Philippines,Cebu,53,25.6,96.9,77.8
+2020-04-26,Philippines,Cebu,76,30.3,115.7,72.1
+2020-05-03,Philippines,Cebu,54,25.8,134.2,71.4
+2020-05-10,Philippines,Cebu,64,27.5,113.5,62.9
+2020-05-17,Philippines,Cebu,61,27.7,111.4,77.5
+2020-05-24,Philippines,Cebu,57,22.0,57.6,76.7
+2020-05-31,Philippines,Cebu,65,25.6,129.5,73.7
+2020-06-07,Philippines,Cebu,40,31.6,111.1,77.8
+2020-06-14,Philippines,Cebu,29,30.7,108.7,73.5
+2020-06-21,Philippines,Cebu,63,26.5,55.6,78.8
+2020-06-28,Philippines,Cebu,51,30.7,199.4,72.7
+2020-07-05,Philippines,Cebu,48,24.5,92.1,67.6
+2020-07-12,Philippines,Cebu,64,26.9,17.8,71.6
+2020-07-19,Philippines,Cebu,33,29.2,130.8,75.6
+2020-07-26,Philippines,Cebu,44,28.0,109.8,69.5
+2020-08-02,Philippines,Cebu,20,31.4,92.1,72.4
+2020-08-09,Philippines,Cebu,26,33.3,81.9,78.3
+2020-08-16,Philippines,Cebu,38,27.3,69.4,70.1
+2020-08-23,Philippines,Cebu,37,25.0,118.5,75.5
+2020-08-30,Philippines,Cebu,63,26.2,143.2,74.3
+2020-09-06,Philippines,Cebu,26,23.2,197.2,74.4
+2020-09-13,Philippines,Cebu,17,26.2,37.2,72.4
+2020-09-20,Philippines,Cebu,25,28.5,144.8,76.0
+2020-09-27,Philippines,Cebu,0,29.2,29.8,66.7
+2020-10-04,Philippines,Cebu,1,26.9,25.1,71.6
+2020-10-11,Philippines,Cebu,0,29.5,117.5,73.5
+2020-10-18,Philippines,Cebu,49,27.3,113.1,79.1
+2020-10-25,Philippines,Cebu,12,31.4,106.6,73.6
+2020-11-01,Philippines,Cebu,16,32.1,106.7,78.2
+2020-11-08,Philippines,Cebu,29,24.3,84.0,73.5
+2020-11-15,Philippines,Cebu,2,25.8,101.0,80.9
+2020-11-22,Philippines,Cebu,24,21.6,149.8,67.7
+2020-11-29,Philippines,Cebu,32,29.8,97.6,74.6
+2020-12-06,Philippines,Cebu,49,35.6,171.2,71.5
+2020-12-13,Philippines,Cebu,43,29.5,99.2,70.5
+2020-12-20,Philippines,Cebu,53,27.1,84.8,71.2
+2020-12-27,Philippines,Cebu,38,25.7,69.5,78.9
+2021-01-03,Philippines,Cebu,11,27.6,141.3,81.6
+2021-01-10,Philippines,Cebu,45,27.6,43.6,73.1
+2021-01-17,Philippines,Cebu,58,26.9,59.0,69.6
+2021-01-24,Philippines,Cebu,61,32.6,17.6,73.4
+2021-01-31,Philippines,Cebu,56,27.9,55.5,72.6
+2021-02-07,Philippines,Cebu,46,27.1,98.1,74.9
+2021-02-14,Philippines,Cebu,89,30.4,80.9,70.0
+2021-02-21,Philippines,Cebu,76,27.8,0.0,81.3
+2021-02-28,Philippines,Cebu,44,29.4,125.3,85.8
+2021-03-07,Philippines,Cebu,54,28.4,178.8,85.9
+2021-03-14,Philippines,Cebu,72,34.0,132.1,82.5
+2021-03-21,Philippines,Cebu,90,28.9,188.4,72.4
+2021-03-28,Philippines,Cebu,65,34.2,154.5,74.6
+2021-04-04,Philippines,Cebu,40,24.2,81.9,78.1
+2021-04-11,Philippines,Cebu,77,27.1,177.8,74.2
+2021-04-18,Philippines,Cebu,63,29.7,87.7,74.2
+2021-04-25,Philippines,Cebu,75,21.8,137.9,74.4
+2021-05-02,Philippines,Cebu,62,29.2,93.5,76.0
+2021-05-09,Philippines,Cebu,38,32.4,102.5,76.4
+2021-05-16,Philippines,Cebu,40,27.9,158.2,77.1
+2021-05-23,Philippines,Cebu,67,25.1,70.3,80.0
+2021-05-30,Philippines,Cebu,38,17.6,96.7,75.7
+2021-06-06,Philippines,Cebu,43,26.8,153.2,77.0
+2021-06-13,Philippines,Cebu,26,27.4,90.9,76.4
+2021-06-20,Philippines,Cebu,33,26.0,141.4,74.6
+2021-06-27,Philippines,Cebu,51,25.6,128.8,72.4
+2021-07-04,Philippines,Cebu,39,26.1,54.8,76.2
+2021-07-11,Philippines,Cebu,43,30.1,135.4,73.2
+2021-07-18,Philippines,Cebu,27,26.8,125.3,76.2
+2021-07-25,Philippines,Cebu,47,25.9,110.7,80.8
+2021-08-01,Philippines,Cebu,23,25.2,66.5,71.5
+2021-08-08,Philippines,Cebu,36,22.6,131.6,72.7
+2021-08-15,Philippines,Cebu,27,27.1,99.1,71.6
+2021-08-22,Philippines,Cebu,34,25.4,99.2,82.3
+2021-08-29,Philippines,Cebu,35,28.9,47.2,77.8
+2021-09-05,Philippines,Cebu,33,28.8,108.6,74.3
+2021-09-12,Philippines,Cebu,9,32.2,113.2,70.1
+2021-09-19,Philippines,Cebu,17,30.2,61.5,76.0
+2021-09-26,Philippines,Cebu,1,24.8,133.3,78.5
+2021-10-03,Philippines,Cebu,24,29.4,113.4,79.2
+2021-10-10,Philippines,Cebu,7,32.3,94.9,73.6
+2021-10-17,Philippines,Cebu,18,25.2,59.0,76.1
+2021-10-24,Philippines,Cebu,10,29.0,51.6,70.7
+2021-10-31,Philippines,Cebu,23,34.5,93.4,74.7
+2021-11-07,Philippines,Cebu,1,32.7,35.5,74.7
+2021-11-14,Philippines,Cebu,15,20.9,70.6,77.1
+2021-11-21,Philippines,Cebu,48,29.2,104.3,74.3
+2021-11-28,Philippines,Cebu,32,26.2,115.2,66.0
+2021-12-05,Philippines,Cebu,22,27.2,52.7,77.0
+2021-12-12,Philippines,Cebu,36,33.2,2.6,76.2
+2021-12-19,Philippines,Cebu,53,27.2,78.8,75.3
+2021-12-26,Philippines,Cebu,23,23.0,67.8,69.7
+2022-01-02,Philippines,Cebu,51,29.0,123.6,80.3
+2022-01-09,Philippines,Cebu,41,30.1,43.5,82.4
+2022-01-16,Philippines,Cebu,61,31.1,45.0,73.8
+2022-01-23,Philippines,Cebu,32,28.1,69.8,81.5
+2022-01-30,Philippines,Cebu,45,27.9,125.6,85.5
+2022-02-06,Philippines,Cebu,62,27.2,82.2,76.2
+2022-02-13,Philippines,Cebu,67,31.3,130.2,72.5
+2022-02-20,Philippines,Cebu,81,28.3,129.8,79.0
+2022-02-27,Philippines,Cebu,76,26.9,78.2,77.2
+2022-03-06,Philippines,Cebu,56,28.2,149.9,78.5
+2022-03-13,Philippines,Cebu,44,29.7,82.6,76.2
+2022-03-20,Philippines,Cebu,70,27.8,140.0,78.8
+2022-03-27,Philippines,Cebu,58,28.9,106.4,68.7
+2022-04-03,Philippines,Cebu,78,28.5,55.0,66.2
+2022-04-10,Philippines,Cebu,47,28.2,108.4,77.8
+2022-04-17,Philippines,Cebu,57,26.8,160.2,72.6
+2022-04-24,Philippines,Cebu,23,26.0,70.4,80.5
+2022-05-01,Philippines,Cebu,42,26.6,109.0,83.5
+2022-05-08,Philippines,Cebu,60,24.1,65.6,78.5
+2022-05-15,Philippines,Cebu,60,23.7,104.0,82.8
+2022-05-22,Philippines,Cebu,35,28.5,109.0,77.1
+2022-05-29,Philippines,Cebu,63,27.3,92.8,72.6
+2022-06-05,Philippines,Cebu,56,26.1,85.6,68.7
+2022-06-12,Philippines,Cebu,46,30.8,85.6,79.0
+2022-06-19,Philippines,Cebu,47,20.4,97.9,74.1
+2022-06-26,Philippines,Cebu,42,28.8,72.6,82.4
+2022-07-03,Philippines,Cebu,79,27.4,129.8,75.1
+2022-07-10,Philippines,Cebu,52,27.4,114.1,71.3
+2022-07-17,Philippines,Cebu,17,28.9,86.4,70.6
+2022-07-24,Philippines,Cebu,15,29.3,44.5,81.5
+2022-07-31,Philippines,Cebu,32,27.5,64.7,75.2
+2022-08-07,Philippines,Cebu,44,29.3,38.9,71.2
+2022-08-14,Philippines,Cebu,12,30.0,0.0,76.9
+2022-08-21,Philippines,Cebu,11,26.2,90.9,82.8
+2022-08-28,Philippines,Cebu,43,23.8,118.0,74.9
+2022-09-04,Philippines,Cebu,32,26.9,148.4,75.1
+2022-09-11,Philippines,Cebu,13,32.9,93.3,80.2
+2022-09-18,Philippines,Cebu,6,28.7,42.2,72.5
+2022-09-25,Philippines,Cebu,10,31.7,169.6,73.2
+2022-10-02,Philippines,Cebu,13,24.1,110.6,72.0
+2022-10-09,Philippines,Cebu,22,32.9,88.1,77.9
+2022-10-16,Philippines,Cebu,48,23.9,26.2,77.4
+2022-10-23,Philippines,Cebu,38,28.9,125.0,70.5
+2022-10-30,Philippines,Cebu,0,31.0,72.2,77.7
+2022-11-06,Philippines,Cebu,31,30.2,77.1,68.9
+2022-11-13,Philippines,Cebu,7,22.7,113.7,69.3
+2022-11-20,Philippines,Cebu,9,28.2,93.1,82.3
+2022-11-27,Philippines,Cebu,47,32.1,54.5,79.6
+2022-12-04,Philippines,Cebu,3,29.0,68.4,67.4
+2022-12-11,Philippines,Cebu,18,33.6,88.1,69.5
+2022-12-18,Philippines,Cebu,50,28.5,84.2,65.4
+2022-12-25,Philippines,Cebu,0,29.0,173.6,80.7
+2023-01-01,Philippines,Cebu,35,32.3,148.3,71.3
+2023-01-08,Philippines,Cebu,59,29.2,59.4,73.8
+2023-01-15,Philippines,Cebu,51,29.6,73.3,80.1
+2023-01-22,Philippines,Cebu,37,28.8,79.4,75.0
+2023-01-29,Philippines,Cebu,53,22.2,88.8,74.4
+2023-02-05,Philippines,Cebu,65,31.6,73.9,73.2
+2023-02-12,Philippines,Cebu,51,25.7,106.1,73.0
+2023-02-19,Philippines,Cebu,27,30.3,85.1,79.0
+2023-02-26,Philippines,Cebu,86,23.7,7.3,69.2
+2023-03-05,Philippines,Cebu,73,27.9,71.1,78.9
+2023-03-12,Philippines,Cebu,66,24.3,199.9,76.4
+2023-03-19,Philippines,Cebu,93,29.5,119.8,71.9
+2023-03-26,Philippines,Cebu,52,27.1,138.3,72.6
+2023-04-02,Philippines,Cebu,66,33.7,95.7,74.8
+2023-04-09,Philippines,Cebu,104,35.8,186.8,81.4
+2023-04-16,Philippines,Cebu,34,25.2,126.2,75.4
+2023-04-23,Philippines,Cebu,54,29.4,80.4,82.7
+2023-04-30,Philippines,Cebu,77,26.6,161.3,74.7
+2023-05-07,Philippines,Cebu,65,29.3,117.5,73.8
+2023-05-14,Philippines,Cebu,76,27.6,67.8,74.5
+2023-05-21,Philippines,Cebu,26,29.6,130.7,75.0
+2023-05-28,Philippines,Cebu,45,24.3,88.4,69.3
+2023-06-04,Philippines,Cebu,50,26.3,78.8,82.2
+2023-06-11,Philippines,Cebu,64,30.8,106.6,82.1
+2023-06-18,Philippines,Cebu,49,26.2,178.5,72.7
+2023-06-25,Philippines,Cebu,32,29.1,119.5,79.0
+2023-07-02,Philippines,Cebu,38,30.1,123.2,75.0
+2023-07-09,Philippines,Cebu,42,25.6,119.2,71.7
+2023-07-16,Philippines,Cebu,43,27.7,46.6,70.3
+2023-07-23,Philippines,Cebu,23,26.4,77.7,71.2
+2023-07-30,Philippines,Cebu,27,32.9,55.2,82.4
+2023-08-06,Philippines,Cebu,27,26.0,115.4,75.3
+2023-08-13,Philippines,Cebu,42,28.7,101.5,73.9
+2023-08-20,Philippines,Cebu,11,23.7,63.4,71.1
+2023-08-27,Philippines,Cebu,18,28.3,120.2,65.2
+2023-09-03,Philippines,Cebu,19,27.0,88.6,68.6
+2023-09-10,Philippines,Cebu,18,25.3,86.6,66.4
+2023-09-17,Philippines,Cebu,21,25.8,89.5,76.5
+2023-09-24,Philippines,Cebu,39,30.4,85.6,78.1
+2023-10-01,Philippines,Cebu,26,28.8,99.2,77.1
+2023-10-08,Philippines,Cebu,22,31.0,131.8,79.0
+2023-10-15,Philippines,Cebu,38,29.0,112.9,69.0
+2023-10-22,Philippines,Cebu,19,23.0,128.5,76.3
+2023-10-29,Philippines,Cebu,45,29.2,116.7,68.5
+2023-11-05,Philippines,Cebu,26,28.2,192.6,78.9
+2023-11-12,Philippines,Cebu,49,25.9,95.6,75.7
+2023-11-19,Philippines,Cebu,0,31.7,118.1,83.8
+2023-11-26,Philippines,Cebu,10,29.4,150.2,77.7
+2023-12-03,Philippines,Cebu,34,32.2,130.5,76.7
+2023-12-10,Philippines,Cebu,22,34.0,117.8,73.8
+2023-12-17,Philippines,Cebu,28,30.3,139.4,75.3
+2023-12-24,Philippines,Cebu,28,32.0,64.5,84.8
+2023-12-31,Philippines,Cebu,38,24.2,54.0,69.5
